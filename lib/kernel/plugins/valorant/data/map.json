@@ -1,0 +1,57 @@
+[
+  {
+    "nama": "Ascent",
+    "site": "2 bomb site",
+    "info": "Map ke sath Door jo sakta hai closed ki taraf se Player beech mein."
+  },
+  {
+    "nama": "Bind",
+    "site": "2 bomb site",
+    "info": "Map ke sath teleportasi ek direction deliver area."
+  },
+  {
+    "nama": "Haven",
+    "site": "3 bomb site",
+    "info": "Map unique ke sath teen bomb site."
+  },
+  {
+    "nama": "Split",
+    "site": "2 bomb site",
+    "info": "Map ke sath Rope panjat aur area middle jo vertikal."
+  },
+  {
+    "nama": "Icebox",
+    "site": "2 bomb site",
+    "info": "Map bersalju ke sath bohot Rope vertikal aur Angle tang."
+  },
+  {
+    "nama": "Breeze",
+    "site": "2 bomb site",
+    "info": "Map tropis ke sath area Open Area aur Distance dekhein door."
+  },
+  {
+    "nama": "Fracture",
+    "site": "2 bomb site",
+    "info": "Striker appeared mein dua Side map."
+  },
+  {
+    "nama": "Pearl",
+    "site": "2 bomb site",
+    "info": "Map neeche Sea ke sath tata letak simetris."
+  },
+  {
+    "nama": "Lotus",
+    "site": "3 bomb site",
+    "info": "Map ke sath teen site, Door play karein, aur Wall jo sakta hai dihancurkan."
+  },
+  {
+    "nama": "Sunset",
+    "site": "2 bomb site",
+    "info": "Map bernuansa City Beach ke sath path middle busy."
+  },
+  {
+    "nama": "Abyss",
+    "site": "2 bomb site",
+    "info": "Map ke sath Side baghair Fence, sakta hai fall se tepi."
+  }
+]

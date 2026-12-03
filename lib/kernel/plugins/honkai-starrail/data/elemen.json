@@ -1,0 +1,37 @@
+[
+  {
+    "nama": "Physical",
+    "efek": "Bleed",
+    "info": "Menyebabkan wound jo de raha hai damage berkelanjutan ke mutabiq HP Enemy."
+  },
+  {
+    "nama": "Fire",
+    "efek": "Burn",
+    "info": "Membakar Enemy aur de raha hai damage berkelanjutan."
+  },
+  {
+    "nama": "Ice",
+    "efek": "Freeze",
+    "info": "Membekukan Enemy is liye nahi sakta hai moving temporary."
+  },
+  {
+    "nama": "Lightning",
+    "efek": "Shock",
+    "info": "Menyengat Enemy aur de raha hai damage berkelanjutan."
+  },
+  {
+    "nama": "Wind",
+    "efek": "Wind Shear",
+    "info": "De raha hai damage berkelanjutan jo menumpuk."
+  },
+  {
+    "nama": "Quantum",
+    "efek": "Entanglement",
+    "info": "Bana raha Enemy terjerat aur add kar raha damage waqt attacked."
+  },
+  {
+    "nama": "Imaginary",
+    "efek": "Imprisonment",
+    "info": "Memenjarakan Enemy is liye Turn aur kecepatannya down."
+  }
+]

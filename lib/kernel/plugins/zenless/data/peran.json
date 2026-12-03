@@ -1,0 +1,26 @@
+[
+  {
+    "nama": "Attack",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Stun",
+    "info": "Collecting gauge stun Enemy agar tim sakta hai attacking ke sath damage zyada bada."
+  },
+  {
+    "nama": "Anomaly",
+    "info": "Memicu aur menumpuk Effect anomali elemen par Enemy."
+  },
+  {
+    "nama": "Support",
+    "info": "De raha hai buff aur helping tim bertahan ya attacking zyada strong."
+  },
+  {
+    "nama": "Defense",
+    "info": "Menjaga tim aur menahan attack, bhi sakta hai menyerap damage."
+  },
+  {
+    "nama": "Rupture",
+    "info": "Fokus par damage bada ki bunyad par HP, nahi hai attack Basic."
+  }
+]

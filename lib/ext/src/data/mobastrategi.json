@@ -1,0 +1,98 @@
+[
+  {
+    "index": 0,
+    "soal": "⚔️ *Knight* (HP: 200/1200) vs 🐉 *Fire Dragon* (HP: 800/1500)\nMP aap: 300/300\nEnemy naya sirf attacking sakht!\n\nSkill Available:\nA. Sword Slash (Basic)\nB. Iron Wall (Upgrade karein DEF 50%)\nC. Shield Bash (Stun Enemy)\nD. Crusader's Wrath (Ultimate damage)\n\nSkill Best ke liye bertahan Alive?",
+    "jawaban": "B",
+    "alt": "Iron Wall"
+  },
+  {
+    "index": 1,
+    "soal": "🔮 *Mage* (HP: 750/750) vs 👺 *Goblin* (HP: 100/500)\nMP aap: 600/600\nEnemy taqreeban Dead!\n\nSkill Available:\nA. Arcane Bolt (Basic)\nB. Fireball (1.5x damage + burn)\nC. Frost Nova (Slow Enemy)\nD. Meteor Storm (Ultimate)\n\nSkill sab se efisien ke liye mengakhiri battle?",
+    "jawaban": "A",
+    "alt": "Arcane Bolt"
+  },
+  {
+    "index": 2,
+    "soal": "🗡️ *Assassin* (HP: 700/700) vs 🦹 *Dark Knight* (HP: 1200/1200)\nMP aap: 450/450\nYe Round pehla!\n\nSkill Available:\nA. Backstab (Hamesha crit mein Round pehla)\nB. Shadow Strike (1.6x damage)\nC. Smokescreen (Blind Enemy)\nD. Death Mark (Ultimate)\n\nSkill Best mein Round pehla?",
+    "jawaban": "A",
+    "alt": "Backstab"
+  },
+  {
+    "index": 3,
+    "soal": "🛡️ *Paladin* (HP: 300/1050) vs 💀 *Lich King* (HP: 2000/2000)\nMP aap: 450/450\nHP aap kritis!\n\nSkill Available:\nA. Holy Strike (Basic)\nB. Sacred Heal (Pulih 20% max HP)\nC. Divine Shield (Block 30% damage)\nD. Judgment (Damage zyada bada waqt HP neecha)\n\nSkill Best waqt HP kritis?",
+    "jawaban": "D",
+    "alt": "Judgment"
+  },
+  {
+    "index": 4,
+    "soal": "🌿 *Druid* (HP: 900/900) vs 👹 *Orc Warrior* (HP: 900/900)\nMP aap: 550/550\nHP koi baat nahi full, Round start!\n\nSkill Available:\nA. Nature's Grasp (Basic + regen HP chota)\nB. Thorn Whip (Pantulkan damage)\nC. Rejuvenation (Regen HP 3 Round)\nD. Wrath of Nature (Ultimate + Poison)\n\nSkill Best ke liye advantage jangka lamba?",
+    "jawaban": "C",
+    "alt": "Rejuvenation"
+  },
+  {
+    "index": 5,
+    "soal": "🏹 *Archer* (HP: 850/850) vs 🐉 *Fire Dragon* (HP: 1500/1500)\nMP aap: 400/400\nEnemy rakhta hai DEF bohot ooncha!\n\nSkill Available:\nA. Arrow Shot (Basic)\nB. Piercing Arrow (Abaikan 30% DEF)\nC. Eagle Eye (Upgrade karein CRIT 30%)\nD. Rain of Arrows (Ultimate, crit Guaranteed)\n\nSkill Best melawan Enemy DEF ooncha?",
+    "jawaban": "B",
+    "alt": "Piercing Arrow"
+  },
+  {
+    "index": 6,
+    "soal": "🔮 *Mage* (HP: 400/750) vs 🦹 *Dark Knight* (HP: 200/1200)\nMP aap: 150/600\nMP taqreeban habis, Enemy taqreeban Dead!\n\nSkill Available:\nA. Arcane Bolt (Basic, Free MP)\nB. Fireball (60 MP)\nC. Frost Nova (70 MP)\nD. Meteor Storm (150 MP)\n\nSkill Best waqt MP taqreeban habis?",
+    "jawaban": "A",
+    "alt": "Arcane Bolt"
+  },
+  {
+    "index": 7,
+    "soal": "⚔️ *Knight* (HP: 1200/1200) vs 💀 *Lich King* (HP: 2000/2000)\nMP aap: 300/300\nBoss battle started! Lich King bohot strong!\n\nSkill Available:\nA. Sword Slash (Basic)\nB. Shield Bash (Stun 1 Round)\nC. Iron Wall (DEF +50%)\nD. Crusader's Wrath (Ultimate)\n\nSkill Best mein start boss battle?",
+    "jawaban": "C",
+    "alt": "Iron Wall"
+  },
+  {
+    "index": 8,
+    "soal": "🗡️ *Assassin* (HP: 350/700) vs 👹 *Orc Warrior* (HP: 900/900)\nMP aap: 450/450\nEnemy moving slow kyunki Effect slow!\n\nSkill Available:\nA. Backstab (Basic)\nB. Shadow Strike (1.6x damage)\nC. Smokescreen (Blind Enemy)\nD. Death Mark (3.5x damage, ultimate)\n\nMoment Best ke liye ultimate?",
+    "jawaban": "D",
+    "alt": "Death Mark"
+  },
+  {
+    "index": 9,
+    "soal": "🛡️ *Paladin* (HP: 1050/1050) vs 🐉 *Fire Dragon* (HP: 1500/1500)\nMP aap: 200/450\nDragon hoga attacking bohot sakht Round ye!\n\nSkill Available:\nA. Holy Strike (Basic)\nB. Sacred Heal (70 MP)\nC. Divine Shield (Block 30% damage, 80 MP)\nD. Judgment (120 MP)\n\nMP Limited, skill Best ke liye bertahan?",
+    "jawaban": "A",
+    "alt": "Holy Strike"
+  },
+  {
+    "index": 10,
+    "soal": "🌿 *Druid* (HP: 200/900) vs 👺 *Goblin* (HP: 50/500)\nMP aap: 0/550\nHP kritis, MP habis, Enemy taqreeban Dead!\n\nSkill Available:\nA. Nature's Grasp (Basic, Free + regen HP)\nB. Thorn Whip (55 MP - nahi kar sakte)\nC. Rejuvenation (80 MP - nahi kar sakte)\nD. Wrath of Nature (140 MP - nahi kar sakte)\n\nAkela Options jo use ho sakta hai?",
+    "jawaban": "A",
+    "alt": "Nature's Grasp"
+  },
+  {
+    "index": 11,
+    "soal": "🏹 *Archer* (HP: 850/850) vs 💀 *Lich King* (HP: 2000/2000)\nMP aap: 400/400\nBoss battle! Chahte hain confirm kar raha hai attack pehla kritis!\n\nSkill Available:\nA. Arrow Shot (Basic)\nB. Piercing Arrow (Abaikan 30% DEF)\nC. Eagle Eye (CRIT +30% dauran 3 Round)\nD. Rain of Arrows (CRIT Guaranteed, ultimate)\n\nSkill Best ke liye opener boss battle?",
+    "jawaban": "C",
+    "alt": "Eagle Eye"
+  },
+  {
+    "index": 12,
+    "soal": "⚔️ *Knight* (HP: 600/1200) vs 🦹 *Dark Knight* (HP: 100/1200)\nMP aap: 100/300\nEnemy taqreeban Dead, HP aap setengah!\n\nSkill Available:\nA. Sword Slash (Basic)\nB. Shield Bash (30 MP, stun)\nC. Iron Wall (50 MP, DEF up)\nD. Crusader's Wrath (100 MP, ultimate)\n\nSkill sab se efisien ke liye mengakhiri battle?",
+    "jawaban": "D",
+    "alt": "Crusader's Wrath"
+  },
+  {
+    "index": 13,
+    "soal": "🔮 *Mage* (HP: 750/750) vs 🐉 *Fire Dragon* (HP: 1500/1500)\nMP aap: 600/600\nDragon rakhta hai HP bohot bada!\n\nSkill Available:\nA. Arcane Bolt (Basic)\nB. Fireball (Burn 2 Round)\nC. Frost Nova (Slow SPD 40%)\nD. Meteor Storm (3.2x damage)\n\nSkill Best ke liye Effect jangka lamba melawan boss?",
+    "jawaban": "B",
+    "alt": "Fireball"
+  },
+  {
+    "index": 14,
+    "soal": "🗡️ *Assassin* (HP: 700/700) vs 🦹 *Dark Knight* (HP: 1200/1200)\nMP aap: 450/450\nDark Knight bohot akurat, attack aap aksar kena back!\n\nSkill Available:\nA. Backstab (Basic)\nB. Shadow Strike (1.6x damage)\nC. Smokescreen (Kam karein akurasi Enemy 50%)\nD. Death Mark (Ultimate)\n\nSkill Best ke liye kam kar raha hai attack back?",
+    "jawaban": "C",
+    "alt": "Smokescreen"
+  },
+  {
+    "index": 15,
+    "soal": "🌿 *Druid* (HP: 500/900) vs 🐉 *Fire Dragon* (HP: 1500/1500)\nMP aap: 550/550\nDragon lagatar attacking, HP aap lagatar down!\n\nSkill Available:\nA. Nature's Grasp (Basic + regen chota)\nB. Thorn Whip (Pantulkan damage)\nC. Rejuvenation (Regen HP 3 Round)\nD. Wrath of Nature (Ultimate + Poison)\n\nSkill Best ke liye sustain melawan boss?",
+    "jawaban": "C",
+    "alt": "Rejuvenation"
+  }
+]

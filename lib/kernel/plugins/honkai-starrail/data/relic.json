@@ -1,0 +1,158 @@
+[
+  {
+    "nama": "Passerby of Wandering Cloud",
+    "tipe": "Cavern",
+    "bonus2": "Outgoing Healing +10%",
+    "bonus4": "Mein start battle, memulihkan 1 Skill Point."
+  },
+  {
+    "nama": "Musketeer of Wild Wheat",
+    "tipe": "Cavern",
+    "bonus2": "ATK +12%",
+    "bonus4": "SPD +6% aur Basic ATK DMG +10%."
+  },
+  {
+    "nama": "Knight of Purity Palace",
+    "tipe": "Cavern",
+    "bonus2": "DEF +15%",
+    "bonus4": "Shield jo given menyerap zyada bohot damage (+20%)."
+  },
+  {
+    "nama": "Hunter of Glacial Forest",
+    "tipe": "Cavern",
+    "bonus2": "Ice DMG +10%",
+    "bonus4": "Ke baad Ultimate, CRIT DMG up temporary."
+  },
+  {
+    "nama": "Champion of Streetwise Boxing",
+    "tipe": "Cavern",
+    "bonus2": "Physical DMG +10%",
+    "bonus4": "ATK menumpuk har attacking ya attacked."
+  },
+  {
+    "nama": "Guard of Wuthering Snow",
+    "tipe": "Cavern",
+    "bonus2": "Damage jo received -8%",
+    "bonus4": "Memulihkan HP aur Energy waqt HP neecha mein start Turn."
+  },
+  {
+    "nama": "Firesmith of Lava-Forging",
+    "tipe": "Cavern",
+    "bonus2": "Fire DMG +10%",
+    "bonus4": "Skill DMG up, aur Fire DMG up ke baad Ultimate."
+  },
+  {
+    "nama": "Genius of Brilliant Stars",
+    "tipe": "Cavern",
+    "bonus2": "Quantum DMG +10%",
+    "bonus4": "Mengabaikan kuch hissa DEF Enemy."
+  },
+  {
+    "nama": "Band of Sizzling Thunder",
+    "tipe": "Cavern",
+    "bonus2": "Lightning DMG +10%",
+    "bonus4": "Use karta hai Skill add kar raha hai ATK."
+  },
+  {
+    "nama": "Eagle of Twilight Line",
+    "tipe": "Cavern",
+    "bonus2": "Wind DMG +10%",
+    "bonus4": "Ke baad Ultimate, Action Ally dipercepat."
+  },
+  {
+    "nama": "Thief of Shooting Meteor",
+    "tipe": "Cavern",
+    "bonus2": "Break Effect +16%",
+    "bonus4": "Break Effect up dobara aur Energy pulih waqt Weakness Break."
+  },
+  {
+    "nama": "Wastelander of Banditry Desert",
+    "tipe": "Cavern",
+    "bonus2": "Imaginary DMG +10%",
+    "bonus4": "CRIT Rate up Towards Enemy jo ho raha terkena debuff."
+  },
+  {
+    "nama": "Longevous Disciple",
+    "tipe": "Cavern",
+    "bonus2": "HP +12%",
+    "bonus4": "CRIT Rate up temporary ke baad wearer terkena attack."
+  },
+  {
+    "nama": "Messenger Traversing Hackerspace",
+    "tipe": "Cavern",
+    "bonus2": "SPD +6%",
+    "bonus4": "Ultimate ke Ally add kar raha hai SPD wo log."
+  },
+  {
+    "nama": "Space Sealing Station",
+    "tipe": "Planar",
+    "bonus2": "ATK +12%",
+    "bonus4": "Bonus ATK badh gaya agar SPD wearer sirf ooncha."
+  },
+  {
+    "nama": "Fleet of the Ageless",
+    "tipe": "Planar",
+    "bonus2": "HP +12%",
+    "bonus4": "ATK tamam Ally up agar SPD wearer sirf ooncha."
+  },
+  {
+    "nama": "Pan-Cosmic Commercial Enterprise",
+    "tipe": "Planar",
+    "bonus2": "Effect Hit Rate +10%",
+    "bonus4": "ATK up ki bunyad par Effect Hit Rate."
+  },
+  {
+    "nama": "Belobog of the Architects",
+    "tipe": "Planar",
+    "bonus2": "DEF +15%",
+    "bonus4": "DEF up dobara agar Effect Hit Rate sirf ooncha."
+  },
+  {
+    "nama": "Celestial Differentiator",
+    "tipe": "Planar",
+    "bonus2": "CRIT DMG +16%",
+    "bonus4": "CRIT Rate up ke liye attack pehla agar CRIT DMG sirf ooncha."
+  },
+  {
+    "nama": "Inert Salsotto",
+    "tipe": "Planar",
+    "bonus2": "CRIT Rate +8%",
+    "bonus4": "Ultimate aur Follow-up DMG up."
+  },
+  {
+    "nama": "Rutilant Arena",
+    "tipe": "Planar",
+    "bonus2": "CRIT Rate +8%",
+    "bonus4": "Basic ATK aur Skill DMG up agar CRIT Rate sirf ooncha."
+  },
+  {
+    "nama": "Broken Keel",
+    "tipe": "Planar",
+    "bonus2": "Effect RES +10%",
+    "bonus4": "CRIT DMG Ally up agar Effect RES wearer sirf ooncha."
+  },
+  {
+    "nama": "Firmament Frontline: Glamoth",
+    "tipe": "Planar",
+    "bonus2": "ATK +12%",
+    "bonus4": "Damage up agar SPD wearer sirf ooncha."
+  },
+  {
+    "nama": "Penacony, Land of the Dreams",
+    "tipe": "Planar",
+    "bonus2": "Energy Regeneration Rate +5%",
+    "bonus4": "Damage Ally ke sath elemen sama up."
+  },
+  {
+    "nama": "Sigonia, the Unclaimed Desolation",
+    "tipe": "Planar",
+    "bonus2": "CRIT Rate +4%",
+    "bonus4": "CRIT DMG up har Enemy defeated."
+  },
+  {
+    "nama": "Izumo Gensei and Takama Divine Realm",
+    "tipe": "Planar",
+    "bonus2": "ATK +12%",
+    "bonus4": "CRIT Rate up agar maujood hai Ally ke sath Path sama."
+  }
+]

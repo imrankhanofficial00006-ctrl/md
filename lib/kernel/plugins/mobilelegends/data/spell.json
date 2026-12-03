@@ -1,0 +1,50 @@
+[
+  {
+    "nama": "Flicker",
+    "info": "Teleport Distance chota ke liye blur ya attacking."
+  },
+  {
+    "nama": "Sprint",
+    "info": "Add kar raha Speed gerak temporary."
+  },
+  {
+    "nama": "Purify",
+    "info": "Delete kar raha Effect bura aur kebal crowd control sesaat."
+  },
+  {
+    "nama": "Execute",
+    "info": "De raha hai damage murni bada ke Enemy jo HP- neecha."
+  },
+  {
+    "nama": "Retribution",
+    "info": "Mandatory ke liye jungler, fetch kar raha hai monster ke sath tez."
+  },
+  {
+    "nama": "Revitalize",
+    "info": "Memulihkan HP aur de raha hai shield par tim."
+  },
+  {
+    "nama": "Petrify",
+    "info": "De raha hai stun par Enemy mein taqreeban."
+  },
+  {
+    "nama": "Vengeance",
+    "info": "Returning damage ke Enemy aur kam kar raha hai damage received."
+  },
+  {
+    "nama": "Arrival",
+    "info": "Teleport ke Tower ya area khaas."
+  },
+  {
+    "nama": "Aegis",
+    "info": "De raha hai shield temporary."
+  },
+  {
+    "nama": "Inspire",
+    "info": "Add kar raha Speed Attack aur memulihkan HP waqt istemal hota hai."
+  },
+  {
+    "nama": "Flameshot",
+    "info": "Melontarkan attack Distance door jo mendorong Enemy."
+  }
+]

@@ -1,0 +1,308 @@
+[
+  {
+    "nama": "Layla",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Distance attack bohat door, weak mein start lekin strong mein late game."
+  },
+  {
+    "nama": "Miya",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman Basic ke sath attack tez aur Skill disappeared se target."
+  },
+  {
+    "nama": "Claude",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman ke sath mobilitas aur damage beruntun, strong waqt saath klon."
+  },
+  {
+    "nama": "Granger",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman burst ke sath peluru Distance door aur damage bada."
+  },
+  {
+    "nama": "Beatrix",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Sakta hai change ho gaya-badlein Weapon ke sath jangkauan aur gaya shoot different."
+  },
+  {
+    "nama": "Brody",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman ke sath burst aur kontrol paas, strong mein Distance ho raha."
+  },
+  {
+    "nama": "Bruno",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman ke sath damage attack Basic bohat bada."
+  },
+  {
+    "nama": "Wanwan",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman gesit ke sath bohot attack beruntun, zaroorat hai penguasaan mekanik."
+  },
+  {
+    "nama": "Lesley",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Sniper ke sath burst bada, rapuh agar Nearest."
+  },
+  {
+    "nama": "Karrie",
+    "role": "Marksman",
+    "lane": "Gold Lane",
+    "info": "Marksman jo strong melawan tank ke sath damage Percentage HP."
+  },
+  {
+    "nama": "Yi Sun-shin",
+    "role": "Marksman/Assassin",
+    "lane": "Jungle",
+    "info": "Marksman jungle ke sath mobilitas ooncha aur damage Distance door."
+  },
+  {
+    "nama": "Alucard",
+    "role": "Fighter/Assassin",
+    "lane": "EXP Lane/Jungle",
+    "info": "Lifesteal strong, accha ke liye membuntuti aur bertahan purana."
+  },
+  {
+    "nama": "Zilong",
+    "role": "Fighter/Assassin",
+    "lane": "EXP Lane/Jungle",
+    "info": "Rush tez ke Enemy, damage attack Basic strong."
+  },
+  {
+    "nama": "Balmond",
+    "role": "Fighter",
+    "lane": "EXP Lane/Jungle",
+    "info": "Damage area bada aur tahan banting, asaan played."
+  },
+  {
+    "nama": "Chou",
+    "role": "Fighter",
+    "lane": "EXP Lane",
+    "info": "Bohot crowd control aur mobilitas, lekin zaroorat hai penguasaan skill."
+  },
+  {
+    "nama": "Paquito",
+    "role": "Fighter",
+    "lane": "EXP Lane",
+    "info": "Fighter agresif ke sath kombo pukulan beruntun."
+  },
+  {
+    "nama": "Yu Zhong",
+    "role": "Fighter",
+    "lane": "EXP Lane",
+    "info": "Tahan banting ke sath damage area jo strong, sakta hai changed wujud Dragon."
+  },
+  {
+    "nama": "Esmeralda",
+    "role": "Mage/Tank",
+    "lane": "EXP Lane",
+    "info": "Menyerap shield aur ke paas hai sustain strong, tahan purana mein lane."
+  },
+  {
+    "nama": "Silvanna",
+    "role": "Fighter/Mage",
+    "lane": "EXP Lane",
+    "info": "Kombinasi crowd control aur burst Distance paas."
+  },
+  {
+    "nama": "Tigreal",
+    "role": "Tank",
+    "lane": "Roam",
+    "info": "Tank klasik, crowd control area jo strong ke liye start kar raha hai teamfight."
+  },
+  {
+    "nama": "Franco",
+    "role": "Tank",
+    "lane": "Roam",
+    "info": "Hook Distance door ke liye interesting Enemy ke tim."
+  },
+  {
+    "nama": "Akai",
+    "role": "Tank/Fighter",
+    "lane": "Roam",
+    "info": "Tank ke sath crowd control area aur mobilitas."
+  },
+  {
+    "nama": "Johnson",
+    "role": "Tank",
+    "lane": "Roam",
+    "info": "Tank ke sath Car jo sakta hai menabrak aur de raha hai crowd control."
+  },
+  {
+    "nama": "Atlas",
+    "role": "Tank",
+    "lane": "Roam",
+    "info": "Tank ke sath crowd control Area aur inisiasi strong."
+  },
+  {
+    "nama": "Khufra",
+    "role": "Tank",
+    "lane": "Roam",
+    "info": "Tank anti mobilitas, lock kar raha hai Enemy jo pasand jumping."
+  },
+  {
+    "nama": "Grock",
+    "role": "Tank",
+    "lane": "Roam/EXP Lane",
+    "info": "Tank ke sath Wall jo mengurung Enemy aur damage bada."
+  },
+  {
+    "nama": "Estes",
+    "role": "Support",
+    "lane": "Roam",
+    "info": "Penyembuh bunyadi jo bohat helping tim bertahan."
+  },
+  {
+    "nama": "Angela",
+    "role": "Support",
+    "lane": "Roam",
+    "info": "Paste kar raha hai ke rekan ke liye de raha hai heal aur buff."
+  },
+  {
+    "nama": "Rafaela",
+    "role": "Support",
+    "lane": "Roam",
+    "info": "Support heal ke sath crowd control aur Speed."
+  },
+  {
+    "nama": "Diggie",
+    "role": "Support",
+    "lane": "Roam",
+    "info": "Support ke sath pembersihan Effect bura aur crowd control."
+  },
+  {
+    "nama": "Mathilda",
+    "role": "Support/Assassin",
+    "lane": "Roam",
+    "info": "Support ke sath percepatan aur attack attacking se peeche."
+  },
+  {
+    "nama": "Floryn",
+    "role": "Support",
+    "lane": "Roam",
+    "info": "Heal se door ke liye tim mein tamam map."
+  },
+  {
+    "nama": "Eudora",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Burst bohat bada ke zariye sengatan Electricity, rapuh."
+  },
+  {
+    "nama": "Aurora",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage ke sath crowd control es aur burst area."
+  },
+  {
+    "nama": "Kagura",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage ke sath Umbrella aur burst, mobilitas ooncha."
+  },
+  {
+    "nama": "Lunox",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Sakta hai change ho gaya mode Light aur kegelapan, damage ooncha."
+  },
+  {
+    "nama": "Pharsa",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage Distance door ke sath attack area bada."
+  },
+  {
+    "nama": "Vale",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage ke sath kontrol area Wind aur damage strong."
+  },
+  {
+    "nama": "Cecilion",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage jo makin strong seiring kill aur damage bada."
+  },
+  {
+    "nama": "Harith",
+    "role": "Mage/Assassin",
+    "lane": "Mid Lane",
+    "info": "Mage lincah ke sath Speed aur burst Distance paas."
+  },
+  {
+    "nama": "Valentina",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Sakta hai meniru skill ultimate Enemy."
+  },
+  {
+    "nama": "Xavier",
+    "role": "Mage",
+    "lane": "Mid Lane",
+    "info": "Mage ke sath attack door aur kontrol area Area."
+  },
+  {
+    "nama": "Gusion",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin burst ke sath dagger jo sakta hai dilempar."
+  },
+  {
+    "nama": "Lancelot",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin gesit ke sath bohot skill Basic jo kebal attack."
+  },
+  {
+    "nama": "Fanny",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin tersulit ke sath Cable ke liye jumping mein map."
+  },
+  {
+    "nama": "Hayabusa",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin ke sath Shadow, strong attacking se peeche."
+  },
+  {
+    "nama": "Ling",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin jo moving mein Wall aur strong memburu Enemy."
+  },
+  {
+    "nama": "Natalia",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin jo sakta hai menyembunyikan diri aur strong attacking senyap."
+  },
+  {
+    "nama": "Saber",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin one-shot ke sath Sword aur crowd control khaas."
+  },
+  {
+    "nama": "Karina",
+    "role": "Assassin",
+    "lane": "Jungle",
+    "info": "Assassin ke sath burst ooncha aur Skill menyapu Enemy."
+  },
+  {
+    "nama": "Selena",
+    "role": "Assassin/Mage",
+    "lane": "Mid Lane/Jungle",
+    "info": "Sakta hai changed toh Tiger kumbang, crowd control strong."
+  }
+]

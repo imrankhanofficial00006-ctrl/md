@@ -1,0 +1,28 @@
+{
+  "62812@s.whatsapp.net": {
+    "jid": "62812@s.whatsapp.net",
+    "name": "Unknown Group",
+    "welcome": false,
+    "leave": false,
+    "goodbye": false,
+    "antilink": false,
+    "antitoxic": false,
+    "mute": false,
+    "warnings": [],
+    "chat": {
+      "reactevent": {
+        "enabled": true,
+        "emojis": [
+          "🍓",
+          "🔥",
+          "✨",
+          "🎉",
+          "💥",
+          "😎",
+          "🌸",
+          "⚡"
+        ]
+      }
+    }
+  }
+}

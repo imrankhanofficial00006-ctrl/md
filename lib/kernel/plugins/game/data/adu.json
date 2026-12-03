@@ -1,0 +1,1432 @@
+[
+  {
+    "k": "Geography",
+    "q": "Kya Mother City Japan?",
+    "o": [
+      "Tokyo",
+      "Osaka",
+      "Kyoto",
+      "Nagoya"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "River Longest Indonesia mein hai?",
+    "o": [
+      "Kapuas",
+      "Mahakam",
+      "Musi",
+      "Barito"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Mountain Highest duniya mein hai?",
+    "o": [
+      "Everest",
+      "K2",
+      "Kilimanjaro",
+      "Fuji"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Lake Biggest Indonesia mein hai?",
+    "o": [
+      "Toba",
+      "Singkarak",
+      "Poso",
+      "Tempe"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Kya Mother City Korea South?",
+    "o": [
+      "Seoul",
+      "Busan",
+      "Incheon",
+      "Daegu"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Selat jo memisahkan Island Jawa aur Sumatra hai?",
+    "o": [
+      "Selat Sunda",
+      "Selat Malaka",
+      "Selat Bali",
+      "Selat Makassar"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Mountain Highest Indonesia mein hai?",
+    "o": [
+      "Peak Jaya",
+      "Mountain Kerinci",
+      "Mountain Rinjani",
+      "Mountain Semeru"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Country Smallest duniya mein hai?",
+    "o": [
+      "Vatikan",
+      "Monako",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Benua terluas duniya mein hai?",
+    "o": [
+      "Asia",
+      "Africa",
+      "America North",
+      "Europe"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Kya Mother City Turkey?",
+    "o": [
+      "Ankara",
+      "Istanbul",
+      "Izmir",
+      "Antalya"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Ocean terluas duniya mein hai?",
+    "o": [
+      "Pasifik",
+      "Atlantik",
+      "Hindia",
+      "Arktik"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Kya Mother City Thailand?",
+    "o": [
+      "Bangkok",
+      "Chiang Mai",
+      "Phuket",
+      "Pattaya"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Candi Borobudur terletak mein District?",
+    "o": [
+      "Magelang",
+      "Sleman",
+      "Klaten",
+      "Boyolali"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "City jo dijuluki City Pelajar hai?",
+    "o": [
+      "Yogyakarta",
+      "Bandung",
+      "Malang",
+      "Semarang"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Country ke sath julukan Negeri Gingseng hai?",
+    "o": [
+      "Korea South",
+      "Japan",
+      "China",
+      "Vietnam"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Kya Mother City Australia?",
+    "o": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "City jo dijuluki City Hazar River hai?",
+    "o": [
+      "Banjarmasin",
+      "Palembang",
+      "Pontianak",
+      "Samarinda"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Country ke sath penduduk Most duniya mein is waqt hai?",
+    "o": [
+      "India",
+      "China",
+      "America Serikat",
+      "Indonesia"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Tower Eiffel terletak city mein?",
+    "o": [
+      "Paris",
+      "Lyon",
+      "Roma",
+      "London"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Patung Liberty terletak mein Country?",
+    "o": [
+      "America Serikat",
+      "Prancis",
+      "English",
+      "Kanada"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Island Biggest Indonesia mein hai?",
+    "o": [
+      "Kalimantan",
+      "Sumatra",
+      "Papua",
+      "Jawa"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Planet jo sab se paas ke sath Sun hai?",
+    "o": [
+      "Merkurius",
+      "Venus",
+      "Mars",
+      "Earth"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Formula Chemistry air hai?",
+    "o": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Amount Bone insaan adult hai?",
+    "o": [
+      "206",
+      "212",
+      "180",
+      "300"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Planet Biggest mein Solar System hai?",
+    "o": [
+      "Jupiter",
+      "Saturnus",
+      "Neptunus",
+      "Uranus"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Satuan gaya mein SI hai?",
+    "o": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Animal darat Fastest duniya mein hai?",
+    "o": [
+      "Cheetah",
+      "Lion",
+      "Horse",
+      "Kijang"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Part Cell jo dijuluki pembangkit Power hai?",
+    "o": [
+      "Mitokondria",
+      "Ribosom",
+      "Nukleus",
+      "Lisosom"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Symbol unsur Gold hai?",
+    "o": [
+      "Au",
+      "Ag",
+      "Fe",
+      "Go"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Planet jo dijuluki Planet Red hai?",
+    "o": [
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "Merkurius"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Akela mamalia jo sakta fly hai?",
+    "o": [
+      "Kelelawar",
+      "Tupai fly",
+      "Owl",
+      "Bajing"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Process Plant create kar raha hai Food ke sath Help Light kaha jata hai?",
+    "o": [
+      "Fotosintesis",
+      "Respirasi",
+      "Transpirasi",
+      "Fermentasi"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Satuan Frequency hai?",
+    "o": [
+      "Hertz",
+      "Ohm",
+      "Volt",
+      "Ampere"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Gas sab se zyada mein atmosfer Earth hai?",
+    "o": [
+      "Nitrogen",
+      "Oxygen",
+      "Karbon dioksida",
+      "Hidrogen"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Symbol unsur natrium hai?",
+    "o": [
+      "Na",
+      "N",
+      "Ne",
+      "Ni"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Kitna Amount Foot Spider?",
+    "o": [
+      "8",
+      "6",
+      "10",
+      "4"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Tool ke liye mengukur Temperature hai?",
+    "o": [
+      "Termometer",
+      "Barometer",
+      "Higrometer",
+      "Anemometer"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Organ jo memompa HP ke poora Body hai?",
+    "o": [
+      "Heart",
+      "Paru-paru",
+      "Heart",
+      "Ginjal"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Penemu teori relativitas hai?",
+    "o": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Nikola Tesla",
+      "Galileo Galilei"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Light White jo terurai ban gaya Color Rainbow kaha jata hai?",
+    "o": [
+      "Dispersi",
+      "Refleksi",
+      "Difraksi",
+      "Polarisasi"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Kitna Amount Tooth Milk par bachay?",
+    "o": [
+      "20",
+      "32",
+      "24",
+      "16"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Par Temperature kitna air mendidih mein Pressure 1 atm?",
+    "o": [
+      "100 Degree Celsius",
+      "90 Degree Celsius",
+      "120 Degree Celsius",
+      "80 Degree Celsius"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Animal jo bernapas ke sath Gill hai?",
+    "o": [
+      "Fish",
+      "Frog adult",
+      "Whale",
+      "Dolphin"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Kemerdekaan Indonesia diproklamasikan par Year?",
+    "o": [
+      "1945",
+      "1944",
+      "1949",
+      "1950"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Kaun President pehla Republik Indonesia?",
+    "o": [
+      "Soekarno",
+      "Soeharto",
+      "Moh. Hatta",
+      "B.J. Habibie"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Kaun jo typing kar rahe hain naskah Proklamasi?",
+    "o": [
+      "Sayuti Melik",
+      "Ahmad Subardjo",
+      "Soekarni",
+      "Wikana"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Kingdom Hindu tertua Indonesia mein hai?",
+    "o": [
+      "Kutai",
+      "Majapahit",
+      "Sriwijaya",
+      "Mataram"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Sumpah Pemuda diikrarkan par Year?",
+    "o": [
+      "1928",
+      "1908",
+      "1945",
+      "1935"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Mahapatih famous ke sath Sumpah Palapa hai?",
+    "o": [
+      "Elephant Mada",
+      "Hayam Wuruk",
+      "Ken Arok",
+      "Raden Wijaya"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Dinasti jo building Candi Borobudur hai?",
+    "o": [
+      "Syailendra",
+      "Sanjaya",
+      "Isyana",
+      "Warmadewa"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "War World II ended par Year?",
+    "o": [
+      "1945",
+      "1939",
+      "1942",
+      "1950"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Konferensi Asia Africa pehla diadakan city mein?",
+    "o": [
+      "Bandung",
+      "Jakarta",
+      "Yogyakarta",
+      "Surabaya"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Titanic tenggelam par Year?",
+    "o": [
+      "1912",
+      "1905",
+      "1920",
+      "1898"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Wall Berlin runtuh par Year?",
+    "o": [
+      "1989",
+      "1975",
+      "1991",
+      "1961"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Soekarno aur Hatta le jaya gaya kahan pehle Proklamasi?",
+    "o": [
+      "Rengasdengklok",
+      "Bandung",
+      "Semarang",
+      "Cirebon"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Prince Diponegoro memimpin War jo kaha jata hai?",
+    "o": [
+      "War Jawa",
+      "War Padri",
+      "War Aceh",
+      "War Bali"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Day Hero diperingati har Date?",
+    "o": [
+      "10 November",
+      "17 August",
+      "2 May",
+      "1 June"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Piramida Giza terletak mein Country?",
+    "o": [
+      "Egypt",
+      "Yunani",
+      "Irak",
+      "Maroko"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "HTML kepanjangan se?",
+    "o": [
+      "HyperText Markup Language",
+      "High Text Machine Language",
+      "Hyper Transfer Markup Link",
+      "Home Tool Markup Language"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "CPU kepanjangan se?",
+    "o": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Program Utility",
+      "Core Processing Update"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Ek byte sama ke sath kitna bit?",
+    "o": [
+      "8",
+      "4",
+      "16",
+      "10"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Pencipta kernel Linux hai?",
+    "o": [
+      "Linus Torvalds",
+      "Bill Gates",
+      "Steve Jobs",
+      "Dennis Ritchie"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "System operasi Mobile Phone buatan Google hai?",
+    "o": [
+      "Android",
+      "iOS",
+      "HarmonyOS",
+      "Symbian"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Language jo used ke liye setting Display Page web hai?",
+    "o": [
+      "CSS",
+      "SQL",
+      "PHP",
+      "Python"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Eye Money kripto pehla duniya mein hai?",
+    "o": [
+      "Bitcoin",
+      "Ethereum",
+      "Dogecoin",
+      "Litecoin"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Founder Facebook hai?",
+    "o": [
+      "Mark Zuckerberg",
+      "Jack Dorsey",
+      "Elon Musk",
+      "Larry Page"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "USB kepanjangan se?",
+    "o": [
+      "Universal Serial Bus",
+      "United System Backup",
+      "Universal Storage Base",
+      "Unit Serial Board"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Format Image jo supporting latar transparan hai?",
+    "o": [
+      "PNG",
+      "JPG",
+      "BMP",
+      "MP4"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Company Creator iPhone hai?",
+    "o": [
+      "Apple",
+      "Samsung",
+      "Sony",
+      "Nokia"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "AI kepanjangan se?",
+    "o": [
+      "Artificial Intelligence",
+      "Automatic Input",
+      "Advanced Internet",
+      "Applied Interface"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Goal-goal Monkey D. Luffy mein One Piece hai ban gaya?",
+    "o": [
+      "King Pirate",
+      "Hokage",
+      "Hero Number Ek",
+      "King Demon"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Kaun pengarang manga One Piece?",
+    "o": [
+      "Eiichiro Oda",
+      "Masashi Kishimoto",
+      "Akira Toriyama",
+      "Tite Kubo"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Younger Sibling Tanjiro mein Demon Slayer named?",
+    "o": [
+      "Nezuko",
+      "Mitsuri",
+      "Shinobu",
+      "Kanao"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Mein Abdul MD-sama: Love is War, Abdul MD Shinomiya menjabat ke taur par kya mein OSIS?",
+    "o": [
+      "Vice Leader",
+      "Leader",
+      "Treasurer",
+      "Secretary"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Ras Son Goku mein Dragon Ball hai?",
+    "o": [
+      "Saiyan",
+      "Namekian",
+      "Frieza",
+      "Majin"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Kaun Hokage chautha mein Naruto?",
+    "o": [
+      "Minato Namikaze",
+      "Hiruzen Sarutobi",
+      "Tsunade",
+      "Kakashi Hatake"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Character main Jujutsu Kaisen named?",
+    "o": [
+      "Yuji Itadori",
+      "Megumi Fushiguro",
+      "Satoru Gojo",
+      "Nobara Kugisaki"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Anya Forger mein Spy x Family rakhta hai Skill?",
+    "o": [
+      "Read karta hai thought",
+      "Fly",
+      "Disappeared",
+      "Mengendalikan Time"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Name asli Conan Edogawa hai?",
+    "o": [
+      "Shinichi Kudo",
+      "Kaito Kid",
+      "Heiji Hattori",
+      "Ran Mouri"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Doraemon comes from se abad ke kitna?",
+    "o": [
+      "22",
+      "20",
+      "25",
+      "30"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Sutradara film Spirited Away hai?",
+    "o": [
+      "Hayao Miyazaki",
+      "Makoto Shinkai",
+      "Mamoru Hosoda",
+      "Satoshi Kon"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Pokemon bernomor 025 mein Pokedex hai?",
+    "o": [
+      "Pikachu",
+      "Eevee",
+      "Charmander",
+      "Jigglypuff"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Makhluk jo menjatuhkan Death Note ke World insaan kaha jata hai?",
+    "o": [
+      "Shinigami",
+      "Oni",
+      "Kitsune",
+      "Tengu"
+    ],
+    "a": 0
+  },
+  {
+    "k": "anime",
+    "q": "Character main Attack on Titan named?",
+    "o": [
+      "Eren Yeager",
+      "Levi Ackerman",
+      "Armin Arlert",
+      "Reiner Braun"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Sports",
+    "q": "Kitna Amount Player Football per tim mein Field?",
+    "o": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Sports",
+    "q": "Champion Trophy World FIFA 2022 hai?",
+    "o": [
+      "Argentina",
+      "Prancis",
+      "Brasil",
+      "Kroasia"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Sports",
+    "q": "Thomas Cup hai Tournament Sports?",
+    "o": [
+      "Badminton",
+      "Tenis",
+      "Voli",
+      "Basket"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Sports",
+    "q": "City tuan House Olimpiade 2024 hai?",
+    "o": [
+      "Paris",
+      "Tokyo",
+      "Los Angeles",
+      "London"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Sports",
+    "q": "Kitna Amount Player basket per tim mein Field?",
+    "o": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Sports",
+    "q": "Sports judo comes from se Country?",
+    "o": [
+      "Japan",
+      "Korea South",
+      "China",
+      "Brasil"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Sports",
+    "q": "Ek putaran Track run Standard berjarak?",
+    "o": [
+      "400 meter",
+      "200 meter",
+      "500 meter",
+      "800 meter"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Sports",
+    "q": "Indonesia meraih Gold Olimpiade Badminton pehli baar par Year?",
+    "o": [
+      "1992",
+      "1988",
+      "1996",
+      "2000"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Sports",
+    "q": "Tournament tenis Grand Slam jo diadakan mein Paris hai?",
+    "o": [
+      "Roland Garros",
+      "Wimbledon",
+      "US Open",
+      "Australian Open"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Sports",
+    "q": "Champion Trophy World FIFA 2018 hai?",
+    "o": [
+      "Prancis",
+      "Kroasia",
+      "Germany",
+      "Belgia"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Kitna Day mein ek Year kabisat?",
+    "o": [
+      "366",
+      "365",
+      "364",
+      "367"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Language Official Brasil hai?",
+    "o": [
+      "Portugis",
+      "Spain",
+      "English",
+      "Prancis"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Result se 12 x 12 hai?",
+    "o": [
+      "144",
+      "124",
+      "132",
+      "154"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Campuran Color Blue aur Yellow menghasilkan Color?",
+    "o": [
+      "Green",
+      "Purple",
+      "Orange",
+      "Chocolate"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Eye Money Japan hai?",
+    "o": [
+      "Yen",
+      "Won",
+      "Yuan",
+      "Ringgit"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Tool Music tradisional Jawa West jo bana hua se bambu hai?",
+    "o": [
+      "Angklung",
+      "Sasando",
+      "Gamelan",
+      "Kolintang"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "House Custom Minangkabau kaha jata hai?",
+    "o": [
+      "House Gadang",
+      "Joglo",
+      "Honai",
+      "Tongkonan"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Kitna Amount Province Indonesia mein is waqt?",
+    "o": [
+      "38",
+      "34",
+      "37",
+      "33"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Sila pehla Pancasila hai?",
+    "o": [
+      "Ketuhanan Jo Maha Esa",
+      "Kemanusiaan jo Fair aur Beradab",
+      "Unity Indonesia",
+      "Justice Sosial"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Food khas Field jo famous ke taur par galat ek Food terenak World hai?",
+    "o": [
+      "Rendang",
+      "Gudeg",
+      "Rawon",
+      "Papeda"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Tari Pendet comes from se Area?",
+    "o": [
+      "Bali",
+      "Jawa Middle",
+      "Sumatra West",
+      "Papua"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Kitna Amount Letter mein alfabet Latin?",
+    "o": [
+      "26",
+      "24",
+      "28",
+      "30"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Color Lamp phir lintas jo berarti stop hai?",
+    "o": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Kitna minute mein 2 jam?",
+    "o": [
+      "120",
+      "100",
+      "90",
+      "150"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Language",
+    "q": "Word baku sahi wala hai?",
+    "o": [
+      "Apotek",
+      "Apotik",
+      "Apotex",
+      "Afotek"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Language",
+    "q": "Word baku sahi wala hai?",
+    "o": [
+      "Risk",
+      "Risk",
+      "Risigo",
+      "Resigo"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Language",
+    "q": "Word baku sahi wala hai?",
+    "o": [
+      "Nasihat",
+      "Nasehat",
+      "Nasihad",
+      "Nasehad"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Language",
+    "q": "Antonim se Word hardworking hai?",
+    "o": [
+      "Sust",
+      "Giat",
+      "Tekun",
+      "Ulet"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Language",
+    "q": "Sinonim se Word khoobsurat hai?",
+    "o": [
+      "Elok",
+      "Bura",
+      "Kusam",
+      "Lusuh"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Language",
+    "q": "Lengkapi peribahasa: Air cucuran Roof jatuhnya ke ... bhi.",
+    "o": [
+      "pelimbahan",
+      "Soil",
+      "River",
+      "Sea"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Language",
+    "q": "Meaning peribahasa berakit-rakit ke Upstream, swimming-renang ke tepian hai?",
+    "o": [
+      "Bersakit pehle, bersenang phir",
+      "Sust pangkal Poor",
+      "Thora ke liye thora purana-purana ban gaya Hill",
+      "Nahi maujood hai Tusk jo nahi retak"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Language",
+    "q": "Word baku sahi wala hai?",
+    "o": [
+      "Quality",
+      "Kwalitas",
+      "Kualites",
+      "Kwalites"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Day Valentine diperingati har Date?",
+    "o": [
+      "14 February",
+      "14 March",
+      "1 January",
+      "25 December"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Flower jo sab se identik ke taur par Symbol pyaar hai?",
+    "o": [
+      "Mawar",
+      "Melati",
+      "Anggrek",
+      "Sun"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Partner Lover mein drama klasik karya Shakespeare se Verona hai?",
+    "o": [
+      "Romeo aur Juliet",
+      "Antony aur Cleopatra",
+      "Tristan aur Isolde",
+      "Hamlet aur Ophelia"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Story pyaar B.J. Habibie jo difilmkan hai ke sath?",
+    "o": [
+      "Ainun",
+      "Dewi",
+      "Kartini",
+      "Fatmawati"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Ring pertunangan ya Wedding aam taur par used mein Radius?",
+    "o": [
+      "Radius Sweet",
+      "Radius telunjuk",
+      "Radius middle",
+      "Radius kelingking"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Birthday Wedding ke-25 kaha jata hai Wedding?",
+    "o": [
+      "Silver",
+      "Gold",
+      "Bronze",
+      "Diamond"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Birthday Wedding ke-50 kaha jata hai Wedding?",
+    "o": [
+      "Gold",
+      "Silver",
+      "Pearl",
+      "Paper"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Mein film Titanic, Name Character aurat utamanya hai?",
+    "o": [
+      "Rose",
+      "Jane",
+      "Anna",
+      "Kate"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Taj Expensive built ki taraf se Shah Jahan ke liye mengenang istrinya named?",
+    "o": [
+      "Mumtaz Expensive",
+      "Nur Jahan",
+      "Jodha Bai",
+      "Razia Sultana"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "White Day, Reply Valentine mein Japan, diperingati Date?",
+    "o": [
+      "14 March",
+      "14 February",
+      "14 April",
+      "1 May"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Saranghae language mein Korea berarti?",
+    "o": [
+      "Main pyaar aap",
+      "Shukriya",
+      "Subah Bakhair",
+      "Allah Hafiz"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Aishiteru language mein Japan berarti?",
+    "o": [
+      "Main pyaar aap",
+      "Sorry",
+      "Mubarak eat",
+      "Shab Bakhair"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Film Dilan 1990 fetch kar raha hai latar City?",
+    "o": [
+      "Bandung",
+      "Jakarta",
+      "Surabaya",
+      "Medan"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Partner",
+    "q": "Birthday Wedding pehla kaha jata hai Wedding?",
+    "o": [
+      "Paper",
+      "Kapas",
+      "Leather",
+      "Wood"
+    ],
+    "a": 0
+  }
+]

@@ -1,0 +1,12 @@
+# Railway Nixpacks configuration — ensures Node.js 22, Python 3, ffmpeg, curl, and latest yt-dlp binary are always installed
+[phases.setup]
+nixPkgs = ["nodejs_22", "python3", "ffmpeg", "curl", "yt-dlp"]
+
+[phases.install]
+cmds = [
+  "npm install --omit=optional --no-audit --no-fund --legacy-peer-deps || npm install --no-audit --no-fund --legacy-peer-deps",
+  "mkdir -p bin && curl -fsSL https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux -o bin/yt-dlp && chmod +x bin/yt-dlp || true"
+]
+
+[start]
+cmd = "node bot.js"

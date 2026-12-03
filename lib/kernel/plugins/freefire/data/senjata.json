@@ -1,0 +1,117 @@
+[
+  {
+    "nama": "AK",
+    "tipe": "Assault Rifle",
+    "info": "Damage ooncha, recoil sirf bada. Accha ke liye Distance menengah."
+  },
+  {
+    "nama": "M4A1",
+    "tipe": "Assault Rifle",
+    "info": "Stabil, recoil neecha. Options Safe ke liye pemula."
+  },
+  {
+    "nama": "SCAR",
+    "tipe": "Assault Rifle",
+    "info": "Seimbang, akurat aur asaan dikontrol."
+  },
+  {
+    "nama": "Groza",
+    "tipe": "Assault Rifle",
+    "info": "Damage bada aur rate of fire ooncha, lekin aam taur par sirf se airdrop."
+  },
+  {
+    "nama": "FAMAS",
+    "tipe": "Assault Rifle",
+    "info": "Mode burst, hemat peluru aur akurat."
+  },
+  {
+    "nama": "XM8",
+    "tipe": "Assault Rifle",
+    "info": "Rate of fire ooncha ke sath recoil asaan withdrawn."
+  },
+  {
+    "nama": "MP40",
+    "tipe": "SMG",
+    "info": "Rate of fire bohat ooncha, magazen bada. Strong ke liye Distance paas."
+  },
+  {
+    "nama": "UMP",
+    "tipe": "SMG",
+    "info": "Seimbang ke liye Distance paas pahunch gaya menengah."
+  },
+  {
+    "nama": "MP5",
+    "tipe": "SMG",
+    "info": "Stabil aur tez, cocok ke liye duel Distance paas."
+  },
+  {
+    "nama": "Thompson",
+    "tipe": "SMG",
+    "info": "Damage per peluru bada, magazen sirf bohot."
+  },
+  {
+    "nama": "P90",
+    "tipe": "SMG",
+    "info": "Magazen bohat bada aur rate of fire ooncha."
+  },
+  {
+    "nama": "M1887",
+    "tipe": "Shotgun",
+    "info": "Damage bohat bada Distance paas, tembakan Separate per peluru."
+  },
+  {
+    "nama": "M1014",
+    "tipe": "Shotgun",
+    "info": "Semi-automatic, magazen zyada bohot se M1887."
+  },
+  {
+    "nama": "SPAS12",
+    "tipe": "Shotgun",
+    "info": "Shotgun pump-action ke sath damage ooncha Distance paas."
+  },
+  {
+    "nama": "AWM",
+    "tipe": "Sniper",
+    "info": "Damage Biggest, aksar OFF kar raha hai mein ek tembakan ke Head. Se airdrop."
+  },
+  {
+    "nama": "Kar98k",
+    "tipe": "Sniper",
+    "info": "Bolt-action, damage bada aur jangkauan door."
+  },
+  {
+    "nama": "M82B",
+    "tipe": "Sniper",
+    "info": "Sniper bhaari jo menembus armor, se airdrop."
+  },
+  {
+    "nama": "Woodpecker",
+    "tipe": "Marksman",
+    "info": "Semi-automatic ke sath damage bada aur jangkauan door."
+  },
+  {
+    "nama": "M14",
+    "tipe": "Marksman",
+    "info": "Damage ooncha, cocok ke liye Distance menengah-door."
+  },
+  {
+    "nama": "SVD",
+    "tipe": "Marksman",
+    "info": "Semi-automatic ke sath akurasi aur jangkauan accha."
+  },
+  {
+    "nama": "Desert Eagle",
+    "tipe": "Pistol",
+    "info": "Damage bada ke liye pistol, magazen chota."
+  },
+  {
+    "nama": "M1873",
+    "tipe": "Pistol",
+    "info": "Pistol revolver ke sath damage strong per tembakan."
+  },
+  {
+    "nama": "M60",
+    "tipe": "LMG",
+    "info": "Magazen bohat bada, cocok ke liye Pressure lagatar-menerus."
+  }
+]

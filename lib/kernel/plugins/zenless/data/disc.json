@@ -1,0 +1,67 @@
+[
+  {
+    "nama": "Woodpecker Electro",
+    "bonus2": "ATK +10%",
+    "bonus4": "Ke baad attack critical, ATK badh gaya ke liye temporary."
+  },
+  {
+    "nama": "Hormone Punk",
+    "bonus2": "ATK +10%",
+    "bonus4": "ATK badh gaya waqt agent enter karein ke arena (Quick Assist, Defensive Assist, Perfect Assist)."
+  },
+  {
+    "nama": "Puffer Electro",
+    "bonus2": "PEN Ratio +8%",
+    "bonus4": "Add kar raha hai damage ultimate aur Effect PEN Ratio ke zariye EX Special."
+  },
+  {
+    "nama": "Chaotic Metal",
+    "bonus2": "Ether DMG +10%",
+    "bonus4": "Add kar raha hai Crit DMG waqt Enemy experiencing anomali, cocok ke liye agent Ether."
+  },
+  {
+    "nama": "Polar Metal",
+    "bonus2": "Ice DMG +10%",
+    "bonus4": "Add kar raha hai damage attack Basic aur Dash Attack, cocok ke liye agent Ice."
+  },
+  {
+    "nama": "Thunder Metal",
+    "bonus2": "Electric DMG +10%",
+    "bonus4": "Add kar raha hai damage Electricity ke baad Enemy terkena Effect Shock."
+  },
+  {
+    "nama": "Inferno Metal",
+    "bonus2": "Fire DMG +10%",
+    "bonus4": "Add kar raha hai Crit Rate par Enemy jo terkena Burn."
+  },
+  {
+    "nama": "Fanged Metal",
+    "bonus2": "Physical DMG +10%",
+    "bonus4": "Add kar raha hai damage fisik ke baad Enemy experiencing anomali."
+  },
+  {
+    "nama": "Freedom Blues",
+    "bonus2": "Anomaly Proficiency +30",
+    "bonus4": "Kam kar raha hai resistansi elemen Enemy ke baad anomali."
+  },
+  {
+    "nama": "Swing Jazz",
+    "bonus2": "Energy Regen +20%",
+    "bonus4": "Add kar raha hai damage skill ke baad Chain Attack ya Ultimate."
+  },
+  {
+    "nama": "Shockstar Disco",
+    "bonus2": "Impact +6%",
+    "bonus4": "Add kar raha hai damage attack Basic aur Dash Attack."
+  },
+  {
+    "nama": "Proto Punk",
+    "bonus2": "Shield +15%",
+    "bonus4": "Add kar raha hai damage tim waqt agent de raha hai shield."
+  },
+  {
+    "nama": "Soul Rock",
+    "bonus2": "DEF +16%",
+    "bonus4": "Kam kar raha hai damage jo received waqt bertahan."
+  }
+]

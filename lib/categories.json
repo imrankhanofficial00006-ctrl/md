@@ -1,0 +1,227 @@
+{
+  "order": [
+    "info",
+    "profil",
+    "ai",
+    "downloader",
+    "movies",
+    "search",
+    "stalker",
+    "sticker",
+    "image",
+    "maker",
+    "anime",
+    "audio",
+    "video",
+    "tools",
+    "rich",
+    "fun",
+    "shayari",
+    "game",
+    "rpg",
+    "islam",
+    "study",
+    "lifestyle",
+    "group",
+    "channel",
+    "broadcast",
+    "premium",
+    "owner"
+  ],
+  "meta": {
+    "info": {
+      "icon": "ℹ️",
+      "label": "INFO",
+      "desc": "Bot ki maloomat, ping, status aur madad"
+    },
+    "profil": {
+      "icon": "👤",
+      "label": "PROFILE",
+      "desc": "Level, energy, registration aur salgirah"
+    },
+    "ai": {
+      "icon": "🤖",
+      "label": "AI",
+      "desc": "Chatbot, AI tasveerein, awaz aur characters"
+    },
+    "downloader": {
+      "icon": "📥",
+      "label": "DOWNLOADER",
+      "desc": "Mukhtalif platforms se videos, gane aur tasveerein Download karein"
+    },
+    "movies": {
+      "icon": "🍿",
+      "label": "MOVIES",
+      "desc": "7StarHD Movie Search, 480p/720p/1080p Download Links, Latest Uploads aur Trailers"
+    },
+    "search": {
+      "icon": "🔎",
+      "label": "SEARCH",
+      "desc": "Gane, tasveerein, khabrein, wiki aur bohat kuch search karein"
+    },
+    "stalker": {
+      "icon": "🕵️",
+      "label": "STALKER",
+      "desc": "Social media profiles aur public accounts check karein"
+    },
+    "sticker": {
+      "icon": "🎨",
+      "label": "STICKERS",
+      "desc": "Photos, videos aur text se stickers banayein aur edit karein"
+    },
+    "image": {
+      "icon": "🖼️",
+      "label": "IMAGE",
+      "desc": "Photo editing, effects, cards aur canvas"
+    },
+    "maker": {
+      "icon": "🛠️",
+      "label": "MAKER",
+      "desc": "Logo, 3D text, effects aur ephoto makers"
+    },
+    "anime": {
+      "icon": "🌸",
+      "label": "ANIME",
+      "desc": "Anime ki tasveerein, maloomat aur tafreeh"
+    },
+    "audio": {
+      "icon": "🎧",
+      "label": "AUDIO",
+      "desc": "Sound effects, TTS aur music"
+    },
+    "video": {
+      "icon": "🎬",
+      "label": "VIDEO",
+      "desc": "Videos ko cut, reverse, loop, convert aur edit karein"
+    },
+    "tools": {
+      "icon": "🧰",
+      "label": "TOOLS",
+      "desc": "Rozmarra ke mufeed utility tools"
+    },
+    "rich": {
+      "icon": "✨",
+      "label": "RICH & HTML",
+      "desc": "Interactive rich HTML cards, dashboards aur apps"
+    },
+    "fun": {
+      "icon": "🎉",
+      "label": "FUN",
+      "desc": "Tafreeh, paheliyan, quotes aur lateefay"
+    },
+    "shayari": {
+      "icon": "🥀",
+      "label": "SHAYARI",
+      "desc": "Roman Urdu Shayari, Ghazals, Status aur Captions"
+    },
+    "game": {
+      "icon": "🎮",
+      "label": "GAME",
+      "desc": "Mazedar games khelein aur leaderboard par upar jayein"
+    },
+    "rpg": {
+      "icon": "⚔️",
+      "label": "RPG",
+      "desc": "Adventure, survival, jobs, economy aur clans"
+    },
+    "islam": {
+      "icon": "🕌",
+      "label": "ISLAMI",
+      "desc": "Quran, duain, namaz ke auqat aur qibla"
+    },
+    "study": {
+      "icon": "📚",
+      "label": "STUDY & CODE",
+      "desc": "Math/Physics Calculators, Coding Cheat Sheets aur Exams"
+    },
+    "lifestyle": {
+      "icon": "💪",
+      "label": "LIFESTYLE & BIZ",
+      "desc": "Fitness Calculators, Freelancing, Business aur Pakistan Guides"
+    },
+    "group": {
+      "icon": "👥",
+      "label": "GROUP",
+      "desc": "Group moderation, polls aur settings"
+    },
+    "channel": {
+      "icon": "📢",
+      "label": "CHANNEL",
+      "desc": "WhatsApp Channels par post aur manage karein"
+    },
+    "broadcast": {
+      "icon": "📡",
+      "label": "BROADCAST",
+      "desc": "Bohat se groups aur contacts ko paigham bhejein"
+    },
+    "premium": {
+      "icon": "💎",
+      "label": "PREMIUM",
+      "desc": "Sirf premium users ke liye khas features"
+    },
+    "owner": {
+      "icon": "👑",
+      "label": "OWNER",
+      "desc": "Bot ka mukammal control, sirf owner ke liye"
+    }
+  },
+  "alias": {
+    "profile": "profil",
+    "user": "profil",
+    "download": "downloader",
+    "downloads": "downloader",
+    "movie": "movies",
+    "film": "movies",
+    "talash": "search",
+    "canvas": "image",
+    "tasveerein": "image",
+    "photo": "image",
+    "ephoto": "maker",
+    "colorgrade": "maker",
+    "tts": "audio",
+    "music": "audio",
+    "media": "audio",
+    "converter": "video",
+    "convert": "video",
+    "doc": "tools",
+    "dokumen": "tools",
+    "internet": "tools",
+    "lainnya": "tools",
+    "baqi": "tools",
+    "other": "tools",
+    "others": "tools",
+    "custom": "tools",
+    "💬 protocol & socket router": "tools",
+    "🖼️ media & cdn gateway": "tools",
+    "tafreeh": "fun",
+    "random": "fun",
+    "games": "game",
+    "clan": "rpg",
+    "economy": "rpg",
+    "survival": "rpg",
+    "xp": "rpg",
+    "store_autoorder": "rpg",
+    "store": "rpg",
+    "islami": "islam",
+    "islamic": "islam",
+    "religi": "islam",
+    "main": "info",
+    "ui": "info",
+    "general": "info",
+    "root": "info",
+    "jpm": "broadcast",
+    "database": "owner",
+    "testing": "owner",
+    "test": "owner",
+    "⚙️ telemetry & meta cloud": "owner",
+    "poetry": "shayari",
+    "quotes": "shayari",
+    "status": "shayari",
+    "coding": "study",
+    "education": "study",
+    "calc": "study",
+    "fitness": "lifestyle",
+    "business": "lifestyle",
+    "health": "lifestyle"
+  }
+}

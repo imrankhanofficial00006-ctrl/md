@@ -1,0 +1,110 @@
+[
+  {
+    "nama": "Classic",
+    "kategori": "Sidearm",
+    "harga": 0,
+    "info": "Pistol Free ke sath mode shoot burst jo mufeed."
+  },
+  {
+    "nama": "Shorty",
+    "kategori": "Sidearm",
+    "harga": 150,
+    "info": "Shotgun chota jo Cheap ke liye Distance bohat paas."
+  },
+  {
+    "nama": "Frenzy",
+    "kategori": "Sidearm",
+    "harga": 450,
+    "info": "Pistol automatic ke sath rate of fire ooncha."
+  },
+  {
+    "nama": "Ghost",
+    "kategori": "Sidearm",
+    "harga": 500,
+    "info": "Pistol akurat aur maujood hai peredam."
+  },
+  {
+    "nama": "Sheriff",
+    "kategori": "Sidearm",
+    "harga": 800,
+    "info": "Revolver damage bada, akurat Distance door."
+  },
+  {
+    "nama": "Stinger",
+    "kategori": "SMG",
+    "harga": 1100,
+    "info": "SMG tez ke liye Distance paas ke sath damage lumayan."
+  },
+  {
+    "nama": "Spectre",
+    "kategori": "SMG",
+    "harga": 1600,
+    "info": "SMG serbaguna ke sath peredam."
+  },
+  {
+    "nama": "Bucky",
+    "kategori": "Shotgun",
+    "harga": 850,
+    "info": "Shotgun pompa ke sath damage bada Distance paas."
+  },
+  {
+    "nama": "Judge",
+    "kategori": "Shotgun",
+    "harga": 1850,
+    "info": "Shotgun automatic ke sath rate of fire ooncha."
+  },
+  {
+    "nama": "Bulldog",
+    "kategori": "Rifle",
+    "harga": 2050,
+    "info": "Rifle Cheap ke sath mode burst aur zoom."
+  },
+  {
+    "nama": "Guardian",
+    "kategori": "Rifle",
+    "harga": 2250,
+    "info": "Rifle semi-automatic ke sath damage bada tembakan Head."
+  },
+  {
+    "nama": "Phantom",
+    "kategori": "Rifle",
+    "harga": 2900,
+    "info": "Rifle ke sath peredam, recoil asaan aur tembakan nahi nazar aa raha hai."
+  },
+  {
+    "nama": "Vandal",
+    "kategori": "Rifle",
+    "harga": 2900,
+    "info": "Rifle damage bada, ek tembakan ke Head sakta hai killing."
+  },
+  {
+    "nama": "Marshal",
+    "kategori": "Sniper",
+    "harga": 950,
+    "info": "Sniper Cheap, tez moved Position."
+  },
+  {
+    "nama": "Outlaw",
+    "kategori": "Sniper",
+    "harga": 2400,
+    "info": "Sniper ke sath dua peluru per magazen."
+  },
+  {
+    "nama": "Operator",
+    "kategori": "Sniper",
+    "harga": 4700,
+    "info": "Sniper Strongest, ek tembakan taqreeban hamesha killing."
+  },
+  {
+    "nama": "Ares",
+    "kategori": "Machine Gun",
+    "harga": 1600,
+    "info": "Weapon Engine ke sath magazen bada."
+  },
+  {
+    "nama": "Odin",
+    "kategori": "Machine Gun",
+    "harga": 3200,
+    "info": "Weapon Engine damage ooncha aur magazen bohat bada."
+  }
+]

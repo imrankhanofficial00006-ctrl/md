@@ -1,0 +1,199 @@
+{
+  "order": [
+    "info",
+    "profil",
+    "ai",
+    "downloader",
+    "search",
+    "stalker",
+    "sticker",
+    "image",
+    "maker",
+    "anime",
+    "audio",
+    "video",
+    "dokumen",
+    "tools",
+    "cek",
+    "primbon",
+    "fun",
+    "game",
+    "rpg",
+    "islam",
+    "group",
+    "channel",
+    "store",
+    "panel",
+    "premium",
+    "broadcast",
+    "owner"
+  ],
+  "meta": {
+    "info": {
+      "icon": "ℹ️",
+      "label": "INFO",
+      "desc": "Info bot, ping, status & madad"
+    },
+    "profil": {
+      "icon": "👤",
+      "label": "PROFIL",
+      "desc": "Level, taqat, list & ulang saal"
+    },
+    "ai": {
+      "icon": "🤖",
+      "label": "AI",
+      "desc": "Chatbot, AI tasveer, awaz & karakter"
+    },
+    "downloader": {
+      "icon": "📥",
+      "label": "DOWNLOADER",
+      "desc": "Download karein video, musik & tasveer se berbagai platform"
+    },
+    "search": {
+      "icon": "🔎",
+      "label": "PENCARIAN",
+      "desc": "Talash karein gana, tasveer, berita, wiki & info lain"
+    },
+    "stalker": {
+      "icon": "🕵️",
+      "label": "STALKER",
+      "desc": "Intip profil sosmed & akun publik"
+    },
+    "sticker": {
+      "icon": "🎨",
+      "label": "STIKER",
+      "desc": "Bikin & tabdeel karein stiker se foto, video, text"
+    },
+    "image": {
+      "icon": "🖼️",
+      "label": "GAMBAR",
+      "desc": "Edit foto, efek, kartu & canvas"
+    },
+    "maker": {
+      "icon": "🛠️",
+      "label": "MAKER",
+      "desc": "Pembuat logo, text 3D, efek & ephoto"
+    },
+    "anime": {
+      "icon": "🌸",
+      "label": "ANIME",
+      "desc": "Tasveer, info & hiburan seputar anime"
+    },
+    "audio": {
+      "icon": "🎧",
+      "label": "AUDIO",
+      "desc": "Efek awaz, TTS & musik"
+    },
+    "video": {
+      "icon": "🎬",
+      "label": "VIDEO",
+      "desc": "Potong, balik, loop & edit video"
+    },
+    "dokumen": {
+      "icon": "📄",
+      "label": "DOKUMEN",
+      "desc": "PDF, OCR, ZIP & konversi file"
+    },
+    "tools": {
+      "icon": "🧰",
+      "label": "TOOLS",
+      "desc": "Alat bantu serbaguna sehari-din"
+    },
+    "cek": {
+      "icon": "🔮",
+      "label": "CEK-CEKAN",
+      "desc": "Check karein khodam, jodoh, sifat & seru-seruan"
+    },
+    "primbon": {
+      "icon": "📜",
+      "label": "PRIMBON",
+      "desc": "Ramalan, weton, zodiak & primbon"
+    },
+    "fun": {
+      "icon": "🎉",
+      "label": "FUN",
+      "desc": "Hiburan, tebak-tebakan & candaan"
+    },
+    "game": {
+      "icon": "🎮",
+      "label": "GAME",
+      "desc": "Main game seru & rebut rank"
+    },
+    "rpg": {
+      "icon": "⚔️",
+      "label": "RPG",
+      "desc": "Petualangan, kerja, ekonomi & clan"
+    },
+    "islam": {
+      "icon": "🕌",
+      "label": "ISLAMI",
+      "desc": "Quran, doa, jadwal sholat & kiblat"
+    },
+    "group": {
+      "icon": "👥",
+      "label": "GRUP",
+      "desc": "Moderasi & settings group"
+    },
+    "channel": {
+      "icon": "📢",
+      "label": "SALURAN",
+      "desc": "Posting & kelola Saluran WhatsApp"
+    },
+    "store": {
+      "icon": "🛒",
+      "label": "TOKO",
+      "desc": "Toko, pembayaran QRIS & order automatic"
+    },
+    "panel": {
+      "icon": "🖥️",
+      "label": "PANEL",
+      "desc": "Khareedein & kelola panel hosting automatic"
+    },
+    "premium": {
+      "icon": "💎",
+      "label": "PREMIUM",
+      "desc": "Feature sirf user premium"
+    },
+    "broadcast": {
+      "icon": "📡",
+      "label": "BROADCAST",
+      "desc": "Sebar paigham ke banyak group & kontak"
+    },
+    "owner": {
+      "icon": "👑",
+      "label": "OWNER",
+      "desc": "Kontrol bhara hua bot, sirf owner"
+    }
+  },
+  "alias": {
+    "download": "downloader",
+    "downloads": "downloader",
+    "rich": "downloader",
+    "canvas": "image",
+    "ephoto": "maker",
+    "colorgrade": "maker",
+    "tts": "audio",
+    "music": "audio",
+    "media": "audio",
+    "doc": "dokumen",
+    "islamic": "islam",
+    "religi": "islam",
+    "random": "fun",
+    "clan": "rpg",
+    "economy": "rpg",
+    "xp": "rpg",
+    "store_autoorder": "store",
+    "jpm": "broadcast",
+    "pushkontak": "broadcast",
+    "main": "info",
+    "ui": "info",
+    "user": "profil",
+    "internet": "tools",
+    "database": "owner",
+    "testing": "owner",
+    "test": "owner",
+    "💬 protocol & socket router": "tools",
+    "lainnya": "tools",
+    "custom": "tools"
+  }
+}

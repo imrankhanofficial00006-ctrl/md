@@ -1,0 +1,42 @@
+{
+  "Battle Royale": [
+    {
+      "nama": "Bermuda",
+      "info": "Map klasik pehla ke sath City Peak, Factory, Clock Tower, aur Mill."
+    },
+    {
+      "nama": "Purgatory",
+      "info": "Island-Island Separate jo dihubungkan Bridge, Size zyada chota."
+    },
+    {
+      "nama": "Kalahari",
+      "info": "Map Desert ke sath area Open Area aur bohot Vehicle."
+    },
+    {
+      "nama": "Alpine",
+      "info": "Map bersalju ke sath jagah ooncha aur Valley."
+    },
+    {
+      "nama": "NeXTerra",
+      "info": "Map futuristik ke sath area teknologi."
+    },
+    {
+      "nama": "Solara",
+      "info": "Map bertema City aur lahan Open bersuasana halka garam."
+    }
+  ],
+  "Clash Squad": [
+    {
+      "nama": "Factory",
+      "info": "Arena chota mein Factory, duel tez Distance paas."
+    },
+    {
+      "nama": "Bimasakti Strip",
+      "info": "Arena bertema City night ke sath bohot Angle aur Protection."
+    },
+    {
+      "nama": "Mars Electric",
+      "info": "Arena bertema Electricity aur teknologi."
+    }
+  ]
+}

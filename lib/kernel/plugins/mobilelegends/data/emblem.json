@@ -1,0 +1,37 @@
+[
+  {
+    "nama": "Common",
+    "fokus": "Basic",
+    "info": "Emblem serbaguna ke liye sab hero."
+  },
+  {
+    "nama": "Tank",
+    "fokus": "Tank",
+    "info": "Add kar raha HP aur Defense, cocok ke liye tank aur support khaas."
+  },
+  {
+    "nama": "Assassin",
+    "fokus": "Assassin",
+    "info": "Add kar raha Speed gerak aur penetrasi, cocok ke liye assassin."
+  },
+  {
+    "nama": "Mage",
+    "fokus": "Mage",
+    "info": "Add kar raha damage Magic aur penetrasi Magic, cocok ke liye mage."
+  },
+  {
+    "nama": "Marksman",
+    "fokus": "Marksman",
+    "info": "Add kar raha Speed Attack aur crit, cocok ke liye marksman."
+  },
+  {
+    "nama": "Fighter",
+    "fokus": "Fighter",
+    "info": "Add kar raha damage aur Defense seimbang, cocok ke liye fighter."
+  },
+  {
+    "nama": "Support",
+    "fokus": "Support",
+    "info": "Add kar raha Effect heal aur cooldown, cocok ke liye support."
+  }
+]

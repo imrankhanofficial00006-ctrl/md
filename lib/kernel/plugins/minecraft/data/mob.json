@@ -1,0 +1,218 @@
+[
+  {
+    "nama": "Zombie",
+    "tipe": "Hostile",
+    "hp": 20,
+    "info": "Appeared mein jagah andhera aur night din, terbakar mein afternoon din. Sakta hai menyerbu Village aur memecahkan Door Wood."
+  },
+  {
+    "nama": "Skeleton",
+    "tipe": "Hostile",
+    "hp": 20,
+    "info": "Shooting Bow se door, terbakar mein afternoon din. Menjatuhkan Bone aur Bow."
+  },
+  {
+    "nama": "Creeper",
+    "tipe": "Hostile",
+    "hp": 20,
+    "info": "Meledak waqt mendekati Player. Menjatuhkan gunpowder aur dar par Cat."
+  },
+  {
+    "nama": "Spider",
+    "tipe": "Hostile",
+    "hp": 16,
+    "info": "Sakta hai climbing Wall, netral mein afternoon din. Menjatuhkan string aur Eye Spider."
+  },
+  {
+    "nama": "Enderman",
+    "tipe": "Neutral",
+    "hp": 40,
+    "info": "Gussa agar ditatap seedha. Sakta hai teleport aur le kar ja raha hai blok. Menjatuhkan ender pearl."
+  },
+  {
+    "nama": "Witch",
+    "tipe": "Hostile",
+    "hp": 26,
+    "info": "Melempar Potion. Appeared mein Swamp aur se attack Lightning ke villager."
+  },
+  {
+    "nama": "Blaze",
+    "tipe": "Hostile",
+    "hp": 20,
+    "info": "Maujood hai mein Nether Fortress, menembakkan Ball api. Menjatuhkan blaze rod."
+  },
+  {
+    "nama": "Ghast",
+    "tipe": "Hostile",
+    "hp": 10,
+    "info": "Melayang mein Nether aur shooting Ball api jo sakta hai dipantulkan. Menjatuhkan ghast tear."
+  },
+  {
+    "nama": "Wither Skeleton",
+    "tipe": "Hostile",
+    "hp": 20,
+    "info": "Maujood hai mein Nether Fortress, de raha hai Effect wither. Sesekali menjatuhkan tengkorak."
+  },
+  {
+    "nama": "Ender Dragon",
+    "tipe": "Boss",
+    "hp": 200,
+    "info": "Boss mein dimensi The End. Defeated baad menghancurkan End Crystal."
+  },
+  {
+    "nama": "Wither",
+    "tipe": "Boss",
+    "hp": 300,
+    "info": "Boss jo dipanggil se soul sand aur teen tengkorak wither skeleton. Menjatuhkan nether star."
+  },
+  {
+    "nama": "Warden",
+    "tipe": "Hostile",
+    "hp": 500,
+    "info": "Alive mein Deep Dark, buta lekin peka awaz aur getaran. Bohat dangerous."
+  },
+  {
+    "nama": "Villager",
+    "tipe": "Passive",
+    "hp": 20,
+    "info": "Penduduk Village jo sakta hai berdagang use kar raha hai emerald."
+  },
+  {
+    "nama": "Iron Golem",
+    "tipe": "Neutral",
+    "hp": 100,
+    "info": "Pelindung Village aur sakta hai banaya gaya se blok Iron aur labu."
+  },
+  {
+    "nama": "Piglin",
+    "tipe": "Neutral",
+    "hp": 16,
+    "info": "Penghuni Nether jo pasand karta hai Gold. Gussa agar Player nahi use karta hai armor Gold."
+  },
+  {
+    "nama": "Hoglin",
+    "tipe": "Hostile",
+    "hp": 40,
+    "info": "Animal Livestock Nether jo attacking Player. Menjatuhkan Meat Pig aur Leather."
+  },
+  {
+    "nama": "Drowned",
+    "tipe": "Hostile",
+    "hp": 20,
+    "info": "Zombie jo Alive mein air, kabhi kabhi le kar ja raha hai trident."
+  },
+  {
+    "nama": "Phantom",
+    "tipe": "Hostile",
+    "hp": 20,
+    "info": "Appeared agar Player nahi sleep dauran teen night. Attacking se Air."
+  },
+  {
+    "nama": "Slime",
+    "tipe": "Hostile",
+    "hp": 16,
+    "info": "Size sakta hai bada, chota, ya ho raha. Broken ban gaya slime zyada chota. Maujood hai mein Swamp aur chunk sirf."
+  },
+  {
+    "nama": "Guardian",
+    "tipe": "Hostile",
+    "hp": 30,
+    "info": "Penjaga neeche Sea mein Ocean Monument, menembakkan laser."
+  },
+  {
+    "nama": "Shulker",
+    "tipe": "Hostile",
+    "hp": 30,
+    "info": "Alive mein End City, menembakkan proyektil jo bana raha Player melayang."
+  },
+  {
+    "nama": "Evoker",
+    "tipe": "Hostile",
+    "hp": 24,
+    "info": "Maujood hai di Woodland Mansion aur raid. Memanggil vex aur rahang taring. Menjatuhkan Totem of Undying."
+  },
+  {
+    "nama": "Vindicator",
+    "tipe": "Hostile",
+    "hp": 24,
+    "info": "Pasukan raid jo le kar ja raha hai kapak."
+  },
+  {
+    "nama": "Pillager",
+    "tipe": "Hostile",
+    "hp": 24,
+    "info": "Pasukan raid jo le kar ja raha hai Bow silang."
+  },
+  {
+    "nama": "Ravager",
+    "tipe": "Hostile",
+    "hp": 100,
+    "info": "Animal bada jo ditunggangi pillager waqt raid. Merusak Leaf aur Plant."
+  },
+  {
+    "nama": "Cow",
+    "tipe": "Passive",
+    "hp": 10,
+    "info": "Menjatuhkan Meat Cow aur Leather, sakta hai diperah use karta hai bucket."
+  },
+  {
+    "nama": "Pig",
+    "tipe": "Passive",
+    "hp": 10,
+    "info": "Menjatuhkan Meat Pig aur sakta hai dinaiki ke sath pelana."
+  },
+  {
+    "nama": "Sheep",
+    "tipe": "Passive",
+    "hp": 8,
+    "info": "Menghasilkan wol aur sakta hai dicukur use karta hai shears."
+  },
+  {
+    "nama": "Chicken",
+    "tipe": "Passive",
+    "hp": 4,
+    "info": "Bertelur aur menjatuhkan Chicken aur Feather."
+  },
+  {
+    "nama": "Wolf",
+    "tipe": "Neutral",
+    "hp": 8,
+    "info": "Sakta hai dijinakkan ke sath Bone. Waqt jinak ke paas hai HP 40."
+  },
+  {
+    "nama": "Cat",
+    "tipe": "Passive",
+    "hp": 10,
+    "info": "Sakta hai dijinakkan ke sath Fish raw aur menakuti creeper."
+  },
+  {
+    "nama": "Horse",
+    "tipe": "Passive",
+    "hp": "15-30",
+    "info": "Sakta hai dijinakkan aur dinaiki, Speed aur lompatannya bervariasi."
+  },
+  {
+    "nama": "Axolotl",
+    "tipe": "Passive",
+    "hp": 14,
+    "info": "Alive mein Cave berair, helping attacking mob neeche Sea."
+  },
+  {
+    "nama": "Allay",
+    "tipe": "Passive",
+    "hp": 20,
+    "info": "Collecting item sejenis jo given. Maujood hai mein Pillager Outpost aur Woodland Mansion."
+  },
+  {
+    "nama": "Bee",
+    "tipe": "Neutral",
+    "hp": 10,
+    "info": "Menyerbuk Flower aur bana raha Honey. Gussa waqt sarangnya diganggu."
+  },
+  {
+    "nama": "Strider",
+    "tipe": "Passive",
+    "hp": 20,
+    "info": "Walking upar lava aur sakta hai dinaiki ke sath pelana aur warped fungus on a stick."
+  }
+]

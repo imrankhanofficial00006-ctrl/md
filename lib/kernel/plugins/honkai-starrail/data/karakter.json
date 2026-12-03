@@ -1,0 +1,457 @@
+[
+  {
+    "nama": "Seele",
+    "bintang": 5,
+    "elemen": "Quantum",
+    "jalur": "Hunt",
+    "info": "Memburu ek target ke sath damage tunggal ooncha aur attack tez."
+  },
+  {
+    "nama": "Jing Yuan",
+    "bintang": 5,
+    "elemen": "Lightning",
+    "jalur": "Erudition",
+    "info": "Attacking bohot Enemy sekaligus ke sath damage area."
+  },
+  {
+    "nama": "Bronya",
+    "bintang": 5,
+    "elemen": "Wind",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Clara",
+    "bintang": 5,
+    "elemen": "Physical",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Gepard",
+    "bintang": 5,
+    "elemen": "Ice",
+    "jalur": "Preservation",
+    "info": "Protecting tim ke sath shield aur menahan attack."
+  },
+  {
+    "nama": "Bailu",
+    "bintang": 5,
+    "elemen": "Lightning",
+    "jalur": "Abundance",
+    "info": "Healing tim aur delete kar raha Effect bura."
+  },
+  {
+    "nama": "Himeko",
+    "bintang": 5,
+    "elemen": "Fire",
+    "jalur": "Erudition",
+    "info": "Attacking bohot Enemy sekaligus ke sath damage area."
+  },
+  {
+    "nama": "Welt",
+    "bintang": 5,
+    "elemen": "Imaginary",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Yanqing",
+    "bintang": 5,
+    "elemen": "Ice",
+    "jalur": "Hunt",
+    "info": "Memburu ek target ke sath damage tunggal ooncha aur attack tez."
+  },
+  {
+    "nama": "Blade",
+    "bintang": 5,
+    "elemen": "Wind",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Kafka",
+    "bintang": 5,
+    "elemen": "Lightning",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Silver Wolf",
+    "bintang": 5,
+    "elemen": "Quantum",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Luocha",
+    "bintang": 5,
+    "elemen": "Imaginary",
+    "jalur": "Abundance",
+    "info": "Healing tim aur delete kar raha Effect bura."
+  },
+  {
+    "nama": "Fu Xuan",
+    "bintang": 5,
+    "elemen": "Quantum",
+    "jalur": "Preservation",
+    "info": "Protecting tim ke sath shield aur menahan attack."
+  },
+  {
+    "nama": "Aur Heng • Imbibitor Lunae",
+    "bintang": 5,
+    "elemen": "Imaginary",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Jingliu",
+    "bintang": 5,
+    "elemen": "Ice",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Topaz & Numby",
+    "bintang": 5,
+    "elemen": "Fire",
+    "jalur": "Hunt",
+    "info": "Memburu ek target ke sath damage tunggal ooncha aur attack tez."
+  },
+  {
+    "nama": "Huohuo",
+    "bintang": 5,
+    "elemen": "Wind",
+    "jalur": "Abundance",
+    "info": "Healing tim aur delete kar raha Effect bura."
+  },
+  {
+    "nama": "Argenti",
+    "bintang": 5,
+    "elemen": "Physical",
+    "jalur": "Erudition",
+    "info": "Attacking bohot Enemy sekaligus ke sath damage area."
+  },
+  {
+    "nama": "Ruan May",
+    "bintang": 5,
+    "elemen": "Ice",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Dr. Ratio",
+    "bintang": 5,
+    "elemen": "Imaginary",
+    "jalur": "Hunt",
+    "info": "Memburu ek target ke sath damage tunggal ooncha aur attack tez."
+  },
+  {
+    "nama": "Black Swan",
+    "bintang": 5,
+    "elemen": "Wind",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Sparkle",
+    "bintang": 5,
+    "elemen": "Quantum",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Acheron",
+    "bintang": 5,
+    "elemen": "Lightning",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Aventurine",
+    "bintang": 5,
+    "elemen": "Imaginary",
+    "jalur": "Preservation",
+    "info": "Protecting tim ke sath shield aur menahan attack."
+  },
+  {
+    "nama": "Robin",
+    "bintang": 5,
+    "elemen": "Physical",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Boothill",
+    "bintang": 5,
+    "elemen": "Physical",
+    "jalur": "Hunt",
+    "info": "Memburu ek target ke sath damage tunggal ooncha aur attack tez."
+  },
+  {
+    "nama": "Firefly",
+    "bintang": 5,
+    "elemen": "Fire",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Jade",
+    "bintang": 5,
+    "elemen": "Quantum",
+    "jalur": "Erudition",
+    "info": "Attacking bohot Enemy sekaligus ke sath damage area."
+  },
+  {
+    "nama": "Yunli",
+    "bintang": 5,
+    "elemen": "Physical",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Jiaoqiu",
+    "bintang": 5,
+    "elemen": "Fire",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Feixiao",
+    "bintang": 5,
+    "elemen": "Wind",
+    "jalur": "Hunt",
+    "info": "Memburu ek target ke sath damage tunggal ooncha aur attack tez."
+  },
+  {
+    "nama": "Lingsha",
+    "bintang": 5,
+    "elemen": "Fire",
+    "jalur": "Abundance",
+    "info": "Healing tim aur delete kar raha Effect bura."
+  },
+  {
+    "nama": "Rappa",
+    "bintang": 5,
+    "elemen": "Imaginary",
+    "jalur": "Erudition",
+    "info": "Attacking bohot Enemy sekaligus ke sath damage area."
+  },
+  {
+    "nama": "Sunday",
+    "bintang": 5,
+    "elemen": "Imaginary",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Fugue",
+    "bintang": 5,
+    "elemen": "Fire",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Aglaea",
+    "bintang": 5,
+    "elemen": "Lightning",
+    "jalur": "Remembrance",
+    "info": "Memanggil memosprite ke liye helping bertarung aur de raha hai Support."
+  },
+  {
+    "nama": "Tribbie",
+    "bintang": 5,
+    "elemen": "Quantum",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Mydei",
+    "bintang": 5,
+    "elemen": "Imaginary",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Castorice",
+    "bintang": 5,
+    "elemen": "Quantum",
+    "jalur": "Remembrance",
+    "info": "Memanggil memosprite ke liye helping bertarung aur de raha hai Support."
+  },
+  {
+    "nama": "Anaxa",
+    "bintang": 5,
+    "elemen": "Wind",
+    "jalur": "Erudition",
+    "info": "Attacking bohot Enemy sekaligus ke sath damage area."
+  },
+  {
+    "nama": "Aur Heng",
+    "bintang": 4,
+    "elemen": "Wind",
+    "jalur": "Hunt",
+    "info": "Memburu ek target ke sath damage tunggal ooncha aur attack tez."
+  },
+  {
+    "nama": "March 7th",
+    "bintang": 4,
+    "elemen": "Ice",
+    "jalur": "Preservation",
+    "info": "Protecting tim ke sath shield aur menahan attack."
+  },
+  {
+    "nama": "Herta",
+    "bintang": 4,
+    "elemen": "Ice",
+    "jalur": "Erudition",
+    "info": "Attacking bohot Enemy sekaligus ke sath damage area."
+  },
+  {
+    "nama": "Asta",
+    "bintang": 4,
+    "elemen": "Fire",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Natasha",
+    "bintang": 4,
+    "elemen": "Physical",
+    "jalur": "Abundance",
+    "info": "Healing tim aur delete kar raha Effect bura."
+  },
+  {
+    "nama": "Serval",
+    "bintang": 4,
+    "elemen": "Lightning",
+    "jalur": "Erudition",
+    "info": "Attacking bohot Enemy sekaligus ke sath damage area."
+  },
+  {
+    "nama": "Shampoo",
+    "bintang": 4,
+    "elemen": "Wind",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Hook",
+    "bintang": 4,
+    "elemen": "Fire",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Pela",
+    "bintang": 4,
+    "elemen": "Ice",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Qingque",
+    "bintang": 4,
+    "elemen": "Quantum",
+    "jalur": "Erudition",
+    "info": "Attacking bohot Enemy sekaligus ke sath damage area."
+  },
+  {
+    "nama": "Tingyun",
+    "bintang": 4,
+    "elemen": "Lightning",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Wound",
+    "bintang": 4,
+    "elemen": "Physical",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Sushang",
+    "bintang": 4,
+    "elemen": "Physical",
+    "jalur": "Hunt",
+    "info": "Memburu ek target ke sath damage tunggal ooncha aur attack tez."
+  },
+  {
+    "nama": "Yukong",
+    "bintang": 4,
+    "elemen": "Imaginary",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Gallagher",
+    "bintang": 4,
+    "elemen": "Fire",
+    "jalur": "Abundance",
+    "info": "Healing tim aur delete kar raha Effect bura."
+  },
+  {
+    "nama": "Sirf",
+    "bintang": 4,
+    "elemen": "Physical",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Misha",
+    "bintang": 4,
+    "elemen": "Ice",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Guinaifen",
+    "bintang": 4,
+    "elemen": "Fire",
+    "jalur": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Xueyi",
+    "bintang": 4,
+    "elemen": "Quantum",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Lynx",
+    "bintang": 4,
+    "elemen": "Quantum",
+    "jalur": "Abundance",
+    "info": "Healing tim aur delete kar raha Effect bura."
+  },
+  {
+    "nama": "Moze",
+    "bintang": 4,
+    "elemen": "Lightning",
+    "jalur": "Hunt",
+    "info": "Memburu ek target ke sath damage tunggal ooncha aur attack tez."
+  },
+  {
+    "nama": "Trailblazer (Physical)",
+    "bintang": 5,
+    "elemen": "Physical",
+    "jalur": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Trailblazer (Fire)",
+    "bintang": 5,
+    "elemen": "Fire",
+    "jalur": "Preservation",
+    "info": "Protecting tim ke sath shield aur menahan attack."
+  },
+  {
+    "nama": "Trailblazer (Imaginary)",
+    "bintang": 5,
+    "elemen": "Imaginary",
+    "jalur": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  }
+]

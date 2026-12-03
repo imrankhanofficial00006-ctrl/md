@@ -1,0 +1,602 @@
+[
+  {
+    "question": "Planet Biggest mein Solar System hai...",
+    "options": [
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Venus"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Mother City Japan hai...",
+    "options": [
+      "Beijing",
+      "Seoul",
+      "Bangkok",
+      "Tokyo"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "question": "Kitna Result se 12 x 8?",
+    "options": [
+      "86",
+      "96",
+      "106",
+      "108"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Gas jo sab se zyada organize karein atmosfer Earth hai...",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Karbon dioksida",
+      "Hidrogen"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Proklamasi Kemerdekaan Indonesia dibacakan par Date...",
+    "options": [
+      "17 August 1945",
+      "20 May 1945",
+      "10 November 1945",
+      "1 June 1945"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "question": "Animal Fastest mein darat hai...",
+    "options": [
+      "Lion",
+      "Horse",
+      "Cheetah",
+      "Deer"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Eye Money Official Japan hai...",
+    "options": [
+      "Won",
+      "Yuan",
+      "Yen",
+      "Ringgit"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Benua terluas duniya mein hai...",
+    "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "America North"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Penemu Ball Lamp pijar hai...",
+    "options": [
+      "Nikola Tesla",
+      "Isaac Newton",
+      "Thomas Edison",
+      "Alexander Bell"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Organ Body insaan jo kaam karta hai memompa HP hai...",
+    "options": [
+      "Paru-paru",
+      "Heart",
+      "Ginjal",
+      "Heart"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "River Longest duniya mein hai...",
+    "options": [
+      "River Amazon",
+      "River Nil",
+      "River Yangtze",
+      "River Mississippi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Candi Borobudur terletak mein Province...",
+    "options": [
+      "Jawa West",
+      "Jawa East",
+      "Jawa Middle",
+      "DI Yogyakarta"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Kitna Amount Side par wake up segi aath (oktagon)?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Color jo dihasilkan se campuran Blue aur Yellow hai...",
+    "options": [
+      "Purple",
+      "Green",
+      "Orange",
+      "Red jawan"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Piramida Giza jo famous maujood hai mein Country...",
+    "options": [
+      "Meksiko",
+      "Egypt",
+      "Peru",
+      "Yunani"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Satuan Basic Current Electricity hai...",
+    "options": [
+      "Volt",
+      "Watt",
+      "Ampere",
+      "Ohm"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Animal jo known ke taur par \"King Forest\" hai...",
+    "options": [
+      "Tiger",
+      "Elephant",
+      "Lion",
+      "Wolf"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Language pemrograman jo identik ke sath logo Coffee hai...",
+    "options": [
+      "Python",
+      "Java",
+      "Ruby",
+      "PHP"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Planet jo known ke taur par \"Planet Red\" hai...",
+    "options": [
+      "Venus",
+      "Mars",
+      "Saturnus",
+      "Merkurius"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Amount Province Indonesia mein (2024) hai...",
+    "options": [
+      "34",
+      "36",
+      "38",
+      "40"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Sumpah Pemuda dibacakan par Year...",
+    "options": [
+      "1908",
+      "1928",
+      "1945",
+      "1965"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Organ jo kaam karta hai menyaring HP aur menghasilkan urine hai...",
+    "options": [
+      "Heart",
+      "Paru-paru",
+      "Ginjal",
+      "Limpa"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Mother City Australia hai...",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Kitna Result Root kuadrat se 144?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Tool Music tradisional Jawa jo played is tareeqe se hit hai...",
+    "options": [
+      "Angklung",
+      "Gamelan",
+      "Sasando",
+      "Kolintang"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Layer Earth sab se external jagah insaan rehta hai kaha jata hai...",
+    "options": [
+      "Inti Earth",
+      "Mantel Earth",
+      "Kerak Earth",
+      "Litosfer mein"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Country ke sath penduduk Most duniya mein (2024) hai...",
+    "options": [
+      "America Serikat",
+      "China",
+      "India",
+      "Indonesia"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Process Plant mengolah Food ke sath Help Light Sun kaha jata hai...",
+    "options": [
+      "Respirasi",
+      "Fotosintesis",
+      "Transpirasi",
+      "Fermentasi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Kitab suci umat Islam hai...",
+    "options": [
+      "Weda",
+      "Tripitaka",
+      "Al-Qur'an",
+      "Injil"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Kitna Amount Player inti mein ek tim Football mein Field?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Character proklamator kemerdekaan Indonesia hai Soekarno aur...",
+    "options": [
+      "Soeharto",
+      "Moh. Hatta",
+      "Sutan Sjahrir",
+      "Tan Malaka"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Air hoga membeku par Temperature kitna Degree Celsius?",
+    "options": [
+      "-10°C",
+      "0°C",
+      "10°C",
+      "100°C"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Animal jo experiencing metamorfosis sempurna hai...",
+    "options": [
+      "Grasshopper",
+      "Cockroach",
+      "Butterfly",
+      "Jangkrik"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Mother City Korea South hai...",
+    "options": [
+      "Busan",
+      "Incheon",
+      "Seoul",
+      "Daegu"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Kitna Amount Bone par Body insaan adult?",
+    "options": [
+      "186",
+      "206",
+      "226",
+      "246"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Island Biggest Indonesia mein hai...",
+    "options": [
+      "Jawa",
+      "Sumatra",
+      "Kalimantan",
+      "Sulawesi"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Writer novel \"Laskar Rainbow\" hai...",
+    "options": [
+      "Pramoedya Ananta Toer",
+      "Andrea Hirata",
+      "Tere Liye",
+      "Ahmad Tohari"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Zat Green Leaf jo kaam karta hai menyerap Light Sun kaha jata hai...",
+    "options": [
+      "Klorofil",
+      "Stomata",
+      "Xilem",
+      "Floem"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "question": "Olimpiade Season garam aakhri (2024) diselenggarakan city mein...",
+    "options": [
+      "Tokyo",
+      "London",
+      "Paris",
+      "Rio de Janeiro"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Kitna Result se 15% se 200?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Lake Biggest Indonesia mein hai...",
+    "options": [
+      "Lake Sentani",
+      "Lake Toba",
+      "Lake Singkarak",
+      "Lake Poso"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Planet jo rakhta hai Ring sab se famous hai...",
+    "options": [
+      "Jupiter",
+      "Uranus",
+      "Neptunus",
+      "Saturnus"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "question": "Language Official Country Brasil hai...",
+    "options": [
+      "Spain",
+      "Portugis",
+      "Prancis",
+      "English"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Organ pernapasan main insaan hai...",
+    "options": [
+      "Heart",
+      "Ginjal",
+      "Paru-paru",
+      "Heart"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Dance tradisional se Bali jo telling story Ramayana hai...",
+    "options": [
+      "Tari Kecak",
+      "Tari Saman",
+      "Tari Plate",
+      "Tari Jaipong"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "question": "Kitna Amount Foot par ek Spider?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Eye Money Official Country English hai...",
+    "options": [
+      "Euro",
+      "Dolar",
+      "Pound Sterling",
+      "Franc"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Penemu teori relativitas hai...",
+    "options": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Galileo Galilei",
+      "Stephen Hawking"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Mountain Highest duniya mein hai...",
+    "options": [
+      "K2",
+      "Everest",
+      "Kilimanjaro",
+      "Elbrus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Animal jo Included golongan mamalia lekin Alive sea mein hai...",
+    "options": [
+      "Shark",
+      "Whale",
+      "Ubur-ubur",
+      "Octopus"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Wayang Leather hai kesenian tradisional jo comes from se Island...",
+    "options": [
+      "Sumatra",
+      "Jawa",
+      "Kalimantan",
+      "Sulawesi"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Kitna Result se 7 Power 2?",
+    "options": [
+      "14",
+      "42",
+      "49",
+      "56"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Mother City Egypt hai...",
+    "options": [
+      "Alexandria",
+      "Kairo",
+      "Giza",
+      "Luxor"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Vitamin jo bohot mila se Ray Sun hai vitamin...",
+    "options": [
+      "A",
+      "C",
+      "D",
+      "K"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Writer Song kebangsaan Indonesia Raya hai...",
+    "options": [
+      "Ismail Marzuki",
+      "W.R. Supratman",
+      "Kusbini",
+      "C. Simanjuntak"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Kitna Amount benua duniya mein?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Tool jo use hota hai ke liye mengukur Temperature kaha jata hai...",
+    "options": [
+      "Barometer",
+      "Termometer",
+      "Higrometer",
+      "Anemometer"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Candi Prambanan hai candi bercorak agama...",
+    "options": [
+      "Islam",
+      "Buddha",
+      "Hindu",
+      "Konghucu"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "question": "Animal jo ban gaya Symbol Country Indonesia hai...",
+    "options": [
+      "Komodo",
+      "Garuda",
+      "Cendrawasih",
+      "Tiger"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "question": "Ocean terluas duniya mein hai...",
+    "options": [
+      "Ocean Atlantik",
+      "Ocean Hindia",
+      "Ocean Pasifik",
+      "Ocean Arktik"
+    ],
+    "answerIndex": 2
+  }
+]

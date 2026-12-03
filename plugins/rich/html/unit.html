@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>📏 Smart Unit Converter — Abdul MD</title><style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{margin:0;padding:12px;min-height:100vh;background:radial-gradient(circle at top,#0f1b3d 0%,#060b18 100%);color:#e6f1ff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;justify-content:center;align-items:flex-start;}
+.card{width:100%;max-width:400px;background:rgba(15,25,55,0.86);border:1px solid rgba(56,189,248,0.32);border-radius:18px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,0.58),inset 0 0 20px rgba(56,189,248,0.05);backdrop-filter:blur(10px);}
+.hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
+.title{font-size:16px;font-weight:800;color:#38bdf8;letter-spacing:.3px;}
+.brand{font-size:10px;padding:3px 9px;border-radius:99px;background:rgba(56,189,248,0.16);color:#7dd3fc;border:1px solid rgba(56,189,248,0.38);font-weight:700;}
+label{display:block;font-size:11px;color:#94a3b8;margin:8px 0 4px;font-weight:600;}
+input,select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(56,189,248,0.28);background:#070d20;color:#f8fafc;font-size:14px;outline:none;}
+input:focus,select:focus{border-color:#38bdf8;box-shadow:0 0 0 2px rgba(56,189,248,0.18);}
+.row{display:flex;gap:8px;margin-top:10px;}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;}
+.btn{background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:none;border-radius:10px;padding:10px 14px;font-weight:700;font-size:13px;cursor:pointer;box-shadow:0 4px 12px rgba(37,99,235,0.3);}
+.btn:active{transform:scale(0.96);}
+.btn-alt{background:rgba(15,23,42,0.92);border:1px solid rgba(56,189,248,0.32);color:#7dd3fc;box-shadow:none;}
+.res{margin-top:12px;background:rgba(6,11,24,0.78);border:1px solid rgba(56,189,248,0.28);border-radius:14px;padding:12px;text-align:center;}
+.res small{display:block;font-size:11px;color:#94a3b8;}
+.res b{font-size:22px;color:#38bdf8;}
+.stat{background:rgba(6,11,24,0.7);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:10px;text-align:center;}
+.stat small{display:block;font-size:10px;color:#94a3b8;margin-bottom:3px;}
+.stat b{font-size:16px;color:#f8fafc;}
+.sub{font-size:12px;color:#94a3b8;text-align:center;margin-top:8px;}
+
+</style></head><body><div class="card"><div class="hdr"><div class="title">📏 Smart Unit Converter</div><div class="brand">ABDUL MD</div></div>
+    <label>Category Select Karein</label>
+    <select id="cat" onchange="loadUnits()">
+      <option value="len">Length (Length)</option>
+      <option value="wt">Weight (Weight & Tola)</option>
+      <option value="land">Zameen (Marla / Kanal / Sq.ft)</option>
+      <option value="data">Data (KB / MB / GB / TB)</option>
+      <option value="temp">Temperature (°C / °F / K)</option>
+    </select>
+    <label>Value Enter Karein</label>
+    <input id="val" type="number" value="1" oninput="calc()">
+    <div class="grid2">
+      <div><label>Se (From)</label><select id="u1" onchange="calc()"></select></div>
+      <div><label>Mein (To)</label><select id="u2" onchange="calc()"></select></div>
+    </div>
+    <div class="res"><small>Result</small><b id="out">—</b></div>
+    </div><script>
+    const U={
+      len:{m:1,km:1000,cm:0.01,mm:0.001,ft:0.3048,in:0.0254,mile:1609.34},
+      wt:{kg:1,g:0.001,tola:0.0116638,lb:0.453592,oz:0.0283495,ton:1000},
+      land:{marla:272.25,kanal:5445,sqft:1,sqyd:9,acre:43560},
+      data:{KB:1,MB:1024,GB:1048576,TB:1073741824},
+      temp:{Celsius:1,Fahrenheit:2,Kelvin:3}
+    };
+    function loadUnits(){
+      const c=document.getElementById('cat').value, keys=Object.keys(U[c]);
+      const s1=document.getElementById('u1'), s2=document.getElementById('u2');
+      s1.innerHTML=s2.innerHTML='';
+      keys.forEach((k,i)=>{ s1.innerHTML+=`<option value="${k}">${k}</option>`; s2.innerHTML+=`<option value="${k}" ${i===1?'selected':''}>${k}</option>`; });
+      calc();
+    }
+    function calc(){
+      const c=document.getElementById('cat').value, v=parseFloat(document.getElementById('val').value);
+      const a=document.getElementById('u1').value, b=document.getElementById('u2').value;
+      if(isNaN(v)){ document.getElementById('out').textContent='—'; return; }
+      let r=0;
+      if(c==='temp'){
+        let cel=a==='Celsius'?v:a==='Fahrenheit'?(v-32)*5/9:v-273.15;
+        r=b==='Celsius'?cel:b==='Fahrenheit'?cel*9/5+32:cel+273.15;
+      } else { r=v*(U[c][a]/U[c][b]); }
+      document.getElementById('out').textContent=Number(r.toFixed(4))+' '+b;
+    }
+    loadUnits();
+    </script></body></html>

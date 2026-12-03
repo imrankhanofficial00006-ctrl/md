@@ -1,0 +1,12 @@
+ABDUL MD — ROMAN URDU EDITION
+
+KAISE CHALAYEIN:
+1. Node.js (>= 20.19.0) install karein.
+2. Terminal / Termux mein folder ke andar jayein aur `npm install` chalayein.
+3. `settings.js` aur `.env` mein apna owner number aur settings set karein.
+4. Bot chalane ke liye `npm start` ya `node bot.js` chalayein.
+
+KHASUSIYAT:
+- Mukammal Roman Urdu interface, responses, aur code comments.
+- Har jagah Abdul MD branding.
+- Faltu aur duplicate commands hata di gayi hain aur commands ko unke logic ke hisab se rename kiya gaya hai.

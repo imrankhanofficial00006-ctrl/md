@@ -1,0 +1,1512 @@
+[
+  {
+    "index": 0,
+    "soal": "Jagah, Tiket, PopCorn, Film, Building",
+    "jawaban": "BIOSKOP"
+  },
+  {
+    "index": 1,
+    "soal": "Profession, Sea, Net, Fish, Boat",
+    "jawaban": "FISHERMAN"
+  },
+  {
+    "index": 2,
+    "soal": "Shoes, Net, Racket, Kyun",
+    "jawaban": "BULUTANGKIS"
+  },
+  {
+    "index": 3,
+    "soal": "Bottle, Fruits, Sayuran, Thanda",
+    "jawaban": "FRIDGE"
+  },
+  {
+    "index": 4,
+    "soal": "Deer, Forest, Senapan, Target",
+    "jawaban": "PEMBURU"
+  },
+  {
+    "index": 5,
+    "soal": "Night, Mattress, Pillow, Merem",
+    "jawaban": "SLEEP"
+  },
+  {
+    "index": 6,
+    "soal": "Electricity, Antena, Siaran, Remot",
+    "jawaban": "TV"
+  },
+  {
+    "index": 7,
+    "soal": "Road, Sirine, Log Sick, Fast",
+    "jawaban": "AMBULAN"
+  },
+  {
+    "index": 8,
+    "soal": "Cheese, Cow, Glass, Baby",
+    "jawaban": "MILK"
+  },
+  {
+    "index": 9,
+    "soal": "Money, Pay karein, Saku, Card ATM",
+    "jawaban": "WALLET"
+  },
+  {
+    "index": 10,
+    "soal": "Object, Maling, Hand, Police, Key",
+    "jawaban": "BORGOL"
+  },
+  {
+    "index": 11,
+    "soal": "Profession, Glass pembesar, Mystery",
+    "jawaban": "DETEKTIF"
+  },
+  {
+    "index": 12,
+    "soal": "Object, Tez, Cut Fruit",
+    "jawaban": "KNIFE"
+  },
+  {
+    "index": 13,
+    "soal": "Jagah, Bhook lagi hai, Eat, Chef, Price List",
+    "jawaban": "RESTORAN"
+  },
+  {
+    "index": 14,
+    "soal": "Object, Sepasang, Right, Left, Run",
+    "jawaban": "SHOES"
+  },
+  {
+    "index": 15,
+    "soal": "Makhluk Alive, Matador, Horn",
+    "jawaban": "BANTENG"
+  },
+  {
+    "index": 16,
+    "soal": "Jagah, Building, Sleep, Key, Resepsionis",
+    "jawaban": "HOTEL"
+  },
+  {
+    "index": 17,
+    "soal": "Ring, Kejuaraan, Hand, Sports",
+    "jawaban": "TINJU"
+  },
+  {
+    "index": 18,
+    "soal": "Number, Date, Month, Year, Day",
+    "jawaban": "CALENDAR"
+  },
+  {
+    "index": 19,
+    "soal": "Activity, Air, Soap, Towel",
+    "jawaban": "BATH"
+  },
+  {
+    "index": 20,
+    "soal": "Object, Fragrant, Busa, Bath",
+    "jawaban": "SOAP"
+  },
+  {
+    "index": 21,
+    "soal": "Object, Sleep, Mattress, Lamba, Empuk",
+    "jawaban": "BOLSTER"
+  },
+  {
+    "index": 22,
+    "soal": "Object, Electricity, ON, Switch",
+    "jawaban": "LAMP"
+  },
+  {
+    "index": 23,
+    "soal": "Object, Drink, Sick, Doctor, Apotek",
+    "jawaban": "MEDICINE"
+  },
+  {
+    "index": 24,
+    "soal": "Object, Sick, Doctor, Ketiak, Degree",
+    "jawaban": "TERMOMETER"
+  },
+  {
+    "index": 25,
+    "soal": "HP, Night, Gatal, Makhluk Alive",
+    "jawaban": "MOSQUITO"
+  },
+  {
+    "index": 26,
+    "soal": "Country, Art, Ball, Pizza, Pisa",
+    "jawaban": "ITALY"
+  },
+  {
+    "index": 27,
+    "soal": "Cave, Night, Andhera, Makhuk Alive",
+    "jawaban": "KELELAWAR"
+  },
+  {
+    "index": 28,
+    "soal": "Coconut, Sand, Sea, Jagah",
+    "jawaban": "BEACH"
+  },
+  {
+    "index": 29,
+    "soal": "Object, Badut, Bachay, Birthday, Meledak",
+    "jawaban": "BALON"
+  },
+  {
+    "index": 30,
+    "soal": "Object, Nenek Magic, Office Boy",
+    "jawaban": "BROOM"
+  },
+  {
+    "index": 31,
+    "soal": "Origami, Sakura, Sumo, Sushi",
+    "jawaban": "JAPAN"
+  },
+  {
+    "index": 32,
+    "soal": "Aurat, Lip, Red, Kecantikan",
+    "jawaban": "LIPSTIK"
+  },
+  {
+    "index": 33,
+    "soal": "King, Meat, Forest, Taring",
+    "jawaban": "LION"
+  },
+  {
+    "index": 34,
+    "soal": "Wallet, ATM, Bank",
+    "jawaban": "MONEY"
+  },
+  {
+    "index": 35,
+    "soal": "Number, Time, Needle, Hand",
+    "jawaban": "ARLOJI"
+  },
+  {
+    "index": 36,
+    "soal": "Cook, Chef, Api",
+    "jawaban": "STOVE"
+  },
+  {
+    "index": 37,
+    "soal": "Cow, Sheep, Green, Field",
+    "jawaban": "GRASS"
+  },
+  {
+    "index": 38,
+    "soal": "Fried Chicken, Arab, SPBU, Katel",
+    "jawaban": "MINYAK"
+  },
+  {
+    "index": 39,
+    "soal": "Door, Cabinet, Car, Gembok",
+    "jawaban": "KEY"
+  },
+  {
+    "index": 40,
+    "soal": "Ulat, Flower, Animal",
+    "jawaban": "BUTTERFLY"
+  },
+  {
+    "index": 41,
+    "soal": "Car, Motorcycle, Bising, Polusi",
+    "jawaban": "KNALPOT"
+  },
+  {
+    "index": 42,
+    "soal": "Judge, Nail",
+    "jawaban": "HAMMER"
+  },
+  {
+    "index": 43,
+    "soal": "Radius, Reward, Wedding, Partner",
+    "jawaban": "RING"
+  },
+  {
+    "index": 44,
+    "soal": "Rice, Meat, Sumpit, Japan",
+    "jawaban": "SUSHI"
+  },
+  {
+    "index": 45,
+    "soal": "Book, Mat Noisy, Room, Read karta hai",
+    "jawaban": "LIBRARY"
+  },
+  {
+    "index": 46,
+    "soal": "TV, Battre, Halilintar, Tengangan",
+    "jawaban": "ELECTRICITY"
+  },
+  {
+    "index": 47,
+    "soal": "Driver, Street, Destination, Pay karein",
+    "jawaban": "TAXI"
+  },
+  {
+    "index": 48,
+    "soal": "Kedelai, Delicious, Cooking",
+    "jawaban": "KECAP"
+  },
+  {
+    "index": 49,
+    "soal": "Smell, Buang Air, Mard, Aurat",
+    "jawaban": "TOILET"
+  },
+  {
+    "index": 50,
+    "soal": "Bambu, China, Black, White, Llucu",
+    "jawaban": "PANDA"
+  },
+  {
+    "index": 51,
+    "soal": "Morning, Bread, Milk",
+    "jawaban": "SARAPAN"
+  },
+  {
+    "index": 52,
+    "soal": "Spider, Net, Red, Blue",
+    "jawaban": "SPIDERMAN"
+  },
+  {
+    "index": 53,
+    "soal": "Upar, Hormat, Country",
+    "jawaban": "FLAG"
+  },
+  {
+    "index": 54,
+    "soal": "Eye, Pembesar, Bakteri, Peneliti",
+    "jawaban": "MIKROSKOP"
+  },
+  {
+    "index": 55,
+    "soal": "Apolo, Month",
+    "jawaban": "ASTRONOT"
+  },
+  {
+    "index": 56,
+    "soal": "Perkakas, Vehicle, Fix",
+    "jawaban": "MONTIR"
+  },
+  {
+    "index": 57,
+    "soal": "Mobile Phone, Remot, Plus, Minus, Mainan",
+    "jawaban": "BATTRE"
+  },
+  {
+    "index": 58,
+    "soal": "Bear, Bee, Flower",
+    "jawaban": "HONEY"
+  },
+  {
+    "index": 59,
+    "soal": "Mouse, Fish, Lonceng",
+    "jawaban": "CAT"
+  },
+  {
+    "index": 60,
+    "soal": "Mendali, Trophy, No1, Win",
+    "jawaban": "CHAMPION"
+  },
+  {
+    "index": 61,
+    "soal": "Garam, Clothes, Electricity, Neat",
+    "jawaban": "SETRIKA"
+  },
+  {
+    "index": 62,
+    "soal": "Balon, Cake, Reward, Lilin",
+    "jawaban": "BIRTHDAY"
+  },
+  {
+    "index": 63,
+    "soal": "Motorcycle, Head, Pengendara",
+    "jawaban": "HELMET"
+  },
+  {
+    "index": 64,
+    "soal": "Airplane, Aurat, Friendly",
+    "jawaban": "PRAMUGARI"
+  },
+  {
+    "index": 65,
+    "soal": "Smell, Sick Stomach, Bunyi",
+    "jawaban": "KENTUT"
+  },
+  {
+    "index": 66,
+    "soal": "Setrika, Sun, Api, Jahannam",
+    "jawaban": "GARAM"
+  },
+  {
+    "index": 67,
+    "soal": "Chay, Dot, Box, Mein Kocok",
+    "jawaban": "DICE"
+  },
+  {
+    "index": 68,
+    "soal": "Color Warni, Rain",
+    "jawaban": "RAINBOW"
+  },
+  {
+    "index": 69,
+    "soal": "Sweet, Ant, Sick Tooth, Bachay",
+    "jawaban": "CANDY"
+  },
+  {
+    "index": 70,
+    "soal": "Car, Motorcycle, Brisik, Bunyi",
+    "jawaban": "KLAKSON"
+  },
+  {
+    "index": 71,
+    "soal": "Loncat, Kantung, Australia",
+    "jawaban": "KANGGURU"
+  },
+  {
+    "index": 72,
+    "soal": "Diamond, Gold, Map, Rahasaia",
+    "jawaban": "TREASURE"
+  },
+  {
+    "index": 73,
+    "soal": "Eye, Sup, Orange, Rabbit",
+    "jawaban": "CARROT"
+  },
+  {
+    "index": 74,
+    "soal": "Suntik, Needle, Red, Mosquito",
+    "jawaban": "HP"
+  },
+  {
+    "index": 75,
+    "soal": "Salty, Sea, White, Cooking",
+    "jawaban": "SALT"
+  },
+  {
+    "index": 76,
+    "soal": "Nose, Oxygen, Chest, Breath",
+    "jawaban": "PARU PARU"
+  },
+  {
+    "index": 77,
+    "soal": "Waist, Lamba",
+    "jawaban": "BELT"
+  },
+  {
+    "index": 78,
+    "soal": "Head, Medicine",
+    "jawaban": "Sar dard"
+  },
+  {
+    "index": 79,
+    "soal": "Trash, Kuman, Fly, Sick Stomach",
+    "jawaban": "FLY"
+  },
+  {
+    "index": 80,
+    "soal": "Robot, Cat Japan",
+    "jawaban": "DORAEMON"
+  },
+  {
+    "index": 81,
+    "soal": "12, Month, New Year, Natal",
+    "jawaban": "DECEMBER"
+  },
+  {
+    "index": 82,
+    "soal": "Green, Loncat, Air, Darat",
+    "jawaban": "FROG"
+  },
+  {
+    "index": 83,
+    "soal": "Back, Seleting, Book",
+    "jawaban": "BAG"
+  },
+  {
+    "index": 84,
+    "soal": "Camel, Piramid, Kaktus, Khushk",
+    "jawaban": "DESERT SAND"
+  },
+  {
+    "index": 85,
+    "soal": "White, Patla, Lap, Toilet",
+    "jawaban": "TISU"
+  },
+  {
+    "index": 86,
+    "soal": "Up Down, Jacket, Pants, Bag",
+    "jawaban": "RESLETING"
+  },
+  {
+    "index": 87,
+    "soal": "Diving, Drink, Siram, Fish",
+    "jawaban": "AIR"
+  },
+  {
+    "index": 88,
+    "soal": "Sepasang, Sun raha hai",
+    "jawaban": "EAR"
+  },
+  {
+    "index": 89,
+    "soal": "Milk, Tooth, Paper",
+    "jawaban": "WHITE"
+  },
+  {
+    "index": 90,
+    "soal": "Nose, Lamba, Jhoot, Wood",
+    "jawaban": "PINOKIO"
+  },
+  {
+    "index": 91,
+    "soal": "UFO, Planet",
+    "jawaban": "ALIEN"
+  },
+  {
+    "index": 92,
+    "soal": "Sun raha hai, Voice, Distance Door",
+    "jawaban": "PHONE"
+  },
+  {
+    "index": 93,
+    "soal": "Up, Down, Foot",
+    "jawaban": "STAIRS"
+  },
+  {
+    "index": 94,
+    "soal": "Head, Terik, Beach",
+    "jawaban": "HAT"
+  },
+  {
+    "index": 95,
+    "soal": "Bird, Airplane, Mosquito, Superman",
+    "jawaban": "FLY"
+  },
+  {
+    "index": 96,
+    "soal": "Sleep, Brisik",
+    "jawaban": "NGOROK"
+  },
+  {
+    "index": 97,
+    "soal": "North, South, Kompas, Paste kar raha hai",
+    "jawaban": "MAGNET"
+  },
+  {
+    "index": 98,
+    "soal": "Masinis, Pluit, Tiket, Rel",
+    "jawaban": "TRAIN"
+  },
+  {
+    "index": 99,
+    "soal": "Read karta hai, Eye, Letter",
+    "jawaban": "GLASSES"
+  },
+  {
+    "index": 100,
+    "soal": "Ball, Hand, Goal",
+    "jawaban": "GOALKEEPER"
+  },
+  {
+    "index": 101,
+    "soal": "Taj Expensive, Bajaj, Snake, Elephant",
+    "jawaban": "INDIA"
+  },
+  {
+    "index": 102,
+    "soal": "Card, Tongkat, Rabbit, Bird",
+    "jawaban": "SULAP"
+  },
+  {
+    "index": 103,
+    "soal": "Paper, Bird, Kampak, Oxygen",
+    "jawaban": "TREE"
+  },
+  {
+    "index": 104,
+    "soal": "Tez, Fish, Dangerous",
+    "jawaban": "PIRANHA"
+  },
+  {
+    "index": 105,
+    "soal": "Type karein, Radius, Computer, Letter",
+    "jawaban": "KEYBOARD"
+  },
+  {
+    "index": 106,
+    "soal": "Mouth, Plastic, Lamba, Drink",
+    "jawaban": "SEDOTAN"
+  },
+  {
+    "index": 107,
+    "soal": "Stir, Wheel, Donat",
+    "jawaban": "CIRCLE"
+  },
+  {
+    "index": 108,
+    "soal": "Yellow, Monkey",
+    "jawaban": "BANANA"
+  },
+  {
+    "index": 109,
+    "soal": "Api, Tiup, Cake",
+    "jawaban": "LILIN"
+  },
+  {
+    "index": 110,
+    "soal": "Baling-baling, Pilot, Cloud",
+    "jawaban": "AIRPLANE"
+  },
+  {
+    "index": 111,
+    "soal": "Koboi, Tapal, Grass",
+    "jawaban": "HORSE"
+  },
+  {
+    "index": 112,
+    "soal": "Food, Italy, Round, Roasted",
+    "jawaban": "PIZZA"
+  },
+  {
+    "index": 113,
+    "soal": "Cheese, Kincir Wind, Tulip",
+    "jawaban": "NETHERLANDS"
+  },
+  {
+    "index": 114,
+    "soal": "Duck, Chicken, Round",
+    "jawaban": "EGG"
+  },
+  {
+    "index": 115,
+    "soal": "Air, Keran, Lamba",
+    "jawaban": "PIPA"
+  },
+  {
+    "index": 116,
+    "soal": "Lendir, Nose, Mampet, Tisu",
+    "jawaban": "PILEK"
+  },
+  {
+    "index": 117,
+    "soal": "Pucuk, Drink",
+    "jawaban": "TEA"
+  },
+  {
+    "index": 118,
+    "soal": "Wallet, Identity, Address, Phone",
+    "jawaban": "BUSINESS CARD"
+  },
+  {
+    "index": 119,
+    "soal": "Baby, Kencing, Naram",
+    "jawaban": "POPOK"
+  },
+  {
+    "index": 120,
+    "soal": "Lamp kilat, Photo, Lensa",
+    "jawaban": "CAMERA"
+  },
+  {
+    "index": 121,
+    "soal": "Patla, Smooth, Needle",
+    "jawaban": "THREAD"
+  },
+  {
+    "index": 122,
+    "soal": "Object, Senar, Petik",
+    "jawaban": "GITAR"
+  },
+  {
+    "index": 123,
+    "soal": "Clothes, Pants, Jacket",
+    "jawaban": "CLOTHES"
+  },
+  {
+    "index": 124,
+    "soal": "Object, Moving, Engine",
+    "jawaban": "ROBOT"
+  },
+  {
+    "index": 125,
+    "soal": "Vehicle, Wheel 3, Car",
+    "jawaban": "BAJAJ"
+  },
+  {
+    "index": 126,
+    "soal": "Sarjana, Haji, Master",
+    "jawaban": "GELAR"
+  },
+  {
+    "index": 127,
+    "soal": "Art, Dipajang, Wall, Estetika",
+    "jawaban": "PAINTING"
+  },
+  {
+    "index": 128,
+    "soal": "Raksasa, Animal, Kadal, Indonesia",
+    "jawaban": "KOMODO"
+  },
+  {
+    "index": 129,
+    "soal": "Transportasi darat, Wheel, Wood, Horse",
+    "jawaban": "ANDONG"
+  },
+  {
+    "index": 130,
+    "soal": "School, Board, Likhein, White",
+    "jawaban": "KAPUR"
+  },
+  {
+    "index": 131,
+    "soal": "Vehicle, Transportasi, Darat, Aspal",
+    "jawaban": "ROAD"
+  },
+  {
+    "index": 132,
+    "soal": "Elektronik, Box, Frequency, Voice",
+    "jawaban": "RADIO"
+  },
+  {
+    "index": 133,
+    "soal": "Soil dekhein, Object, Roof, House",
+    "jawaban": "GENTENG"
+  },
+  {
+    "index": 134,
+    "soal": "Night Day, Wing, Black, HP",
+    "jawaban": "KELELAWAR"
+  },
+  {
+    "index": 135,
+    "soal": "Triangle, Egypt, Firaun",
+    "jawaban": "PIRAMIDA"
+  },
+  {
+    "index": 136,
+    "soal": "Butiran, Sand, Sweet",
+    "jawaban": "SUGAR"
+  },
+  {
+    "index": 137,
+    "soal": "Tool Music, Sunda, Bambu, Bunyi",
+    "jawaban": "ANGKLUNG"
+  },
+  {
+    "index": 138,
+    "soal": "Padi, Butiran, Khushk, Gabah",
+    "jawaban": "BERAS"
+  },
+  {
+    "index": 139,
+    "soal": "House, Tribe, Pegunungan, Sulawesi",
+    "jawaban": "TORAJA"
+  },
+  {
+    "index": 140,
+    "soal": "Transportasi, Air, Wood, Dayung",
+    "jawaban": "BOAT"
+  },
+  {
+    "index": 141,
+    "soal": "Morning Day, Pegunungan, Pandangan, Thanda",
+    "jawaban": "FOG"
+  },
+  {
+    "index": 142,
+    "soal": "Alas, Foot, Rope",
+    "jawaban": "SHOES"
+  },
+  {
+    "index": 143,
+    "soal": "Grass, Jenggot, Horn, Satay",
+    "jawaban": "GOAT"
+  },
+  {
+    "index": 144,
+    "soal": "Cooking, Liquid, slippery, Fried",
+    "jawaban": "MINYAK"
+  },
+  {
+    "index": 145,
+    "soal": "Round, Lempar, Kick",
+    "jawaban": "BALL"
+  },
+  {
+    "index": 146,
+    "soal": "Wheel dua, Foot, Kayuh, Sports",
+    "jawaban": "BICYCLE"
+  },
+  {
+    "index": 147,
+    "soal": "Number, Chota, Calculate karein, Tool",
+    "jawaban": "KALKULATOR"
+  },
+  {
+    "index": 148,
+    "soal": "Chota, Kelompok, Nest, Animal",
+    "jawaban": "ANT"
+  },
+  {
+    "index": 149,
+    "soal": "Beach, Animal, Invertebrata, Capit",
+    "jawaban": "CRAB"
+  },
+  {
+    "index": 150,
+    "soal": "Menghibur, Sule, Hasna",
+    "jawaban": "PELAWAK"
+  },
+  {
+    "index": 151,
+    "soal": "Mengelap, Cloth, Khushk, Bath",
+    "jawaban": "TOWEL"
+  },
+  {
+    "index": 152,
+    "soal": "Round, Lubang, Flour",
+    "jawaban": "DONAT"
+  },
+  {
+    "index": 153,
+    "soal": "Eclipse, Ray, Night",
+    "jawaban": "MONTH"
+  },
+  {
+    "index": 154,
+    "soal": "Air, Glass, House",
+    "jawaban": "WINDOW"
+  },
+  {
+    "index": 155,
+    "soal": "Wadah, Food, Broken",
+    "jawaban": "PLATE"
+  },
+  {
+    "index": 156,
+    "soal": "Animal, Bada, Cula",
+    "jawaban": "RHINO"
+  },
+  {
+    "index": 157,
+    "soal": "Building, Jagah, Hunian",
+    "jawaban": "HOUSE"
+  },
+  {
+    "index": 158,
+    "soal": "Lubang, Face, Hirup, Breath",
+    "jawaban": "NOSE"
+  },
+  {
+    "index": 159,
+    "soal": "Tree, Part Neeche",
+    "jawaban": "ROOT"
+  },
+  {
+    "index": 160,
+    "soal": "Tool, Eat, Menusuk",
+    "jawaban": "FORK"
+  },
+  {
+    "index": 161,
+    "soal": "Luabang, Air, Timba",
+    "jawaban": "SUMUR"
+  },
+  {
+    "index": 162,
+    "soal": "Part, Peeche, Animal",
+    "jawaban": "TAIL"
+  },
+  {
+    "index": 163,
+    "soal": "Surya, Earth, Source Roshan",
+    "jawaban": "SUN"
+  },
+  {
+    "index": 164,
+    "soal": "Kera, Langka, Forest",
+    "jawaban": "ORANGUTAN"
+  },
+  {
+    "index": 165,
+    "soal": "Air, Aliran, Upstream, Downstream",
+    "jawaban": "RIVER"
+  },
+  {
+    "index": 166,
+    "soal": "Fruit, Month, Santan",
+    "jawaban": "COCONUT"
+  },
+  {
+    "index": 167,
+    "soal": "Kadal, Change karein, Color",
+    "jawaban": "BUNGLON"
+  },
+  {
+    "index": 168,
+    "soal": "Company, Country, Minyak",
+    "jawaban": "PERTAMINA"
+  },
+  {
+    "index": 169,
+    "soal": "Energy, Radioaktif, Uranium",
+    "jawaban": "NUKLIR"
+  },
+  {
+    "index": 170,
+    "soal": "Science, Trait, Materi",
+    "jawaban": "PHYSICS"
+  },
+  {
+    "index": 171,
+    "soal": "Galaxy, Solar System",
+    "jawaban": "BIMASAKTI"
+  },
+  {
+    "index": 172,
+    "soal": "Music, Indonesia, Goyang, Gendang",
+    "jawaban": "DANGDUT"
+  },
+  {
+    "index": 173,
+    "soal": "Bird, Langka, Papua",
+    "jawaban": "CENDRAWASIH"
+  },
+  {
+    "index": 174,
+    "soal": "Bone Iron, Wayang, Fly, Sakti",
+    "jawaban": "GATOT GLASS"
+  },
+  {
+    "index": 175,
+    "soal": "Mentimun, Sour, Salty",
+    "jawaban": "ACAR"
+  },
+  {
+    "index": 176,
+    "soal": "Space, Wait karein, Bis",
+    "jawaban": "HALTE"
+  },
+  {
+    "index": 177,
+    "soal": "Soil, Farmer, Padi",
+    "jawaban": "RICE FIELD"
+  },
+  {
+    "index": 178,
+    "soal": "Baby, Kencing, Naram",
+    "jawaban": "POPOK"
+  },
+  {
+    "index": 179,
+    "soal": "Object, Playing, Sit, Rantai",
+    "jawaban": "AYUNAN"
+  },
+  {
+    "index": 180,
+    "soal": "Jagah, Item, Room",
+    "jawaban": "STORAGE"
+  },
+  {
+    "index": 181,
+    "soal": "Object, Jagah, Save karein, Clothes",
+    "jawaban": "CABINET"
+  },
+  {
+    "index": 182,
+    "soal": "Black, White, Rain, Melayang",
+    "jawaban": "CLOUD"
+  },
+  {
+    "index": 183,
+    "soal": "Smoke, Knalpot, Lingkungan",
+    "jawaban": "POLUSI"
+  },
+  {
+    "index": 184,
+    "soal": "Beras, Sugar, Vegetable",
+    "jawaban": "SEMBAKO"
+  },
+  {
+    "index": 185,
+    "soal": "Minyak Vegetable, Santan, Plant",
+    "jawaban": "COCONUT"
+  },
+  {
+    "index": 186,
+    "soal": "Vehicle, Kayuh, Wheel, Teen",
+    "jawaban": "BECAK"
+  },
+  {
+    "index": 187,
+    "soal": "Pelindung House, Iron, Pingir Road",
+    "jawaban": "FENCE"
+  },
+  {
+    "index": 188,
+    "soal": "Tool, Dust, Saaf",
+    "jawaban": "KEMOCENG"
+  },
+  {
+    "index": 189,
+    "soal": "Object, Puntung, Trash",
+    "jawaban": "ASBAK"
+  },
+  {
+    "index": 190,
+    "soal": "Jagah, Up/Down, Floor",
+    "jawaban": "LIFT"
+  },
+  {
+    "index": 191,
+    "soal": "Object, Stand, Lamba",
+    "jawaban": "TIANG"
+  },
+  {
+    "index": 192,
+    "soal": "Salty, White, Dish",
+    "jawaban": "SALT"
+  },
+  {
+    "index": 193,
+    "soal": "Meledak, Garam, Khoobsurat, Light",
+    "jawaban": "FLOWER API"
+  },
+  {
+    "index": 194,
+    "soal": "Event, Peresmian, Sepasang",
+    "jawaban": "MARRIAGE"
+  },
+  {
+    "index": 195,
+    "soal": "White, Blue, Menjaga",
+    "jawaban": "SECURITY GUARD"
+  },
+  {
+    "index": 196,
+    "soal": "West, East, North, South",
+    "jawaban": "KOMPAS"
+  },
+  {
+    "index": 197,
+    "soal": "Jagah, Train, Tiket",
+    "jawaban": "STATION"
+  },
+  {
+    "index": 198,
+    "soal": "Transportasi, Wheel Teen, Wood, Horse",
+    "jawaban": "DELMAN"
+  },
+  {
+    "index": 199,
+    "soal": "Bread, Stroberry, Liquid",
+    "jawaban": "SELAI"
+  },
+  {
+    "index": 200,
+    "soal": "Pelihara, Funny, Taring, Lonceng",
+    "jawaban": "CAT"
+  },
+  {
+    "index": 201,
+    "soal": "Cylinder, Air, Glass",
+    "jawaban": "GLASS"
+  },
+  {
+    "index": 202,
+    "soal": "Penggalian, Object, Kuno",
+    "jawaban": "ARKEOLOGI"
+  },
+  {
+    "index": 203,
+    "soal": "Ear, Tool, Music, Bunyi",
+    "jawaban": "EARPHONE"
+  },
+  {
+    "index": 204,
+    "soal": "Sit, Chill, Wood, Foot",
+    "jawaban": "CHAIR"
+  },
+  {
+    "index": 205,
+    "soal": "History, Wisata, Yogya",
+    "jawaban": "BOROBUDUR"
+  },
+  {
+    "index": 206,
+    "soal": "Runcing, Mouth, Food, Mengoyak",
+    "jawaban": "TARING"
+  },
+  {
+    "index": 207,
+    "soal": "Riak, Gulung, Air, Beach",
+    "jawaban": "WAVE"
+  },
+  {
+    "index": 208,
+    "soal": "Air, Moving, Thanda",
+    "jawaban": "WIND"
+  },
+  {
+    "index": 209,
+    "soal": "Animal, Langka, Forest,Kalimantan",
+    "jawaban": "LOG UTAN"
+  },
+  {
+    "index": 210,
+    "soal": "Tool, Music, Doremi, Box",
+    "jawaban": "PIANO"
+  },
+  {
+    "index": 211,
+    "soal": "Wadah, Air, Toilet, Bada",
+    "jawaban": "BUCKET"
+  },
+  {
+    "index": 212,
+    "soal": "Fruit, Orange, Round",
+    "jawaban": "ORANGE"
+  },
+  {
+    "index": 213,
+    "soal": "Hair, Neat, Rapat, Tool",
+    "jawaban": "COMB"
+  },
+  {
+    "index": 214,
+    "soal": "Box, Sleep, Empuk",
+    "jawaban": "MATTRESS"
+  },
+  {
+    "index": 215,
+    "soal": "Air, Ban, Up/Down",
+    "jawaban": "POMPA"
+  },
+  {
+    "index": 216,
+    "soal": "Patla, Tez, Thread",
+    "jawaban": "NEEDLE"
+  },
+  {
+    "index": 217,
+    "soal": "Lap, Foot, Cloth",
+    "jawaban": "KESET"
+  },
+  {
+    "index": 218,
+    "soal": "Tv, Tool, Distance Door, Siaran",
+    "jawaban": "REMOT"
+  },
+  {
+    "index": 219,
+    "soal": "Honey, Animal, Fly",
+    "jawaban": "BEE"
+  },
+  {
+    "index": 220,
+    "soal": "Animal, Wall, Melata, Nempel",
+    "jawaban": "CICAK"
+  },
+  {
+    "index": 221,
+    "soal": "Tool, Gesek, Bunyi, Music",
+    "jawaban": "BIOLA"
+  },
+  {
+    "index": 222,
+    "soal": "Lamba, Electricity, Pln",
+    "jawaban": "CABLE"
+  },
+  {
+    "index": 223,
+    "soal": "Tool, Eat, Tez",
+    "jawaban": "FORK"
+  },
+  {
+    "index": 224,
+    "soal": "Tool, Cut, Kitchen",
+    "jawaban": "KNIFE"
+  },
+  {
+    "index": 225,
+    "soal": "Api, Wood, Chota",
+    "jawaban": "KOREK"
+  },
+  {
+    "index": 226,
+    "soal": "Job, Airplane, Mengendarai",
+    "jawaban": "PILOT"
+  },
+  {
+    "index": 227,
+    "soal": "Send karein, Item, Job",
+    "jawaban": "COURIER"
+  },
+  {
+    "index": 228,
+    "soal": "Job, Calculate karein, Belanja, Shop",
+    "jawaban": "KASIR"
+  },
+  {
+    "index": 229,
+    "soal": "Pengobatan, Job, Tradisional",
+    "jawaban": "TABIB"
+  },
+  {
+    "index": 230,
+    "soal": "Job, Mengendarai, Delman",
+    "jawaban": "KUSIR"
+  },
+  {
+    "index": 231,
+    "soal": "Tree, Valley, Hill, Lebat",
+    "jawaban": "FOREST"
+  },
+  {
+    "index": 232,
+    "soal": "Bacha, Mainan, Funny",
+    "jawaban": "BONEKA"
+  },
+  {
+    "index": 233,
+    "soal": "Neck, Jewelry, Gold",
+    "jawaban": "NECKLACE"
+  },
+  {
+    "index": 234,
+    "soal": "Transportasi, Lamba, Rel",
+    "jawaban": "TRAIN"
+  },
+  {
+    "index": 235,
+    "soal": "Siaran, Signal, Tv, Tool",
+    "jawaban": "ANTENA"
+  },
+  {
+    "index": 236,
+    "soal": "Jagah, Vehicle, Storage, Area",
+    "jawaban": "PARKIRAN"
+  },
+  {
+    "index": 237,
+    "soal": "Tiup, Bunyi, Tool",
+    "jawaban": "TEROMPET"
+  },
+  {
+    "index": 238,
+    "soal": "Fruit, Round, Air, Seed",
+    "jawaban": "WATERMELON"
+  },
+  {
+    "index": 239,
+    "soal": "Jagah, Teacher, Student, Study",
+    "jawaban": "SCHOOL"
+  },
+  {
+    "index": 240,
+    "soal": "Seram, Khamosh, Jagah, Passed away",
+    "jawaban": "KUBURAN"
+  },
+  {
+    "index": 241,
+    "soal": "Airplane, Tiket, Penerbangan",
+    "jawaban": "AIRPORT"
+  },
+  {
+    "index": 242,
+    "soal": "Loreng, Weapon, War",
+    "jawaban": "SOLDIER"
+  },
+  {
+    "index": 243,
+    "soal": "Tez, Wood, Cut",
+    "jawaban": "SAW"
+  },
+  {
+    "index": 244,
+    "soal": "Tool, Meledak, Lempar, Soldier",
+    "jawaban": "GERANAT"
+  },
+  {
+    "index": 245,
+    "soal": "Box, Computer, Screen, Resolusi",
+    "jawaban": "MONITOR"
+  },
+  {
+    "index": 246,
+    "soal": "Box, Glass, House, Samne",
+    "jawaban": "WINDOW"
+  },
+  {
+    "index": 247,
+    "soal": "Rice Field, Farmer, Soil, Tool",
+    "jawaban": "CANGKUL"
+  },
+  {
+    "index": 248,
+    "soal": "Dorong, Merchant, Tool, Wheel",
+    "jawaban": "GEROBAK"
+  },
+  {
+    "index": 249,
+    "soal": "Animal, Neck, Ooncha, Brown",
+    "jawaban": "GIRAFFE"
+  },
+  {
+    "index": 250,
+    "soal": "Bunyi, Cat, Object, Neck",
+    "jawaban": "LONCENG"
+  },
+  {
+    "index": 251,
+    "soal": "Tez, Paper, Cut, Tool",
+    "jawaban": "SCISSORS"
+  },
+  {
+    "index": 252,
+    "soal": "Animal, Carrot, Loncat",
+    "jawaban": "RABBIT"
+  },
+  {
+    "index": 253,
+    "soal": "Working, Jagah, Employee",
+    "jawaban": "OFFICE"
+  },
+  {
+    "index": 254,
+    "soal": "Jagah, Medicine, Sell karein, Racikan",
+    "jawaban": "APOTEK"
+  },
+  {
+    "index": 255,
+    "soal": "Hospital, Merawat, Job",
+    "jawaban": "SUSTER"
+  },
+  {
+    "index": 256,
+    "soal": "Hifazat karna, Aurat, Security",
+    "jawaban": "POLWAN"
+  },
+  {
+    "index": 257,
+    "soal": "Suntik, Medicine, Check karein, Job",
+    "jawaban": "DOCTOR"
+  },
+  {
+    "index": 258,
+    "soal": "Tez, Kesaktria, Weapon",
+    "jawaban": "SWORD"
+  },
+  {
+    "index": 259,
+    "soal": "Light, Night, Tool, Batterai",
+    "jawaban": "SENTER"
+  },
+  {
+    "index": 260,
+    "soal": "Alas, Food, Round, Glass",
+    "jawaban": "PLATE"
+  },
+  {
+    "index": 261,
+    "soal": "Serut, Wood, Likh raha hai, Tool",
+    "jawaban": "PENCIL"
+  },
+  {
+    "index": 262,
+    "soal": "Alas, Foot, Rubber",
+    "jawaban": "SANDAL"
+  },
+  {
+    "index": 263,
+    "soal": "Crab, Hama Rice Field, Fresh water",
+    "jawaban": "YUYU"
+  },
+  {
+    "index": 264,
+    "soal": "Bird, Black, Peniru",
+    "jawaban": "BEO"
+  },
+  {
+    "index": 265,
+    "soal": "Rekening, Keuangan, Job",
+    "jawaban": "AKUNTAN"
+  },
+  {
+    "index": 266,
+    "soal": "Bergelambir, Tungkai, Lamba, Bada",
+    "jawaban": "KALKUN"
+  },
+  {
+    "index": 267,
+    "soal": "Tekhnology, Merancang, Job",
+    "jawaban": "INSINYUR"
+  },
+  {
+    "index": 268,
+    "soal": "Capit, Red, Foot 10",
+    "jawaban": "CRAB"
+  },
+  {
+    "index": 269,
+    "soal": "Mercedez Benz, Wall Berlin, Nazi",
+    "jawaban": "GERMANY"
+  },
+  {
+    "index": 270,
+    "soal": "Ship, Captain, Perwira",
+    "jawaban": "NAHKODA"
+  },
+  {
+    "index": 271,
+    "soal": "Gwyneth Paltrow, Paul Bettany, Johnny Depp",
+    "jawaban": "MORTDECAI"
+  },
+  {
+    "index": 272,
+    "soal": "Back Melengkung, Dikonsumsi, Animal Sea",
+    "jawaban": "SHRIMP"
+  },
+  {
+    "index": 273,
+    "soal": "Penyunting, News, Naskah",
+    "jawaban": "EDITOR"
+  },
+  {
+    "index": 274,
+    "soal": "Meat Red, Perenang, Handal, Fish",
+    "jawaban": "TUNA"
+  },
+  {
+    "index": 275,
+    "soal": "Berilmu, Pengajar, School",
+    "jawaban": "TEACHER"
+  },
+  {
+    "index": 276,
+    "soal": "Job, Peraga, Product",
+    "jawaban": "MODEL"
+  },
+  {
+    "index": 277,
+    "soal": "Help, Law, Terdakwa",
+    "jawaban": "LAWYER"
+  },
+  {
+    "index": 278,
+    "soal": "Neck Lamba, Itik, White",
+    "jawaban": "SWAN"
+  },
+  {
+    "index": 279,
+    "soal": "Molusca, Slow, Bekicot",
+    "jawaban": "SIPUT"
+  },
+  {
+    "index": 280,
+    "soal": "District, Pns, Pemimpin",
+    "jawaban": "BUPATI"
+  },
+  {
+    "index": 281,
+    "soal": "Lipan, Nokturnal, Poisonous",
+    "jawaban": "KELABANG"
+  },
+  {
+    "index": 282,
+    "soal": "Black, Sea, Thorny",
+    "jawaban": "PIG SEA"
+  },
+  {
+    "index": 283,
+    "soal": "Butir, Air, Sky",
+    "jawaban": "RAIN"
+  },
+  {
+    "index": 284,
+    "soal": "Keyboard, Monitor, Wifi",
+    "jawaban": "LAPTOP"
+  },
+  {
+    "index": 285,
+    "soal": "Log, Disease, Healed",
+    "jawaban": "DOCTOR"
+  },
+  {
+    "index": 286,
+    "soal": "Fruit, Green, Red",
+    "jawaban": "WATERMELON"
+  },
+  {
+    "index": 287,
+    "soal": "Sports, Feather, Tangkis",
+    "jawaban": "BADMINTON"
+  },
+  {
+    "index": 288,
+    "soal": "Triangle, Stone, Firaun",
+    "jawaban": "PIRAMIDA"
+  },
+  {
+    "index": 289,
+    "soal": "Candi, Megah, Buddha",
+    "jawaban": "BOROBUDUR"
+  },
+  {
+    "index": 290,
+    "soal": "Sansekerta, Ideologi Country",
+    "jawaban": "PANCASILA"
+  },
+  {
+    "index": 291,
+    "soal": "Mountain, Jawa, Highest",
+    "jawaban": "SEMERU"
+  },
+  {
+    "index": 292,
+    "soal": "Samudera, Terluas, World",
+    "jawaban": "PASIFIK"
+  },
+  {
+    "index": 293,
+    "soal": "Bird, Symbol, Country",
+    "jawaban": "GARUDA"
+  },
+  {
+    "index": 294,
+    "soal": "Object, Roof, House",
+    "jawaban": "GENTENG"
+  },
+  {
+    "index": 295,
+    "soal": "Mountain, Highest, World",
+    "jawaban": "EVEREST"
+  },
+  {
+    "index": 296,
+    "soal": "Penggalian, Object, Kuno",
+    "jawaban": "ARKEOLOGI"
+  },
+  {
+    "index": 297,
+    "soal": "Kera, Nose, Bada",
+    "jawaban": "BEKANTAN"
+  },
+  {
+    "index": 298,
+    "soal": "Port, Airplane, Fly",
+    "jawaban": "AIRPORT"
+  },
+  {
+    "index": 299,
+    "soal": "Animal, Neck, Lamba",
+    "jawaban": "GIRAFFE"
+  },
+  {
+    "index": 300,
+    "soal": "Pool, Bada, Buatan",
+    "jawaban": "WADUK"
+  },
+  {
+    "index": 301,
+    "soal": "Fruit, Leather, Duri",
+    "jawaban": "DURIAN"
+  }
+]

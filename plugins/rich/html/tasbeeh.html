@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>📿 Digital Tasbeeh — Abdul MD</title><style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;touch-action:manipulation;}
+body{margin:0;padding:12px;min-height:100vh;background:radial-gradient(circle at top,#0f1b3d 0%,#060b18 100%);color:#e6f1ff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;justify-content:center;align-items:flex-start;}
+.card{width:100%;max-width:390px;background:rgba(15,25,55,0.82);border:1px solid rgba(56,189,248,0.3);border-radius:18px;padding:16px;box-shadow:0 12px 35px rgba(0,0,0,0.55);backdrop-filter:blur(10px);}
+.hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
+.title{font-size:16px;font-weight:800;color:#38bdf8;}
+.brand{font-size:10px;padding:3px 9px;border-radius:99px;background:rgba(56,189,248,0.16);color:#7dd3fc;border:1px solid rgba(56,189,248,0.35);font-weight:700;}
+.btn{background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:none;border-radius:10px;padding:10px 14px;font-weight:700;font-size:13px;cursor:pointer;}
+.btn:active{transform:scale(0.96);}
+.btn-alt{background:rgba(30,41,59,0.9);border:1px solid rgba(56,189,248,0.3);color:#7dd3fc;}
+.row{display:flex;gap:8px;margin-top:10px;}
+.sub{font-size:12px;color:#94a3b8;text-align:center;margin-top:8px;}
+
+
+    .zkr{text-align:center;font-size:17px;font-weight:700;color:#7dd3fc;margin:6px 0;}
+    .cnt{text-align:center;font-size:56px;font-weight:900;color:#38bdf8;margin:10px 0;}
+    .tap{width:100%;height:78px;border-radius:16px;border:2px solid #38bdf8;background:linear-gradient(135deg,#0369a1,#1d4ed8);color:#fff;font-size:18px;font-weight:800;cursor:pointer;}
+    .tap:active{transform:scale(0.97);}
+    </style></head><body><div class="card"><div class="hdr"><div class="title">📿 Digital Tasbeeh</div><div class="brand">ABDUL MD</div></div>
+    <div class="zkr" id="zk">سُبْحَانَ اللّٰہِ (SubhanAllah)</div>
+    <div class="cnt" id="cnt">0</div>
+    <button class="tap" onclick="tap()">TAP KAREIN 📿</button>
+    <div class="row">
+      <button class="btn btn-alt" style="flex:1" onclick="setZ('سُبْحَانَ اللّٰہِ (SubhanAllah)')">SubhanAllah</button>
+      <button class="btn btn-alt" style="flex:1" onclick="setZ('اَلْحَمْدُ لِلّٰہِ (Alhamdulillah)')">Alhamdulillah</button>
+    </div>
+    <div class="row">
+      <button class="btn btn-alt" style="flex:1" onclick="setZ('اَللّٰہُ اَکْبَرُ (Allahu Akbar)')">Allahu Akbar</button>
+      <button class="btn" onclick="rst()">↻ Reset</button>
+    </div>
+    </div><script>
+    let n=0;
+    function tap(){ n++; document.getElementById('cnt').textContent=n; }
+    function rst(){ n=0; document.getElementById('cnt').textContent=0; }
+    function setZ(t){ document.getElementById('zk').textContent=t; rst(); }
+    </script></body></html>

@@ -1,0 +1,32 @@
+// cr: Abdul MD
+// Feature _hooks — code inti mein engine/engine2
+module.exports = require("../../lib/adapter/e2.js").hook([
+  "_system/_totalchat-listener",
+  "ai/aipaimon",
+  "fun/fun-cap",
+  "game/akinator",
+  "game/game-bom-ans",
+  "game/game-caklontong_ans",
+  "game/game-sambungkata",
+  "game/game-suitpvp-ans",
+  "game/game-tebakbendera",
+  "game/game-tebakheroml",
+  "game/game-tebakjkt",
+  "game/game-tebakkata",
+  "game/game-tebaksurah",
+  "game/game-tebakwarna",
+  "game/game-tekateki",
+  "group/anti-unadmin",
+  "group/autosholat",
+  "group/bungkam",
+  "group/group-addlist",
+  "info/JKT48",
+  "info/cuaca",
+  "misc/notifberita",
+  "owner/swch",
+  "search/stickersearch",
+  "sticker/stickerly",
+  "store/store-addlist",
+  "tools/tools-antidana",
+  "tools/tth"
+])

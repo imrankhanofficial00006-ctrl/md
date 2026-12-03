@@ -1,0 +1,49 @@
+{
+  "62812": {
+    "jid": "62812",
+    "name": "Unknown",
+    "number": "62812",
+    "energi": 100002,
+    "isPremium": false,
+    "isBanned": false,
+    "exp": 1000,
+    "level": 1,
+    "koin": 5000,
+    "unlockedFeatures": [],
+    "registeredAt": "2026-11-19T19:45:15.406Z",
+    "lastSeen": "2026-11-19T19:46:19.905Z",
+    "cooldowns": {},
+    "clanId": null,
+    "isRegistered": false,
+    "regName": null,
+    "regAge": null,
+    "regGender": null,
+    "rpg": {
+      "lastDaily": 1795117579904,
+      "stamina": 100,
+      "idol": {
+        "fans": 0,
+        "loyalty": 50,
+        "songsOwned": {},
+        "costumesOwned": [],
+        "costumeWorn": null,
+        "oshi": null,
+        "stats": {
+          "vocal": 0,
+          "dance": 0,
+          "performance": 0,
+          "charm": 0
+        },
+        "achievements": [],
+        "totalStages": 0,
+        "showdownWins": 0,
+        "showdownLosses": 0,
+        "dailyMission": null,
+        "groupName": null
+      }
+    },
+    "inventory": {},
+    "claudeSession": "Ai_1795117515406",
+    "access": []
+  }
+}

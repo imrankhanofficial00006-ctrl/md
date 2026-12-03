@@ -1,0 +1,177 @@
+[
+  {
+    "nama": "Blade of Despair",
+    "tipe": "Attack",
+    "info": "Damage fisik bohat bada, cocok ke liye build end."
+  },
+  {
+    "nama": "Demon Hunter Sword",
+    "tipe": "Attack",
+    "info": "Add kar raha damage Basic aur damage Percentage HP Enemy."
+  },
+  {
+    "nama": "Blade of the Heptaseas",
+    "tipe": "Attack",
+    "info": "Add kar raha damage fisik aur de raha hai Reserve attack."
+  },
+  {
+    "nama": "Windtalker",
+    "tipe": "Attack",
+    "info": "Add kar raha Speed Attack aur Effect kilat par attack Basic."
+  },
+  {
+    "nama": "Berserker's Fury",
+    "tipe": "Attack",
+    "info": "Add kar raha crit aur damage fisik."
+  },
+  {
+    "nama": "Golden Staff",
+    "tipe": "Attack",
+    "info": "Add kar raha Speed Attack aur menghancurkan HP Enemy."
+  },
+  {
+    "nama": "Endless Battle",
+    "tipe": "Attack",
+    "info": "Add kar raha damage aur lifesteal, cocok ke liye fighter."
+  },
+  {
+    "nama": "Haas's Claws",
+    "tipe": "Attack",
+    "info": "Lifesteal ke liye jangka lamba."
+  },
+  {
+    "nama": "Malefic Roar",
+    "tipe": "Attack",
+    "info": "Add kar raha penetrasi armor ke liye melawan tank."
+  },
+  {
+    "nama": "Scarlet Phantom",
+    "tipe": "Attack",
+    "info": "Add kar raha Speed Attack aur crit."
+  },
+  {
+    "nama": "Corrosion Scythe",
+    "tipe": "Attack",
+    "info": "Add kar raha Speed Attack aur Effect perlambatan."
+  },
+  {
+    "nama": "Lightning Truncheon",
+    "tipe": "Magic",
+    "info": "Add kar raha damage Magic aur burst berantai."
+  },
+  {
+    "nama": "Holy Crystal",
+    "tipe": "Magic",
+    "info": "Add kar raha damage Magic bada."
+  },
+  {
+    "nama": "Divine Glaive",
+    "tipe": "Magic",
+    "info": "Add kar raha penetrasi Magic ke liye melawan tank."
+  },
+  {
+    "nama": "Genius Wand",
+    "tipe": "Magic",
+    "info": "Kam kar raha hai resistensi Magic Enemy."
+  },
+  {
+    "nama": "Glowing Wand",
+    "tipe": "Magic",
+    "info": "De raha hai damage berkelanjutan (burn) par Enemy."
+  },
+  {
+    "nama": "Clock of Destiny",
+    "tipe": "Magic",
+    "info": "Add kar raha kahan aur HP, stat badh gaya seiring waqt."
+  },
+  {
+    "nama": "Concentrated Energy",
+    "tipe": "Magic",
+    "info": "Add kar raha damage Magic aur HP."
+  },
+  {
+    "nama": "Blood Wings",
+    "tipe": "Magic",
+    "info": "Add kar raha damage aur shield waqt HP neecha."
+  },
+  {
+    "nama": "Immortality",
+    "tipe": "Defense",
+    "info": "Alive wapis baad Dead ke sath HP kuch hissa."
+  },
+  {
+    "nama": "Athena's Shield",
+    "tipe": "Defense",
+    "info": "Add kar raha resistensi Magic aur shield waqt received damage Magic."
+  },
+  {
+    "nama": "Antique Cuirass",
+    "tipe": "Defense",
+    "info": "Add kar raha armor aur kam kar raha hai attack Basic Enemy."
+  },
+  {
+    "nama": "Brute Force Breastplate",
+    "tipe": "Defense",
+    "info": "Add kar raha armor aur HP aur de raha hai damage back."
+  },
+  {
+    "nama": "Radiant Armor",
+    "tipe": "Defense",
+    "info": "Add kar raha resistensi Magic aur menembus damage Magic."
+  },
+  {
+    "nama": "Twilight Armor",
+    "tipe": "Defense",
+    "info": "Kam kar raha hai damage berlebih se attack fatal."
+  },
+  {
+    "nama": "Oracle",
+    "tipe": "Defense",
+    "info": "Add kar raha Effect heal aur shield ke liye tim."
+  },
+  {
+    "nama": "Dominance Ice",
+    "tipe": "Defense",
+    "info": "Kam kar raha hai Speed Attack Enemy mein taqreeban."
+  },
+  {
+    "nama": "Cursed Helmet",
+    "tipe": "Defense",
+    "info": "De raha hai damage area Magic aur HP."
+  },
+  {
+    "nama": "Guardian Helmet",
+    "tipe": "Defense",
+    "info": "Add kar raha HP aur regenerasi HP."
+  },
+  {
+    "nama": "Rapid Boots",
+    "tipe": "Movement",
+    "info": "Shoes Speed gerak Basic."
+  },
+  {
+    "nama": "Tough Boots",
+    "tipe": "Movement",
+    "info": "Kam kar raha hai lamanya crowd control."
+  },
+  {
+    "nama": "Magic Shoes",
+    "tipe": "Movement",
+    "info": "Kam kar raha hai cooldown skill ke liye mage aur support."
+  },
+  {
+    "nama": "Arcane Boots",
+    "tipe": "Movement",
+    "info": "Add kar raha penetrasi Magic."
+  },
+  {
+    "nama": "Warrior Boots",
+    "tipe": "Movement",
+    "info": "Add kar raha armor ke liye tank aur fighter."
+  },
+  {
+    "nama": "Demon Shoes",
+    "tipe": "Movement",
+    "info": "Add kar raha kahan aur Magic."
+  }
+]

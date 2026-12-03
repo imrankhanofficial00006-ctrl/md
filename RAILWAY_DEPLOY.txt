@@ -1,0 +1,23 @@
+ABDUL MD — RAILWAY DEPLOYMENT GUIDE (10-SERVER PORTAL)
+
+1. Push the Abdul_MD repo to GitHub (never commit .env — use .env.example as reference).
+2. Railway Service -> Variables -> Raw Editor:
+   - PORT=3000
+   - TZ=Asia/Karachi
+   - DATA_DIR=/app/data
+   - OWNER_NUMBER=923554604588
+   - OWNER_MENU_PASSWORD=<strong password>
+   - PAIRING_CODE=ABDULMD1
+   - YT_COOKIES_B64=<single-line Base64 of your cookies.txt (optional, fixes YouTube 403/bot-check)>
+   - YTDLP_PROXY=<optional proxy URL>
+   - RCH_BOOST_URL=<optional SMM Panel API v2 URL for 2,000+ channel reactions>
+   - RCH_BOOST_KEY=<optional SMM Panel API key>
+   - RCH_BOOST_SERVICE=<optional comma-separated WhatsApp Channel Reaction service IDs>
+3. Railway Service -> Volumes -> Add Volume:
+   - Mount Path: /app/data
+   - Persists Main Bot session, all 10 Server user sessions, and database/.
+4. Railway Service -> Settings -> Networking -> Generate Domain (Port 3000).
+5. First-Time Setup:
+   - Open your Railway website -> click "Menu" -> enter OWNER_MENU_PASSWORD.
+   - Pair the Main Bot (OWNER_NUMBER) once (Code or QR).
+   - Sessions now persist across Railway redeploys automatically!

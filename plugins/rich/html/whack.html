@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>🔨 Chuha Maaro Arcade — Abdul MD</title>
+<style>
+* { box-sizing: border-box; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+body {
+  margin: 0; padding: 12px; min-height: 100vh;
+  background: radial-gradient(circle at top, #0f1b3d 0%, #070b18 100%);
+  color: #e6f1ff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+}
+.card {
+  width: 100%; max-width: 390px;
+  background: rgba(15, 25, 55, 0.78);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-radius: 18px; padding: 14px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55), inset 0 0 20px rgba(56, 189, 248, 0.06);
+  backdrop-filter: blur(10px);
+}
+.hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.title { font-size: 16px; font-weight: 800; color: #38bdf8; letter-spacing: 0.4px; }
+.brand { font-size: 10px; padding: 3px 8px; border-radius: 99px; background: rgba(56,189,248,0.16); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.35); font-weight: 700; }
+.stats { display: flex; gap: 8px; margin-bottom: 10px; }
+.stat { flex: 1; background: rgba(7, 11, 24, 0.65); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 6px 8px; text-align: center; }
+.stat small { display: block; font-size: 10px; color: #94a3b8; }
+.stat b { font-size: 16px; color: #f8fafc; }
+canvas { display: block; width: 100%; border-radius: 12px; background: #050814; border: 1px solid rgba(56,189,248,0.25); }
+.btn {
+  background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; border: none;
+  border-radius: 10px; padding: 10px 14px; font-weight: 700; font-size: 13px; cursor: pointer;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+}
+.btn:active { transform: scale(0.96); }
+.btn-row { display: flex; gap: 8px; margin-top: 10px; justify-content: center; }
+.dpad { display: grid; grid-template-columns: repeat(3, 56px); gap: 6px; justify-content: center; margin-top: 10px; }
+.dpad button { height: 46px; border-radius: 10px; border: 1px solid rgba(56,189,248,0.35); background: rgba(15,23,42,0.9); color: #38bdf8; font-size: 18px; font-weight: 700; cursor: pointer; }
+.dpad button:active { background: #0284c7; color: #fff; }
+.msg { text-align: center; font-size: 12px; color: #94a3b8; margin-top: 8px; min-height: 18px; }
+
+
+    .wg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+    .wh{aspect-ratio:1;border-radius:14px;background:#0f172a;border:1px solid rgba(56,189,248,0.3);display:flex;align-items:center;justify-content:center;font-size:34px;cursor:pointer;}
+    .wh.up{background:#1e3a8a;border-color:#38bdf8;}
+    </style>
+</head>
+<body>
+<div class="card">
+  <div class="hdr">
+    <div class="title">🔨 Chuha Maaro Arcade</div>
+    <div class="brand">ABDUL MD</div>
+  </div>
+  
+    <div class="stats">
+      <div class="stat"><small>Score</small><b id="sc">0</b></div>
+      <div class="stat"><small>Waqt</small><b id="tm">30s</b></div>
+    </div>
+    <div id="g" class="wg"></div>
+    <div class="msg" id="st">Jitne zyada chuhay maar sakein maarein!</div>
+    <div class="btn-row"><button class="btn" onclick="start()">▶ Start Karein</button></div>
+    
+</div>
+<script>
+    let sc=0,tm=30,cur=-1,t1,t2;
+    const g=document.getElementById('g');
+    for(let i=0;i<9;i++){ const d=document.createElement('div'); d.className='wh'; d.onclick=()=>hit(i); g.appendChild(d); }
+    function draw(){ [...g.children].forEach((el,i)=>{ el.className='wh'+(i===cur?' up':''); el.textContent=i===cur?'🐹':'🕳️'; }); }
+    function hit(i){ if(i===cur&&tm>0){ sc+=10; cur=-1; document.getElementById('sc').textContent=sc; draw(); } }
+    function start(){
+      clearInterval(t1); clearInterval(t2); sc=0; tm=30;
+      document.getElementById('sc').textContent=0; document.getElementById('tm').textContent='30s';
+      document.getElementById('st').textContent='Tezi se chuhay par tap karein! 🔨';
+      t1=setInterval(()=>{ cur=Math.floor(Math.random()*9); draw(); },650);
+      t2=setInterval(()=>{
+        tm--; document.getElementById('tm').textContent=tm+'s';
+        if(tm<=0){ clearInterval(t1); clearInterval(t2); cur=-1; draw(); document.getElementById('st').textContent='Waqt Khatam! Aap ka Score: '+sc+' 🏆'; }
+      },1000);
+    }
+    draw();
+    </script>
+</body>
+</html>

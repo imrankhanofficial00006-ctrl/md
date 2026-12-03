@@ -1,0 +1,241 @@
+// cr: Abdul MD
+// internet/wallpaper — ek file: metadata + code feature (gabungan se engine7/plugins/internet/wallpaper.js)
+const __hm = require("../../lib/adapter/e7.js")
+const __meta = {
+  "name": "wallcraft",
+  "command": [
+    "wallcraft",
+    "wallcraftsearch",
+    "walcraft",
+    "wallpaperscraft"
+  ],
+  "category": "tools",
+  "desc": "search karein aur Download wallpaper HD se Wallcraft",
+  "usage": ".wallcraft <query>",
+  "owner": false,
+  "group": false,
+  "private": false,
+  "premium": false,
+  "cooldown": 5,
+  "energi": 1,
+  "needs": {
+    "apikeys": [],
+    "scrapers": [],
+    "assets": []
+  }
+}
+const __vdir = require('path').join(__dirname, "../../lib/ext/plugins/internet").split('\\').join('/')
+module.exports = __hm.plugin("internet/wallpaper", __meta, async function () {
+  const __dirname = __vdir, __filename = __vdir + '/wallpaper.js'
+  const __hmDef = (m) => (m && m.__esModule ? m.default : m);
+  const __hmExports = {};
+  /*
+    @ Base: https://play.google.com/store/apps/details?id=com.wallpaperscraft.wallpaper
+    @ Author: Abdul MD
+    @ Note: Search and get wallpaper from Wallcraft application.
+  */
+  
+  const axios = __hmDef(require("axios"));
+  
+  const wallcraft = {
+    search: async (query) => {
+      const config = {
+        method: 'GET',
+        url: `https://api-uc.wallpaperscraft.com/images?screen%5Bwidth%5D=720&screen%5Bheight%5D=1280&lang=en&limit=60&types%5B%5D=free&types%5B%5D=private&offset=0&query=${encodeURIComponent(query)}&cost_variant=android_cost_1&sort=rating&uploader_types%5B%5D=wlc&uploader_types%5B%5D=user&uploader_types%5B%5D=wlc_ai_art`,
+        headers: {
+          'User-Agent': 'wallpaperscraft-android/3.56.0',
+          'Connection': 'Keep-Alive',
+          'Accept-Encoding': 'gzip',
+          'X-APP-VERSION': 'Android-35600',
+          'X-AppCheck-Token': ''
+        }
+      };
+      try {
+        const response = await axios.request(config);
+        const items = response.data?.items || [];
+        return items.map(item => ({
+          id: item.id,
+          author: item.author,
+          description: item.description,
+          rating: item.rating,
+          downloads: item.downloads,
+          favorites: item.favorites,
+          tags: item.tags,
+          uploaded_at: item.uploaded_at,
+          uploader_type: item.uploader_type,
+          urls: {
+            adapted: item.variations?.adapted?.url || null,
+            adapted_landscape: item.variations?.adapted_landscape?.url || null,
+            original: item.variations?.original?.url || null,
+            preview_small: item.variations?.preview_small?.url || null
+          }
+        }));
+      } catch (e) {
+        console.error('[Wallcraft Talash Error]', e);
+        return [];
+      }
+    },
+  
+    searchByRating: async (type) => {
+      const typeAliases = {
+        'new': 'new_users_x',
+        'popular': 'popular_x',
+        'top_rated': 'total_x'
+      };
+  
+      const mappedType = typeAliases[type.toLowerCase()];
+      if (!mappedType) return [];
+  
+      const config = {
+        method: 'GET',
+        url: `https://users-data-api.wallpaperscraft.com/rating?screen%5Bwidth%5D=720&screen%5Bheight%5D=1280&rating_type=${mappedType}`,
+        headers: {
+          'User-Agent': 'wallpaperscraft-android/3.56.0',
+          'Connection': 'Keep-Alive',
+          'Accept-Encoding': 'gzip',
+          'Authorization': 'Bearer null',
+          'X-APP-VERSION': 'Android-35600',
+          'X-AppCheck-Token': ''
+        }
+      };
+  
+      try {
+        const response = await axios.request(config);
+        return response.data;
+      } catch (e) {
+        console.error('[Wallcraft Rating Error]', e);
+        return [];
+      }
+    },
+  
+    searchByCategory: async (category) => {
+      const categoryUrls = {
+        'video': 'https://api-uc.wallpaperscraft.com/live-images?screen%5Bwidth%5D=720&screen%5Bheight%5D=1280&lang=en&sort=rating&offset=0&limit=10&age=21&content_type=android_video&cost_variant=android_cost_1',
+        'parallax': 'https://api-uc.wallpaperscraft.com/parallax-images?resolution=hd&sort=rating&offset=0&limit=60&age=21&cost_variant=android_cost_1',
+        'ai_art': 'https://api-uc.wallpaperscraft.com/images?screen%5Bwidth%5D=720&screen%5Bheight%5D=1280&lang=en&limit=60&types%5B%5D=private&offset=0&sort=rating&cost_variant=android_cost_1&age=21&uploader_types%5B%5D=wlc_ai_art',
+        'exclusive': 'https://api-uc.wallpaperscraft.com/images?screen%5Bwidth%5D=720&screen%5Bheight%5D=1280&lang=en&limit=60&types%5B%5D=private&offset=0&sort=rating&cost_variant=android_cost_1&age=21&uploader_types%5B%5D=wlc'
+      };
+  
+      const url = categoryUrls[category.toLowerCase()];
+      if (!url) return [];
+  
+      const config = {
+        method: 'GET',
+        url: url,
+        headers: {
+          'User-Agent': 'wallpaperscraft-android/3.56.0',
+          'Connection': 'Keep-Alive',
+          'Accept-Encoding': 'gzip',
+          'X-APP-VERSION': 'Android-35600',
+          'X-AppCheck-Token': ''
+        }
+      };
+  
+      try {
+        const response = await axios.request(config);
+        if (category === 'video' || category === 'parallax') {
+          return response.data;
+        } else {
+          const items = response.data?.items || [];
+          return items.map(item => ({
+            id: item.id,
+            author: item.author,
+            description: item.description,
+            rating: item.rating,
+            downloads: item.downloads,
+            favorites: item.favorites,
+            tags: item.tags,
+            uploaded_at: item.uploaded_at,
+            uploader_type: item.uploader_type,
+            urls: {
+              adapted: item.variations?.adapted?.url || null,
+              adapted_landscape: item.variations?.adapted_landscape?.url || null,
+              original: item.variations?.original?.url || null,
+              preview_small: item.variations?.preview_small?.url || null
+            }
+          }));
+        }
+      } catch (e) {
+        console.error('[Wallcraft Category Error]', e);
+        return [];
+      }
+    }
+  };
+  
+  const pluginConfig = {
+    name: 'wallcraft',
+    alias: ['wallcraftsearch', 'walcraft', 'wallpaperscraft'],
+    category: 'tools',
+    description: 'Talash kar raha aur Download kar raha wallpaper HD se Wallcraft',
+    usage: '.wallcraft <query>',
+    example: '.wallcraft cyber city',
+    isOwner: false,
+    isPremium: false,
+    isGroup: false,
+    isPrivate: false,
+    cooldown: 5,
+    energi: 1,
+    isEnabled: true
+  };
+  
+  async function handler(m, { sock, text, command, prefix }) {
+    const pfx = prefix || m.prefix || '.';
+  
+    if (!text) {
+      if (m.react) await m.react('❌');
+      return m.reply(
+        `*Format Ghalat!*\n\n` +
+        `Istemal karein command neeche diye gaye:\n` +
+        `\`${pfx}${command} <talash>\`\n\n` +
+        `*Contoh:*\n` +
+        `\`${pfx}${command} anime girl\``
+      );
+    }
+  
+    if (m.react) await m.react('⏳');
+  
+    try {
+      const results = await wallcraft.search(text);
+  
+      if (!results || results.length === 0) {
+        if (m.react) await m.react('❌');
+        return m.reply(`❌ Wallpaper ke liye Word key "*${text}*" nahi mila.`);
+      }
+  
+      // Lein 1 tasveer randomly se nateeja talash
+      const randomItem = results[Math.floor(Math.random() * results.length)];
+      const imgUrl = randomItem.urls.original || randomItem.urls.adapted || randomItem.urls.preview_small;
+  
+      if (!imgUrl) {
+        if (m.react) await m.react('❌');
+        return m.reply('❌ URL tasveer ghalat hai ya nahi sakta hai loaded.');
+      }
+  
+      if (m.react) await m.react('✅');
+  
+      const caption = 
+        `🖼️ *WALLCRAFT WALLPAPER*\n\n` +
+        `📌 *Query:* ${text}\n` +
+        `👤 *Author:* ${randomItem.author || 'Unknown'}\n` +
+        `⭐ *Rating:* ${randomItem.rating || '-'}\n` +
+        `📥 *Downloads:* ${randomItem.downloads || '-'}\n` +
+        `🏷️ *Tags:* ${Array.isArray(randomItem.tags) ? randomItem.tags.join(', ') : '-'}`;
+  
+      await sock.sendMessage(m.chat, {
+        image: { url: imgUrl },
+        caption: caption
+      }, { quoted: m });
+  
+    } catch (error) {
+      console.error('Wallcraft Plugin Error:', error);
+      if (m.react) await m.react('❌');
+      await m.reply('❌ *FAILED*\n\n> ' + error.message);
+    }
+  }
+  
+  
+  
+  Object.defineProperty(__hmExports, "config", { enumerable: true, get: () => pluginConfig });
+  Object.defineProperty(__hmExports, "handler", { enumerable: true, get: () => handler });
+  return __hmExports
+})

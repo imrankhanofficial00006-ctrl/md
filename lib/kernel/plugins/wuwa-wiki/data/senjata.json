@@ -1,0 +1,22 @@
+[
+  {
+    "nama": "Broadblade",
+    "info": "Sword chauda jo bhaari, attack strong aur jangkauan Area."
+  },
+  {
+    "nama": "Sword",
+    "info": "Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Pistols",
+    "info": "Dua pistol ke liye attack Distance door jo tez."
+  },
+  {
+    "nama": "Gauntlets",
+    "info": "Glove Hand ke liye Battle Distance paas jo agresif."
+  },
+  {
+    "nama": "Rectifier",
+    "info": "Tool penyalur taqat ke liye attack Distance door aur Support."
+  }
+]

@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>⌨️ Typing Speed Test (WPM) — Abdul MD</title><style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{margin:0;padding:12px;min-height:100vh;background:radial-gradient(circle at top,#0f1b3d 0%,#060b18 100%);color:#e6f1ff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;justify-content:center;align-items:flex-start;}
+.card{width:100%;max-width:410px;background:rgba(15,25,55,0.88);border:1px solid rgba(56,189,248,0.34);border-radius:18px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,0.6);}
+.hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
+.title{font-size:16px;font-weight:800;color:#38bdf8;}
+.brand{font-size:10px;padding:3px 9px;border-radius:99px;background:rgba(56,189,248,0.16);color:#7dd3fc;border:1px solid rgba(56,189,248,0.38);font-weight:700;}
+.btn{background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:none;border-radius:10px;padding:10px 14px;font-weight:700;font-size:13px;cursor:pointer;}
+.btn-alt{background:rgba(15,23,42,0.92);border:1px solid rgba(56,189,248,0.32);color:#7dd3fc;}
+.row{display:flex;gap:8px;margin-top:10px;}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;}
+.stat{background:rgba(6,11,24,0.72);border:1px solid rgba(56,189,248,0.2);border-radius:12px;padding:9px;text-align:center;}
+.stat small{display:block;font-size:10px;color:#94a3b8;} .stat b{font-size:16px;color:#38bdf8;}
+input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(56,189,248,0.28);background:#070d20;color:#f8fafc;font-size:14px;outline:none;}
+.sub{font-size:12px;color:#94a3b8;text-align:center;margin-top:8px;}
+
+.qbox{background:#050814;border:1px solid rgba(56,189,248,0.3);border-radius:12px;padding:12px;font-size:14px;line-height:1.6;margin-bottom:10px;color:#e2e8f0;}</style></head><body><div class="card"><div class="hdr"><div class="title">⌨️ Typing Speed Test (WPM)</div><div class="brand">ABDUL MD</div></div>
+    <div id="quote" class="qbox"></div>
+    <textarea id="inp" rows="3" placeholder="Upar wala sentence yahan type karein..." oninput="chk()"></textarea>
+    <div class="grid2">
+      <div class="stat"><small>⚡ Speed (WPM)</small><b id="wpm">0</b></div>
+      <div class="stat"><small>🎯 Accuracy</small><b id="acc">100%</b></div>
+    </div>
+    <div class="row"><button class="btn" style="flex:1" onclick="nextQ()">🔄 New Sentence</button></div>
+    <div class="sub" id="st">Type kyunki shuru karein — Timer auto-start hoga!</div>
+    </div><script>
+    const QS=[
+      "Abdul MD sab se fast Roman Urdu WhatsApp bot hai jo Railway par live chalta hai.",
+      "Mehnat aur lagan se koi bhi coding project kamyab banaya ja sakta hai.",
+      "Smart developers har roz naye skills seekhte hain aur clean code likhte hain.",
+      "Typing speed barhane ke liye rozana paanch minute practice kyunki bohat mufeed hai."
+    ];
+    let target="", t0=0;
+    function nextQ(){ target=QS[Math.floor(Math.random()*QS.length)]; t0=0; document.getElementById('quote').textContent=target; document.getElementById('inp').value=''; document.getElementById('wpm').textContent='0'; document.getElementById('acc').textContent='100%'; document.getElementById('st').textContent='Type kyunki shuru karein!'; }
+    function chk(){
+      const v=document.getElementById('inp').value;
+      if(!t0 && v.length>0) t0=Date.now();
+      let ok=0; for(let i=0;i<v.length;i++) if(v[i]===target[i]) ok++;
+      const acc=v.length?Math.round((ok/v.length)*100):100;
+      const mins=t0?Math.max(0.02,(Date.now()-t0)/60000):0.02;
+      const wpm=Math.round((ok/5)/mins);
+      document.getElementById('wpm').textContent=wpm;
+      document.getElementById('acc').textContent=acc+'%';
+      if(v===target) document.getElementById('st').textContent='✅ Completed! Final Speed: '+wpm+' WPM ('+acc+'% Accuracy) 🏆';
+    }
+    nextQ();
+    </script></body></html>

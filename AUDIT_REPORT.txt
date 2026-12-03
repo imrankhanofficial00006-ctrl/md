@@ -1,0 +1,41 @@
+============================================================
+   ABDUL MD — BUG-FIXED & TESTED FINAL EDITION (v44)        
+============================================================
+
+1. CRITICAL RUNTIME & CRASH BUGS FIXED:
+   - bot.js: Wrapped getGroupInfo() in try/catch for admin/botAdmin gate
+     (prevents uncaught timeout/rate-limit crash & properly clears slowTimer).
+   - plugins/info/info-speed.js: Replaced missing 'kyzz-canvas' with installed
+     'sharp' SVG-to-PNG renderer.
+   - plugins/image/fakebankjago.js: Migrated from missing 'skia-canvas' to
+     installed '@napi-rs/canvas' + fixed relative font cache path.
+   - plugins/tools/tools-source.js: Replaced missing '@elainaa/tls' with
+     installed 'axios' (Android UA + cookie extraction).
+   - plugins/tools/claudeshare.js: Handled missing optional 'puppeteer-core' /
+     '@sparticuz/chromium' gracefully without crashing.
+   - lib/ffm.js: Hardened optional '@ffprobe-installer/ffprobe' lookup.
+   - assets/fonts/Outfit-Bold.ttf + plugins/video/vidfx.js & vidplus.js:
+     Added missing font asset + multi-font fallback resolver.
+
+2. BROKEN FEATURE & LOGIC BUGS FIXED:
+   - plugins/ai/haimiya-ai-nimbus.js: Fixed untrigerrable space command
+     'Abdul MD' -> 'abdulmd'.
+   - lib/grouptools.js & plugins/group/grouptools.js: Fixed auto-responder
+     placeholder to support {name}, {naam}, and {nama}.
+   - lib/antidelete.js: Added WhatsApp LID participantAlt sender resolution +
+     strict revoke stubType check in messages.update.
+   - lib/subbot.js: Removed deprecated printQRInTerminal: false option.
+
+3. MINOR BUGS & CLEANUP FIXED:
+   - bot.js: Fixed Premium gate typo ('Result karein' -> 'hasil karein').
+   - lib/i18n.js: Removed English/technical abbreviation collision ('dst').
+   - plugins/owner/ganti-haimiya-*-nimbus.js: Removed 22 self-duplicate
+     command aliases across 11 owner plugins.
+
+4. PREVIOUS RELEASES PRESERVED:
+   - Complete Roman Urdu + English localization (v41)
+   - 28-category numbered sequence (01-28) & A-Z command ordering (v42)
+   - Unified AntiDelete (chat + inbox + off modes) (v43)
+
+Status: VERIFIED & READY TO RUN (npm install && npm start)
+============================================================

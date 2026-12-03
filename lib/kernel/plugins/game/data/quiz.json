@@ -1,0 +1,651 @@
+[
+  {
+    "k": "Geography",
+    "q": "Kya Mother City Australia?",
+    "o": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "River Longest Indonesia mein hai…",
+    "o": [
+      "River Kapuas",
+      "River Musi",
+      "River Mahakam",
+      "River Barito"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Mountain Highest Indonesia mein hai…",
+    "o": [
+      "Peak Jaya",
+      "Mountain Kerinci",
+      "Mountain Rinjani",
+      "Mountain Semeru"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Country ke sath Amount penduduk Most chautha duniya mein hai…",
+    "o": [
+      "Indonesia",
+      "Brasil",
+      "Pakistan",
+      "Nigeria"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Mother City Japan hai…",
+    "o": [
+      "Tokyo",
+      "Osaka",
+      "Kyoto",
+      "Nagoya"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Selat jo memisahkan Island Jawa aur Sumatra hai…",
+    "o": [
+      "Selat Sunda",
+      "Selat Bali",
+      "Selat Malaka",
+      "Selat Makassar"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Benua Smallest duniya mein hai…",
+    "o": [
+      "Australia",
+      "Europe",
+      "Antartika",
+      "America South"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Lake Biggest Indonesia mein hai…",
+    "o": [
+      "Lake Toba",
+      "Lake Poso",
+      "Lake Singkarak",
+      "Lake Sentani"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Desert Biggest duniya mein (non-Pole) hai…",
+    "o": [
+      "Sahara",
+      "Gobi",
+      "Kalahari",
+      "Arab"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Mother City Korea South hai…",
+    "o": [
+      "Seoul",
+      "Busan",
+      "Incheon",
+      "Daegu"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Country Smallest duniya mein ki bunyad par Area Region hai…",
+    "o": [
+      "Vatikan",
+      "Monako",
+      "Nauru",
+      "San Marino"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Ocean terluas duniya mein hai…",
+    "o": [
+      "Pasifik",
+      "Atlantik",
+      "Hindia",
+      "Arktik"
+    ],
+    "a": 0
+  },
+  {
+    "k": "Geography",
+    "q": "Mother City Thailand hai…",
+    "o": [
+      "Bangkok",
+      "Hanoi",
+      "Manila",
+      "Kuala Mud"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Planet Nearest se Sun hai…",
+    "o": [
+      "Merkurius",
+      "Venus",
+      "Mars",
+      "Earth"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Formula Chemistry air hai…",
+    "o": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Gas jo sab se zyada mein atmosfer Earth hai…",
+    "o": [
+      "Nitrogen",
+      "Oxygen",
+      "Karbon dioksida",
+      "Argon"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Organ jo memompa HP ke poora Body hai…",
+    "o": [
+      "Heart",
+      "Paru-paru",
+      "Heart",
+      "Ginjal"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Satuan gaya mein SI hai…",
+    "o": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Planet jo dijuluki Planet Red hai…",
+    "o": [
+      "Mars",
+      "Jupiter",
+      "Saturnus",
+      "Venus"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Process Plant create kar raha hai Food ke sath Help Light Sun kaha jata hai…",
+    "o": [
+      "Fotosintesis",
+      "Respirasi",
+      "Fermentasi",
+      "Transpirasi"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Animal Biggest duniya mein hai…",
+    "o": [
+      "Whale Blue",
+      "Elephant Africa",
+      "Shark Whale",
+      "Giraffe"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Symbol Chemistry ke liye Gold hai…",
+    "o": [
+      "Au",
+      "Ag",
+      "Fe",
+      "Gd"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Amount Bone par log adult normalnya hai…",
+    "o": [
+      "206",
+      "186",
+      "226",
+      "256"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Speed Light mein Space empty taqreeban…",
+    "o": [
+      "300.000 km/second",
+      "150.000 km/second",
+      "30.000 km/second",
+      "3.000 km/second"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Planet Biggest mein Solar System hai…",
+    "o": [
+      "Jupiter",
+      "Saturnus",
+      "Neptunus",
+      "Uranus"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Vitamin jo dihasilkan Body ke sath Help Ray Sun hai…",
+    "o": [
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin K"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Part Cell jo kaha jata hai 'pembangkit Power' hai…",
+    "o": [
+      "Mitokondria",
+      "Ribosom",
+      "Nukleus",
+      "Lisosom"
+    ],
+    "a": 0
+  },
+  {
+    "k": "sains",
+    "q": "Tool ke liye mengukur Temperature hai…",
+    "o": [
+      "Termometer",
+      "Barometer",
+      "Higrometer",
+      "Anemometer"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Proklamasi kemerdekaan Indonesia dibacakan par Date…",
+    "o": [
+      "17 August 1945",
+      "1 June 1945",
+      "28 October 1928",
+      "10 November 1945"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "President pehla Republik Indonesia hai…",
+    "o": [
+      "Soekarno",
+      "Soeharto",
+      "B.J. Habibie",
+      "Abdurrahman Wahid"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Sumpah Pemuda diikrarkan par Year…",
+    "o": [
+      "1928",
+      "1945",
+      "1908",
+      "1966"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Kingdom Hindu-Buddha jo building Candi Borobudur hai…",
+    "o": [
+      "Syailendra",
+      "Majapahit",
+      "Sriwijaya",
+      "Singasari"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "War World II ended par Year…",
+    "o": [
+      "1945",
+      "1939",
+      "1918",
+      "1950"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Day Kebangkitan Nasional diperingati har Date…",
+    "o": [
+      "20 May",
+      "2 May",
+      "17 August",
+      "28 October"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Text Proklamasi Indonesia diketik ki taraf se…",
+    "o": [
+      "Sayuti Melik",
+      "Fatmawati",
+      "Mohammad Hatta",
+      "Ahmad Soebardjo"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Mahapatih Majapahit jo famous ke sath Sumpah Palapa hai…",
+    "o": [
+      "Elephant Mada",
+      "Hayam Wuruk",
+      "Raden Wijaya",
+      "Mpu Prapanca"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Candi Prambanan hai candi bercorak…",
+    "o": [
+      "Hindu",
+      "Buddha",
+      "Islam",
+      "Konghucu"
+    ],
+    "a": 0
+  },
+  {
+    "k": "history",
+    "q": "Konferensi Asia Africa pehla diadakan city mein…",
+    "o": [
+      "Bandung",
+      "Jakarta",
+      "Yogyakarta",
+      "Surabaya"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Tool Music tradisional Jawa West jo bana hua se bambu hai…",
+    "o": [
+      "Angklung",
+      "Sasando",
+      "Tifa",
+      "Kolintang"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Dance tradisional se Bali jo famous hai…",
+    "o": [
+      "Kecak",
+      "Saman",
+      "Plate",
+      "Tor-tor"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "House Custom Minangkabau kaha jata hai…",
+    "o": [
+      "House Gadang",
+      "Joglo",
+      "Tongkonan",
+      "Honai"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Clothes tradisional Japan kaha jata hai…",
+    "o": [
+      "Kimono",
+      "Hanbok",
+      "Cheongsam",
+      "Sari"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Kitna Amount Side par segi chay?",
+    "o": [
+      "6",
+      "5",
+      "7",
+      "8"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Result se 12 x 12 hai…",
+    "o": [
+      "144",
+      "124",
+      "122",
+      "164"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Color campuran Blue aur Yellow hai…",
+    "o": [
+      "Green",
+      "Purple",
+      "Orange",
+      "Chocolate"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Kitna Amount Day mein ek Year kabisat?",
+    "o": [
+      "366",
+      "365",
+      "364",
+      "367"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Sports jo use kar raha hai Racket aur kyun hai…",
+    "o": [
+      "Badminton",
+      "Table Tennis",
+      "Squash",
+      "Golf"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Animal jo dijuluki King Forest hai…",
+    "o": [
+      "Lion",
+      "Tiger",
+      "Elephant",
+      "Bear"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Eye Money Country Japan hai…",
+    "o": [
+      "Yen",
+      "Won",
+      "Yuan",
+      "Ringgit"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Eid / Festival umat Hindu ke liye menyambut New Year Saka hai…",
+    "o": [
+      "Nyepi",
+      "Galungan",
+      "Waisak",
+      "Kuningan"
+    ],
+    "a": 0
+  },
+  {
+    "k": "General",
+    "q": "Song kebangsaan Indonesia hai…",
+    "o": [
+      "Indonesia Raya",
+      "Garuda Pancasila",
+      "Salam-Salam Bandung",
+      "Rayuan Island Coconut"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Singkatan se CPU hai…",
+    "o": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Program Utility",
+      "Core Processing Update"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Language pemrograman jo walking browser mein web hai…",
+    "o": [
+      "JavaScript",
+      "Python",
+      "C++",
+      "Swift"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Company jo create kar raha hai System operasi Android hai…",
+    "o": [
+      "Google",
+      "Apple",
+      "Microsoft",
+      "Samsung"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "1 Gigabyte sama ke sath taqreeban…",
+    "o": [
+      "1.024 Megabyte",
+      "100 Megabyte",
+      "10 Megabyte",
+      "1.000.000 Megabyte"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Singkatan se URL hai…",
+    "o": [
+      "Uniform Resource Locator",
+      "Universal Radio Link",
+      "United Resource Line",
+      "User Request Language"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Code Country internasional ke liye Indonesia hai…",
+    "o": [
+      "+62",
+      "+60",
+      "+65",
+      "+66"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Founder Microsoft saath Paul Allen hai…",
+    "o": [
+      "Bill Gates",
+      "Steve Jobs",
+      "Mark Zuckerberg",
+      "Elon Musk"
+    ],
+    "a": 0
+  },
+  {
+    "k": "teknologi",
+    "q": "Device save karne ke liye data jo nahi rakhta hai part moving hai…",
+    "o": [
+      "SSD",
+      "HDD",
+      "Disket",
+      "CD-ROM"
+    ],
+    "a": 0
+  }
+]

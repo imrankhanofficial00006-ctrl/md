@@ -1,0 +1,110 @@
+[
+  {
+    "nama": "Diamond",
+    "info": "Mila ke sath menambang diamond ore mein kedalaman neecha. Istemal hota hai ke liye Tool, armor, aur enchanting table."
+  },
+  {
+    "nama": "Netherite Ingot",
+    "info": "Banaya gaya se 4 netherite scrap aur 4 gold ingot. Upgrade se Tool/armor diamond mein smithing table."
+  },
+  {
+    "nama": "Netherite Scrap",
+    "info": "Dilebur se ancient debris jo mila di Nether."
+  },
+  {
+    "nama": "Ancient Debris",
+    "info": "Ditambang mein Nether par kedalaman neecha ke sath pickaxe diamond ya zyada."
+  },
+  {
+    "nama": "Emerald",
+    "info": "Mila mein biome Mountain aur se dagang ke sath villager."
+  },
+  {
+    "nama": "Gold Ingot",
+    "info": "Nateeja melebur gold ore ya raw gold. Istemal hota hai ke liye golden apple aur perdagangan piglin."
+  },
+  {
+    "nama": "Iron Ingot",
+    "info": "Nateeja melebur iron ore ya raw iron. Material bunyadi Tool aur armor."
+  },
+  {
+    "nama": "Coal",
+    "info": "Taken se coal ore, istemal hota hai ke liye Material Grilled aur torch."
+  },
+  {
+    "nama": "Redstone",
+    "info": "Material sirkuit, mila se redstone ore. Istemal hota hai bhi ke liye Potion aur piston."
+  },
+  {
+    "nama": "Lapis Lazuli",
+    "info": "Istemal hota hai ke liye enchanting aur pewarna Blue."
+  },
+  {
+    "nama": "Obsidian",
+    "info": "Terbentuk waqt lava bertemu air. Istemal hota hai ke liye portal Nether aur enchanting table. Zaroorat hai pickaxe diamond."
+  },
+  {
+    "nama": "Ender Pearl",
+    "info": "Dijatuhkan enderman. Istemal hota hai ke liye teleportasi singkat aur Material eye of ender."
+  },
+  {
+    "nama": "Eye of Ender",
+    "info": "Banaya gaya se ender pearl aur blaze powder. Istemal hota hai ke liye talash kar raha stronghold aur enabling portal End."
+  },
+  {
+    "nama": "Blaze Rod",
+    "info": "Dijatuhkan blaze di Nether. Istemal hota hai ke liye brewing stand aur blaze powder."
+  },
+  {
+    "nama": "Nether Star",
+    "info": "Dijatuhkan ki taraf se Wither. Istemal hota hai ke liye bana raha beacon."
+  },
+  {
+    "nama": "Elytra",
+    "info": "Mila mein End Ship. Sakta hai istemal hota hai ke liye fly mein Air saath Rocket Flower api."
+  },
+  {
+    "nama": "Totem of Undying",
+    "info": "Dijatuhkan evoker. Menyelamatkan Player se Death agar held."
+  },
+  {
+    "nama": "Trident",
+    "info": "Dijatuhkan drowned. Weapon lempar jo sakta hai mein-enchant."
+  },
+  {
+    "nama": "Heart of the Sea",
+    "info": "Mila mein Treasure terkubur. Istemal hota hai ke liye bana raha Conduit."
+  },
+  {
+    "nama": "Shulker Shell",
+    "info": "Dijatuhkan shulker di End City. Istemal hota hai ke liye bana raha shulker box."
+  },
+  {
+    "nama": "Dragon Egg",
+    "info": "Appeared baad Ender Dragon haar gaye pehli baar. Nahi sakta hai banaya gaya."
+  },
+  {
+    "nama": "Slime Ball",
+    "info": "Dijatuhkan slime. Istemal hota hai ke liye sticky piston aur lead."
+  },
+  {
+    "nama": "Gunpowder",
+    "info": "Dijatuhkan creeper aur witch. Istemal hota hai ke liye TNT aur Flower api."
+  },
+  {
+    "nama": "Ghast Tear",
+    "info": "Dijatuhkan ghast. Istemal hota hai ke liye Potion regeneration."
+  },
+  {
+    "nama": "Honey Bottle",
+    "info": "Taken se Nest Bee ke sath Bottle Glass. Healing keracunan."
+  },
+  {
+    "nama": "Amethyst Shard",
+    "info": "Mila se amethyst geode. Istemal hota hai ke liye teropong aur blok dekoratif."
+  },
+  {
+    "nama": "Echo Shard",
+    "info": "Mila di Ancient City. Istemal hota hai ke liye bana raha Recovery Compass."
+  }
+]

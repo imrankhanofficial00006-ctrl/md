@@ -1,0 +1,59 @@
+{
+  "62812": {
+    "name": "",
+    "exp": 5797,
+    "level": 0,
+    "money": 1624578,
+    "bank": 0,
+    "limit": 50,
+    "last_berburu": 1795117528206,
+    "lastHourly": 1795117528482,
+    "lastFish": 1795118200395,
+    "lastRob": 1795117531628,
+    "lastScratch": 1795118213935,
+    "lastWork": 1795117531689,
+    "warn": 9,
+    "diamond": "undefined30",
+    "iron": "undefined80",
+    "gold": "undefined30",
+    "emerald": "undefined10",
+    "rock": "undefined410",
+    "clay": "undefined520",
+    "coal": "undefined10",
+    "sand": "undefined350",
+    "stamina": null,
+    "lastgrab": 1795117959680,
+    "lastmisi": 1795119252707,
+    "bunuh": 0,
+    "ojek": null,
+    "tiktok": {
+      "username": "test",
+      "registered": true
+    },
+    "vt": {
+      "hp": 100,
+      "energi": 100,
+      "lapar": 100,
+      "haus": 100,
+      "t": 1795119270236,
+      "down": 0
+    },
+    "inv": {}
+  },
+  "stub": {
+    "name": "",
+    "exp": 0,
+    "level": 0,
+    "money": 87000,
+    "bank": 0,
+    "limit": 50
+  },
+  "undefined": {
+    "name": "",
+    "exp": 0,
+    "level": 0,
+    "money": 100000,
+    "bank": 0,
+    "limit": 50
+  }
+}

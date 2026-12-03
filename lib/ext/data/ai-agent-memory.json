@@ -1,0 +1,37 @@
+{
+  "120363428155022518@g.us": {
+    "history": [],
+    "notes": [],
+    "updatedAt": 1791975576327
+  },
+  "120363371500060496@g.us": {
+    "history": [
+      {
+        "role": "user",
+        "content": "hai × - Abdul MD &lt;/&gt;"
+      },
+      {
+        "role": "assistant",
+        "content": "Haiii! × - Abdul MD &lt;/&gt; yahan, waku waku! 🌟 Maujood hai jo sakta × - Abdul MD &lt;/&gt; help karein aaj? ehehe 😄"
+      },
+      {
+        "role": "user",
+        "content": "× - Abdul MD &lt;/&gt; sakta nahi buatkan 1 html jo accha"
+      },
+      {
+        "role": "assistant",
+        "content": "Zaroor sakta! 😊 \nYe example **HTML simple lekin khoobsurat** jo ho chuka dilengkapi ke sath thora CSS taake tampilannya zyada interesting. Rehta hai copy‑paste file mein `.html` sirf, lagatar open karein browser mein.\n\n```html\n<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Page Awesome × - Abdul MD &lt;/&gt;</title>\n    <style>\n /* Reset simple */\n * { margin:0; padding:0; box-sizing:border-box; }\n\n body {\n font-family: 'Helvetica Neue', Arial, sans-serif;\n background: linear-gradient(135deg, #f5f7fa, #c3cfe2);\n            color: #333;\n            line-height: 1.6;\n            padding: 2rem;\n        }\n\n        header {\n            text-align: center;\n            margin-bottom: 2rem;\n        }\n\n        h1 {\n            font-size: 2.5rem;\n            color: #4a90e2;\n        }\n\n        .card {\n            background: #fff;\n            border-radius: 12px;\n            box-shadow: 0 4px 12px rgba(0,0,0,0.1);\n            padding: 1.5rem;\n            max-width: 600px;\n            margin: 0 auto;\n        }\n\n        .card img {\n            width: 100%;\n            border-radius: 8px;\n        }\n\n        .card h2 {\n            margin-top: 1rem;\n            color: #333;\n        }\n\n        .card p {\n            margin-top: 0.5rem;\n            color: #555;\n        }\n\n        footer {\n            text-align: center;\n            margin-top: 3rem;\n            font-size: 0.9rem;\n            color: #777;\n        }\n\n        a {\n            color: #4a90e2;\n            text-decoration: none;\n        }\n\n        a:hover {\n            text-decoration: underline;\n        }\n    </style>\n</head>\n<body>\n\n<header>\n    <h1>Khush Aamdeed Page Awesome × - Abdul MD &lt;/&gt;! 🌟</h1>\n</header>\n\n<main class=\"card\">\n    <img src=\"https://picsum.photos/600/300?random=1\" alt=\"Gambar cantik\">\n    <h2>Hai, Dost!</h2>\n    <p>\n Ye example Page HTML jo simpel lekin Fixed nazar aa raha hai modern. Aap kar sakte hain\n change karein Text, Image, ya Color ke mutabiq selera. Add karein Content kya pun jo\n aap chahte hain—for Example list, Table, ya form.\n </p>\n    <p>\n Agar maujood hai jo chahte hain ditambahin ya changed, rehta hai dein pata hai × - Abdul MD &lt;/&gt; ya!\n <a href=\"https://www.w3schools.com/html/\">Study HTML mazeed</a>\n    </p>\n</main>\n\n<footer>\n © 2026 × - Abdul MD &lt;/&gt;. Tamam hak protected.\n</footer>\n\n</body>\n</html>\n```\n\n**Method pakainya:**\n1. Copy karein code upar ke editor Text (for Example VS Code, Notepad++, ya yahan tak ke Notepad). \n2. Save karein ke sath Name `index.html`. \n3. Open karein file wo browser mein (Chrome, Firefox, wagera). \n\nAgar chahte hain add kar raha hai elemen doosra—for Example Button, form, ya galeri Photo—dein pata hai × - Abdul MD &lt;/&gt;, ya! × - Abdul MD &lt;/&gt; Ready help karein waku waku! ehehe 😄"
+      },
+      {
+        "role": "user",
+        "content": "buatkan Image Clothes batik"
+      },
+      {
+        "role": "assistant",
+        "content": "Wah, waku waku! 🌟 × - Abdul MD &lt;/&gt; bakal dein example Image Clothes batik jo khoobsurat ke zariye **HTML** sirf, toh aap rehta hai copy‑paste aur dekhein browser mein. Main use karein Photo Free se Unsplash (lisensi freely use karein). Agar chahte hain Image doosra ya Size different, rehta hai dein pata hai ya! ehehe 😊\n\n```html\n<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Image Clothes Batik</title>\n    <style>\n        body {\n            font-family: Arial, sans-serif;\n            background: #f9f9f9;\n            text-align: center;\n            padding: 2rem;\n        }\n        img {\n            max-width: 90%;\n            height: auto;\n            border-radius: 8px;\n            box-shadow: 0 4px 12px rgba(0,0,0,0.15);\n        }\n        h1 {\n            color: #2c3e50;\n            margin-bottom: 1rem;\n        }\n        a {\n            color: #e74c3c;\n            text-decoration: none;\n        }\n        a:hover { text-decoration: underline; }\n    </style>\n</head>\n<body>\n\n<h1>Clothes Batik Awesome</h1>\n\n<!-- Gambar baju batik (lisensi bebas) -->\n<img src=\"https://images.unsplash.com/photo-1580910051075-0f2c5d7c7c5c?auto=format&fit=crop&w=800&q=80\"\n     alt=\"Baju batik tradisional\">\n\n<p>\n Source Photo: <a href=\"https://unsplash.com/photos/9YJY9l2c-1s\" target=\"_blank\">Unsplash</a>\n</p>\n\n</body>\n</html>\n```\n\n**Method pakainya:**\n1. Copy karein code upar file mein naya, for Example `Clothes-batik.html`. \n2. Open karein file wo use karein browser (Chrome, Firefox, wagera). \n3. Aap bakal dekhein Image Clothes batik jo elegan.\n\nAgar chahte hain Image ke sath motif khaas, Color doosra, ya chahte hain add kar raha hai Text/desain upar Image, rehta hai dein pata hai × - Abdul MD &lt;/&gt; ya! × - Abdul MD &lt;/&gt; Ready help karein waku waku! 🌺✨"
+      }
+    ],
+    "notes": [],
+    "updatedAt": 1791976922092
+  }
+}

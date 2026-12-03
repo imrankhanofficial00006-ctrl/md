@@ -1,0 +1,746 @@
+[
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "layla",
+    "deskripsi": "Hero marksman sab se asaan dikuasai. Attack dasarnya rakhta hai jangkauan jo semakin door seiring level up."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "tigreal",
+    "deskripsi": "Hero tank ke sath ultimate jo sakta interesting tamam Enemy ke ek dot. Ikon tank pemula mein game ye."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "alucard",
+    "deskripsi": "Hero fighter ke sath lifesteal bohot ooncha. Semakin bohot Enemy mein sekitarnya, semakin strong attack aur regenerasinya."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "nana",
+    "deskripsi": "Hero mage support jo sakta change Enemy ban gaya Cat funny. Ultimate- memanggil Molina ke liye menjebak Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "balmond",
+    "deskripsi": "Hero fighter ke sath ultimate jo de raha hai damage ki bunyad par Percentage HP Enemy jo Remaining."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "saber",
+    "deskripsi": "Hero assassin ke sath ultimate jo melempar Enemy ke Air aur menusuknya baar baar. Bohot efektif ke liye solo kill."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "alice",
+    "deskripsi": "Hero mage/tank jo menyerap Ball Red mein map add karne ke liye HP permanen. Ultimate- menguras HP Enemy mein sekitarnya."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "nono",
+    "deskripsi": "Hero mage ke sath robot-robot chota jo attacking Enemy. Sakta send kar raha hai bom ke Enemy se Distance door."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "franco",
+    "deskripsi": "Hero tank ke sath hook jo sakta interesting Enemy se Distance bohot door. Ultimate- create kar raha hai Enemy nahi kar sakte moving bilkul."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "bane",
+    "deskripsi": "Hero fighter bertema Pirate jo melempar Bottle rum aur memanggil Shark raksasa ke taur par ultimate."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "bruno",
+    "deskripsi": "Hero marksman ke sath Ball Energy jo memantul deliver Enemy. Har attack Basic kam kar raha hai cooldown ultimate-."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "clint",
+    "deskripsi": "Hero marksman koboi ke sath attack pasif jo menembus Enemy mein ek Row. Ultimate- shooting fast aage."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "rafaela",
+    "deskripsi": "Hero support Angel jo healing rekan tim aur sakta memperlambat Enemy. Ultimate- membutakan aur menyakiti Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "eudora",
+    "deskripsi": "Hero mage ke sath combo Lightning jo bohot OFF kar raha hai. Sakta killing Enemy mein 3 skill agar item ho chuka Complete."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "zilong",
+    "deskripsi": "Hero fighter ke sath tombak Dragon. Ultimate- upgrading Speed attack aur gerak taur par drastis."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "fanny",
+    "deskripsi": "Hero assassin jo fly use kar raha hai Cable Steel ke sath Energy. Dianggap hero sab se mushkil dikuasai mein game ye."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "kagura",
+    "deskripsi": "Hero mage ke sath Umbrella sakti ke taur par Weapon. Rakhta hai mekanik skill jo bohot kompleks aur needs koordinasi ooncha."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "minotaur",
+    "deskripsi": "Hero tank setengah banteng jo collecting rage enter hone ke liye mode strong. Ultimate- sakta create kar raha hai poora tim Enemy terpental."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "lolita",
+    "deskripsi": "Hero tank support ke sath Shield raksasa jo sakta memblokir poora proyektil Enemy. Ultimate- meluncurkan Hammer ke Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "hayabusa",
+    "deskripsi": "Hero assassin ninja ke sath Shadow kembar. Ultimate- send kar raha hai Shadow ke liye attacking ek Enemy baar baar."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "freya",
+    "deskripsi": "Hero fighter valkyrie jo collecting sacred orb se attack Basic. Ke baad collected, sakta jumping aur menghajar Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "gord",
+    "deskripsi": "Hero mage ke sath laser Energy ke taur par ultimate jo bohot menyakitkan agar Enemy terkena full."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "cyclops",
+    "deskripsi": "Hero mage bermata ek ke sath Ball Planet jo spinning. Har skill ke bare mein Enemy, cooldown- kam ho gaya drastis."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "estes",
+    "deskripsi": "Hero support ke sath Skill heal sab se strong mein game ye. Ultimate- menyebarkan heal ke poora rekan tim taur par bersamaan."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "hilda",
+    "deskripsi": "Hero fighter/tank jo regenerasi HP- bohot fast waqt maujood hai mein semak. Ultimate- jumping aur menghantam Enemy jo ditandai."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "aurora",
+    "deskripsi": "Hero mage ke sath Power es jo collecting frost energy. Agar full, skill agla / Next hoga membekukan Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "lapu-lapu",
+    "deskripsi": "Hero fighter Hero nasional Filipina ke sath dua Weapon. Ultimate- change dua Sword ban gaya ek Weapon bada jo zyada dahsyat."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "vexana",
+    "deskripsi": "Hero mage ke sath Power Curse. Ultimate- memanggil boneka se Enemy jo Dead ke liye attacking tim Opponent."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "roger",
+    "deskripsi": "Hero jo sakta changed darmiyan insaan marksman aur insaan Wolf fighter. Dua mode ke sath gaya playing jo different."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "karrie",
+    "deskripsi": "Hero marksman ke sath attack pasif jo menumpuk lightwheel. Ke baad 5 tumpukan, attack agla / Next bohot strong aur menembus."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "gatotkaca",
+    "deskripsi": "Hero tank fighter se mitologi wayang Indonesia. Ultimate- fly ke Air phir menghantam Soil ke sath sakht."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "johnson",
+    "deskripsi": "Hero tank jo sakta changed ban gaya Car sport aur le kar ja raha hai rekan tim. Agar menabrak Enemy, Enemy hoga terpental aur stun."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "chou",
+    "deskripsi": "Hero fighter terinspirasi se Bruce Lee. Skill terakhirnya sakta kicking Enemy ke direction kahan sirf, yahan tak ke ke tower Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "sun",
+    "deskripsi": "Hero fighter terinspirasi se Sun Wukong jo memanggil kera kloning ke liye helping bertarung aur mengecoh Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "alpha",
+    "deskripsi": "Hero fighter cyborg ke sath skill charge jo strong. Ultimate- memanggil Beta si robot fly ke liye shooting Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "ruby",
+    "deskripsi": "Hero fighter ke sath sabit bada aur Skill lifesteal pasif. Har skill de raha hai Effect withdraw karein ke Enemy jo kena."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "yi sun-shin",
+    "deskripsi": "Hero jo sakta played ke taur par marksman ya assassin. Ultimate- dekh raha hai poora map aur menembakkan Bow ke tamam Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "moskov",
+    "deskripsi": "Hero marksman ke sath tombak jo menembus Enemy. Agar Enemy terpojok mein Wall, damage- hoga increased drastis."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "grock",
+    "deskripsi": "Hero tank ke sath Skill create kar raha hai Wall Stone. Mein paas Wall ya Wall map, defense- increased drastis."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "hylos",
+    "deskripsi": "Hero tank setengah Horse ke sath kahan jo kaam karta hai ke taur par HP Extra. Ultimate- create kar raha hai path Horse jo mempercepat rekan tim."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "valir",
+    "deskripsi": "Hero mage ke sath Power api jo sakta mendorong Enemy. Pasif- create kar raha hai Enemy nahi kar sakte use kar raha hai skill waqt terkena api."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "diggie",
+    "deskripsi": "Hero support Duck boodha ke sath Engine Time. Ultimate- de raha hai imunitas CC ke poora rekan tim mein sekitarnya."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "yarns",
+    "deskripsi": "Hero support ke sath Thread jo menjebak Enemy. Ultimate- menciptakan area sleep jo create kar raha hai Enemy jo enter karein asleep."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "lesley",
+    "deskripsi": "Hero marksman sniper ke sath peluru nahi Limited. Ultimate- lock kar raha hai ek Enemy aur menembaknya se Distance bohot door."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "angela",
+    "deskripsi": "Hero support jo sakta merasuki Body rekan tim aur de raha hai shield. Ultimate- fly ke Location rekan tim manapun mein map."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "gusion",
+    "deskripsi": "Hero assassin mage ke sath combo dagger super fast. Sakta killing Enemy mein hitungan second ke sath combo jo sempurna."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "martis",
+    "deskripsi": "Hero fighter ke sath dua rantai penarik Enemy. Ultimate- ban gaya kebal temporary aur seedha killing Enemy ber-HP neecha."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "selena",
+    "deskripsi": "Hero assassin/mage jo sakta change ho gaya darmiyan mode elf aur abyssal. Known ke sath jebakan jo bohot mushkil dihindari."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "irithel",
+    "deskripsi": "Hero marksman jo menunggangi Tiger named Leo. Sakta attacking sath sath moving freely, nahi jaise marksman baqi."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "lunox",
+    "deskripsi": "Hero mage ke sath dua mode chaos aur order. Zaroori menyeimbangkan dua Power berlawanan ke liye memaksimalkan damage."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "hanabi",
+    "deskripsi": "Hero marksman ke sath kunai jo memantul ke Enemy Nearest. Ultimate- merantai tamam Enemy mein area ban gaya nahi kar sakte moving."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "uranus",
+    "deskripsi": "Hero tank ke sath regenerasi HP jo bohot ooncha. Semakin aksar attacked Enemy, semakin fast HP- pulih wapas."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "hanzo",
+    "deskripsi": "Hero assassin jo sakta send kar raha hai roh exit se Body ke liye attacking Enemy. Waqt roh exit, Body aslinya zaroori dijaga."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "belerick",
+    "deskripsi": "Hero tank Tree raksasa jo menyerap damage aur membalikkannya ke Striker. Ultimate- menjebak Enemy ke sath Root Plant."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "kimmy",
+    "deskripsi": "Hero marksman/mage jo use kar raha hai Weapon Chemistry. Sakta moving freely sath sath use kar raha hai skill, nahi jaise hero doosra."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "thamuz",
+    "deskripsi": "Hero fighter Demon ke sath dua sabit bada. Ultimate- upgrading Size Body aur Power attack taur par drastis."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "badang",
+    "deskripsi": "Hero fighter ke sath Skill Wind puyuh. Skill temboknya sakta menjebak Enemy agar digabung ke sath tiupan anginnya."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "khufra",
+    "deskripsi": "Hero tank mumi ke sath Body jo sakta memantul. Pasif- automatically memblokir dash Enemy jo melewatinya."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "esmeralda",
+    "deskripsi": "Hero mage/tank jo change shield ban gaya HP. Semakin bohot shield jo diserap, semakin mushkil wo ke liye killed."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "terizla",
+    "deskripsi": "Hero fighter ke sath Hammer bada jo nahi kar sakte kena slow ya stun waqt use kar raha hai skill. Kebal CC waqt Animation skill walking."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "x.borg",
+    "deskripsi": "Hero fighter cyborg jo use kar raha hai api. Waqt armor- destroyed, wo enter karein mode darurat jo justru ban gaya zyada dangerous."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "dyrroth",
+    "deskripsi": "Hero fighter Prince Demon jo rakhta hai skill merobek shield aur HP Enemy taur par bersamaan mein ek attack."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "masha",
+    "deskripsi": "Hero fighter ke sath teen bar HP. Har bar HP habis mila Effect sirf. Ultimate- menghancurkan item Enemy temporary."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "wanwan",
+    "deskripsi": "Hero marksman jo zaroori ke bare mein tamam dot kelemahan Enemy enable karne ke liye ultimate jo shooting fast ke tamam direction."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "baxia",
+    "deskripsi": "Hero tank ke sath cangkang Turtle raksasa jo sakta menggelinding. Pasif- kam kar raha hai Effect regenerasi HP poora Enemy mein map."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "cecilion",
+    "deskripsi": "Hero mage vampir jo damage- increased har baar skill ke bare mein Enemy unlimited. Sakta ban gaya bohot strong mein late game."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "carmilla",
+    "deskripsi": "Hero support vampir jo sakta menyatukan HP Enemy. Agar dua Enemy tersambung, damage ke ek Enemy bhi melukai doosra."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "atlas",
+    "deskripsi": "Hero tank ke sath rantai jo sakta menghubungkan khud ke Enemy. Ultimate- interesting tamam Enemy jo Connected ke ek dot."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "luo yi",
+    "deskripsi": "Hero mage ke sath Sign yin aur jo. Agar dua Enemy bertanda different bertemu, Occurred Explosion aur sakta open kar raha hai portal teleportasi tim."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "yu zhong",
+    "deskripsi": "Hero fighter Dragon Black jo skill terakhirnya change khud ban gaya Dragon sesungguhnya ke sath Wing bada."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "khaleed",
+    "deskripsi": "Hero fighter ke sath Sand Desert ke taur par Weapon. Sakta berselancar mein Soil use kar raha hai Sand aur melempar Enemy ke Air."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "barats",
+    "deskripsi": "Hero tank jo tumbuh zyada bada har baar killing minion ya Enemy. Semakin bada, semakin strong aur tahan banting."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "brody",
+    "deskripsi": "Hero marksman ke sath attack Basic jo slow lekin bohot menyakitkan. Har attack menumpuk abyss mark mein Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "yve",
+    "deskripsi": "Hero mage ke sath kontrol area jo bohot Area. Ultimate- create kar raha hai grid Energy bada jo sakta dikontrol manually."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "mathilda",
+    "deskripsi": "Hero support jo sakta mengangkut rekan tim ke sath Speed ooncha. Ultimate- spinning mengelilingi rekan tim sath sath attacking Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "paquito",
+    "deskripsi": "Hero fighter petinju ke sath combo skill jo mengalir. Ke baad use kar raha hai tamam skill, ek skill use ho sakta hai dobara foran."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "gloo",
+    "deskripsi": "Hero tank shaped slime jo sakta memisahkan part tubuhnya. Ultimate- paste kar raha hai ke Enemy aur stealing kuch hissa HP-."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "beatrix",
+    "deskripsi": "Hero marksman ke sath char Type Weapon different jo sakta change kiya ja sakta hai kab sirf. Har Weapon rakhta hai gaya attack jo unique."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "benedetta",
+    "deskripsi": "Hero assassin jo sakta menyerap ek attack Enemy aur membalikkannya. Moving ke sath bohot lincah use kar raha hai Shadow Sword."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "aamon",
+    "deskripsi": "Hero assassin jo ban gaya nahi nazar aa raha hai waqt skill Active. Attacking se bayang-bayang ke sath shard Crystal jo OFF kar raha hai."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "edith",
+    "deskripsi": "Hero tank/marksman jo sakta dikendalikan ki taraf se hero doosra. Waqt ultimate Active, memanggil roh ksatria Phylax ke liye bertarung."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "floryn",
+    "deskripsi": "Hero support ke sath Seed Plant ajaib. Sakta de raha hai item ke rekan tim aur ultimate- healing poora tim se Distance door."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "natan",
+    "deskripsi": "Hero marksman se Period samne jo memanggil khud khud se dimensi doosra. Kloning- bhi semakin strong seiring item badh gaya."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "aulus",
+    "deskripsi": "Hero fighter ke sath kapak raksasa jo damage attack dasarnya lagatar increased seiring stack. Ultimate- de raha hai boost attack masif."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "melissa",
+    "deskripsi": "Hero marksman ke sath boneka Thread misterius. Ultimate- create kar raha hai area chota jo nahi kar sakte dimasuki Enemy se external."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "xavier",
+    "deskripsi": "Hero mage ke sath proyektil straight unlimited jangkauan. Ultimate- create kar raha hai tamam skill- menembus poora penjuru map."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "julian",
+    "deskripsi": "Hero fighter/mage baghair ultimate konvensional. Sakta merging teen skill ban gaya ek attack kombinasi jo dahsyat."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "fredrinn",
+    "deskripsi": "Hero tank/fighter jo save kar raha hai damage jo received ke taur par Energy, phir melepaskannya ke taur par attack ke Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "yin",
+    "deskripsi": "Hero fighter jo sakta le kar ja raha hai ek Enemy ke dimensi doosra ke liye duel 1v1. Andar dimensinya, maujood nahi hai jo sakta shamil hon campur."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "joy",
+    "deskripsi": "Hero assassin ke sath Movement tari jo fast. Zaroori menjaga ritme attack agar damage jo dihasilkan ban gaya Max."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "novaria",
+    "deskripsi": "Hero mage ke sath Ball es raksasa jo bergulir aur membesar. Semakin door Ball bergulir, semakin bada damage jo dihasilkan."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "arlott",
+    "deskripsi": "Hero assassin fighter ke sath Mask Demon jo changed waqt ultimate Active. Sakta menandai Enemy aur mengejar unlimited jangkauan."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "nolan",
+    "deskripsi": "Hero assassin ke sath Sword dimensi jo open kar raha hai celah Space. Moving ke sath bohot fast use kar raha hai portal chota."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "cici",
+    "deskripsi": "Hero fighter ke sath yo-yo raksasa ke taur par Weapon. Sakta mengayun aur spinning ke sath yo-yo ke liye attacking area jo Area."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "chip",
+    "deskripsi": "Hero support robot chota jo sakta create kar raha hai portal teleportasi ke liye poora tim. Bohot memudahkan rotasi aur penyergapan."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "zhuxin",
+    "deskripsi": "Hero mage ke sath Power spiritual jo sakta merasuki Enemy. Ultimate- mengendalikan Enemy ke liye attacking timnya khud."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "lukas",
+    "deskripsi": "Hero fighter ke sath Power mekanik aur api. Use kar raha hai punch beruntun jo makin purana makin strong har baar combo- continued."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "suyou",
+    "deskripsi": "Hero assassin ke sath dua Sword aur gaya bertarung akrobatik. Sakta change ho gaya mode attack aur mengejar Enemy ke sath bohot lincah."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "granger",
+    "deskripsi": "Hero marksman ke sath revolver maut. Peluru aakhri har magazinenya hamesha critical aur sakta shot zyada door se normal."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "pharsa",
+    "deskripsi": "Hero mage jo sakta changed ban gaya Bird ke liye moved Position. Ultimate- menjatuhkan attack Air ke area jo select kiya gaya."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "lancelot",
+    "deskripsi": "Hero assassin pendekar Sword jo bohot lincah ke sath teen dash different. Taqreeban nahi kar sakte dikenai CC waqt skill Active."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "kadita",
+    "deskripsi": "Hero mage ocean warrior jo sakta cleaning tamam CC se khud. Ultimate- diving phir appeared ke sath Wave bada."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "silvanna",
+    "deskripsi": "Hero fighter/mage jo sakta mengurung Enemy mein circle Light. Dauran andar circle, Enemy nahi kar sakte melarikan diri."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "chang'e",
+    "deskripsi": "Hero mage Month jo menembakkan Meteor mein Amount bohot. Ultimate- membuatnya kebal temporary sath sath menghujani Enemy ke sath Meteor."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "ling",
+    "deskripsi": "Hero assassin jo sakta running upar Wall arena. Ultimate- cleaning area aur create kar raha hai Enemy mein sekitarnya melayang."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "popol aur kupa",
+    "deskripsi": "Hero duo jo terdiri se bocah aur Wolf. Keduanya sakta moving taur par independen ke liye mengepung Enemy se dua direction."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "claude",
+    "deskripsi": "Hero marksman ke sath Monkey chota named Dexter. Ultimate- swapping Position ke sath Dexter sath sath shooting fast ke tamam direction."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "kaja",
+    "deskripsi": "Hero fighter/support jo sakta catching ek Enemy aur menyeretnya andar tim. Combo ke sath hero CC doosra bohot OFF kar raha hai."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "guinevere",
+    "deskripsi": "Hero fighter/mage ke sath combo knock up jo strong. Har skill jo ke bare mein Enemy jo ho chuka melayang de raha hai Effect Extra."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "harith",
+    "deskripsi": "Hero mage Cat ke sath cooldown jo bohot neecha. Har baar Enemy use kar raha hai skill, cooldown Harith kam ho gaya."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "minsitthar",
+    "deskripsi": "Hero fighter ke sath tombak aur Shield. Ultimate- create kar raha hai area kahan Enemy nahi kar sakte use kar raha hai skill dash ya blink."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "harley",
+    "deskripsi": "Hero assassin pesulap jawan ke sath Hat ajaib. Sakta moved Position ke topinya aur wapas dobara, create kar raha hai Enemy confused."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "lylia",
+    "deskripsi": "Hero mage bacha chota ke sath boneka andhera. Sakta wapas ke Position pehle wala use kar raha hai ultimate jaise playing Time."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "aldous",
+    "deskripsi": "Hero fighter jo collecting stack se minion aur hero jo killed. Semakin bohot stack, attack dasarnya semakin sick."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "s'yva",
+    "deskripsi": "Hero support ke sath Plant jo sakta healing rekan tim. Ultimate- memanggil Tree bada jo memperlambat Enemy mein sekitarnya."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "vale",
+    "deskripsi": "Hero mage ke sath Power Wind jo skillnya sakta diupgrade select karein ke mutabiq Needs. Bohot fleksibel ke mutabiq situasi battle."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "leomord",
+    "deskripsi": "Hero fighter/tank jo sakta memanggil Horse phantom ke liye ditunggangi. Waqt menunggang Horse, statistiknya increased drastis."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "karina",
+    "deskripsi": "Hero assassin ke sath dua Sword es. Bohot efektif killing Enemy ber-HP neecha kyunki ultimate- sakta direset agar killing Enemy."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "odette",
+    "deskripsi": "Hero mage Swan White jo ultimate- removing Wave Voice dangerous dauran kuch second se posisinya stand."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "argus",
+    "deskripsi": "Hero fighter Angel fall jo waqt ultimate Active ban gaya nahi kar sakte Dead dauran kuch second, phir memulihkan HP."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "pangako",
+    "deskripsi": "Hero support jo sakta de raha hai Shield aur mempercepat rekan tim. Ultimate- send kar raha hai rekan tim ke Location jo determined."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "helcurt",
+    "deskripsi": "Hero assassin alien jo sakta OFF kar raha hai skill Enemy sesaat. Ultimate- menyelimuti poora map mein kegelapan sesaat."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "zhask",
+    "deskripsi": "Hero mage jo memanggil alien Nightmaric Spawn. Sakta enter karein andar Spawn- aur mengontrol seedha se mein."
+  },
+  {
+    "img": "",
+    "fullimg": "",
+    "jawaban": "jawhead",
+    "deskripsi": "Hero tank/fighter robot jo sakta melempar rekan tim ya Enemy ke direction jo desired."
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "nama": "Jett",
+    "role": "Duelist",
+    "skill": "Cloudburst, Updraft, Tailwind, Blade Storm",
+    "info": "Pembuka attack jo talash kar raha kill aur open kar raha hai Road ke liye tim."
+  },
+  {
+    "nama": "Phoenix",
+    "role": "Duelist",
+    "skill": "Blaze, Curveball, Hot Hands, Run it Back",
+    "info": "Pembuka attack jo talash kar raha kill aur open kar raha hai Road ke liye tim."
+  },
+  {
+    "nama": "Reyna",
+    "role": "Duelist",
+    "skill": "Devour, Dismiss, Leer, Empress",
+    "info": "Pembuka attack jo talash kar raha kill aur open kar raha hai Road ke liye tim."
+  },
+  {
+    "nama": "Raze",
+    "role": "Duelist",
+    "skill": "Blast Pack, Paint Shells, Boom Bot, Showstopper",
+    "info": "Pembuka attack jo talash kar raha kill aur open kar raha hai Road ke liye tim."
+  },
+  {
+    "nama": "Yoru",
+    "role": "Duelist",
+    "skill": "Fakeout, Blindside, Gatecrash, Dimensional Drift",
+    "info": "Pembuka attack jo talash kar raha kill aur open kar raha hai Road ke liye tim."
+  },
+  {
+    "nama": "Neon",
+    "role": "Duelist",
+    "skill": "Fast Lane, Relay Bolt, High Gear, Overdrive",
+    "info": "Pembuka attack jo talash kar raha kill aur open kar raha hai Road ke liye tim."
+  },
+  {
+    "nama": "Iso",
+    "role": "Duelist",
+    "skill": "Undercut, Double Tap, Contingency, Kill Contract",
+    "info": "Pembuka attack jo talash kar raha kill aur open kar raha hai Road ke liye tim."
+  },
+  {
+    "nama": "Waylay",
+    "role": "Duelist",
+    "skill": "Saturate, Light Speed, Refract, Convergent Paths",
+    "info": "Pembuka attack jo talash kar raha kill aur open kar raha hai Road ke liye tim."
+  },
+  {
+    "nama": "Sova",
+    "role": "Initiator",
+    "skill": "Owl Drone, Shock Bolt, Recon Bolt, Hunter's Fury",
+    "info": "Open kar raha hai Battle ke sath info, flash, aur crowd control ke liye dakhil hon ke bomb site."
+  },
+  {
+    "nama": "Breach",
+    "role": "Initiator",
+    "skill": "Aftershock, Flashpoint, Fault Line, Rolling Thunder",
+    "info": "Open kar raha hai Battle ke sath info, flash, aur crowd control ke liye dakhil hon ke bomb site."
+  },
+  {
+    "nama": "Skye",
+    "role": "Initiator",
+    "skill": "Regrowth, Trailblazer, Guiding Light, Seekers",
+    "info": "Open kar raha hai Battle ke sath info, flash, aur crowd control ke liye dakhil hon ke bomb site."
+  },
+  {
+    "nama": "KAY/O",
+    "role": "Initiator",
+    "skill": "FLASH/drive, ZERO/point, FRAG/ment, NULL/cmd",
+    "info": "Open kar raha hai Battle ke sath info, flash, aur crowd control ke liye dakhil hon ke bomb site."
+  },
+  {
+    "nama": "Fade",
+    "role": "Initiator",
+    "skill": "Prowler, Seize, Haunt, Nightfall",
+    "info": "Open kar raha hai Battle ke sath info, flash, aur crowd control ke liye dakhil hon ke bomb site."
+  },
+  {
+    "nama": "Gekko",
+    "role": "Initiator",
+    "skill": "Dizzy, Wingman, Mosh Pit, Thrash",
+    "info": "Open kar raha hai Battle ke sath info, flash, aur crowd control ke liye dakhil hon ke bomb site."
+  },
+  {
+    "nama": "Tejo",
+    "role": "Initiator",
+    "skill": "Stealth Drone, Special Delivery, Guided Salvo, Armageddon",
+    "info": "Open kar raha hai Battle ke sath info, flash, aur crowd control ke liye dakhil hon ke bomb site."
+  },
+  {
+    "nama": "Brimstone",
+    "role": "Controller",
+    "skill": "Incendiary, Sky Smoke, Stim Beacon, Orbital Strike",
+    "info": "Setting pandangan ke sath smoke aur kontrol area ke liye tim."
+  },
+  {
+    "nama": "Viper",
+    "role": "Controller",
+    "skill": "Snake Bite, Poison Cloud, Toxic Screen, Viper's Pit",
+    "info": "Setting pandangan ke sath smoke aur kontrol area ke liye tim."
+  },
+  {
+    "nama": "Omen",
+    "role": "Controller",
+    "skill": "Shrouded Step, Paranoia, Dark Cover, From the Shadows",
+    "info": "Setting pandangan ke sath smoke aur kontrol area ke liye tim."
+  },
+  {
+    "nama": "Astra",
+    "role": "Controller",
+    "skill": "Gravity Well, Nova Pulse, Nebula/Dissipate, Astral Form/Cosmic Divide",
+    "info": "Setting pandangan ke sath smoke aur kontrol area ke liye tim."
+  },
+  {
+    "nama": "Harbor",
+    "role": "Controller",
+    "skill": "Cascade, Cove, High Tide, Reckoning",
+    "info": "Setting pandangan ke sath smoke aur kontrol area ke liye tim."
+  },
+  {
+    "nama": "Clove",
+    "role": "Controller",
+    "skill": "Meddle, Ruse, Pick-me-up, Not Dead Yet",
+    "info": "Setting pandangan ke sath smoke aur kontrol area ke liye tim."
+  },
+  {
+    "nama": "Sage",
+    "role": "Sentinel",
+    "skill": "Barrier Orb, Slow Orb, Healing Orb, Resurrection",
+    "info": "Menjaga area aur flank ke sath perangkap aur Defense."
+  },
+  {
+    "nama": "Cypher",
+    "role": "Sentinel",
+    "skill": "Trapwire, Cyber Cage, Spycam, Neural Theft",
+    "info": "Menjaga area aur flank ke sath perangkap aur Defense."
+  },
+  {
+    "nama": "Killjoy",
+    "role": "Sentinel",
+    "skill": "Alarmbot, Turret, Nanoswarm, Lockdown",
+    "info": "Menjaga area aur flank ke sath perangkap aur Defense."
+  },
+  {
+    "nama": "Chamber",
+    "role": "Sentinel",
+    "skill": "Trademark, Headhunter, Rendezvous, Tour De Force",
+    "info": "Menjaga area aur flank ke sath perangkap aur Defense."
+  },
+  {
+    "nama": "Deadlock",
+    "role": "Sentinel",
+    "skill": "GravNet, Sonic Sensor, Barrier Mesh, Annihilation",
+    "info": "Menjaga area aur flank ke sath perangkap aur Defense."
+  },
+  {
+    "nama": "Vyse",
+    "role": "Sentinel",
+    "skill": "Razorvine, Shear, Arc Rose, Steel Garden",
+    "info": "Menjaga area aur flank ke sath perangkap aur Defense."
+  },
+  {
+    "nama": "Veto",
+    "role": "Sentinel",
+    "skill": "Crosscut, Chokehold, Interceptor, Evolution",
+    "info": "Menjaga area aur flank ke sath perangkap aur Defense."
+  }
+]

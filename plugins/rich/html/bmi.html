@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>⚖️ BMI & Healthy Calculator — Abdul MD</title><style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{margin:0;padding:12px;min-height:100vh;background:radial-gradient(circle at top,#0f1b3d 0%,#060b18 100%);color:#e6f1ff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;justify-content:center;align-items:flex-start;}
+.card{width:100%;max-width:400px;background:rgba(15,25,55,0.86);border:1px solid rgba(56,189,248,0.32);border-radius:18px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,0.58),inset 0 0 20px rgba(56,189,248,0.05);backdrop-filter:blur(10px);}
+.hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
+.title{font-size:16px;font-weight:800;color:#38bdf8;letter-spacing:.3px;}
+.brand{font-size:10px;padding:3px 9px;border-radius:99px;background:rgba(56,189,248,0.16);color:#7dd3fc;border:1px solid rgba(56,189,248,0.38);font-weight:700;}
+label{display:block;font-size:11px;color:#94a3b8;margin:8px 0 4px;font-weight:600;}
+input,select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(56,189,248,0.28);background:#070d20;color:#f8fafc;font-size:14px;outline:none;}
+input:focus,select:focus{border-color:#38bdf8;box-shadow:0 0 0 2px rgba(56,189,248,0.18);}
+.row{display:flex;gap:8px;margin-top:10px;}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;}
+.btn{background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:none;border-radius:10px;padding:10px 14px;font-weight:700;font-size:13px;cursor:pointer;box-shadow:0 4px 12px rgba(37,99,235,0.3);}
+.btn:active{transform:scale(0.96);}
+.btn-alt{background:rgba(15,23,42,0.92);border:1px solid rgba(56,189,248,0.32);color:#7dd3fc;box-shadow:none;}
+.res{margin-top:12px;background:rgba(6,11,24,0.78);border:1px solid rgba(56,189,248,0.28);border-radius:14px;padding:12px;text-align:center;}
+.res small{display:block;font-size:11px;color:#94a3b8;}
+.res b{font-size:22px;color:#38bdf8;}
+.stat{background:rgba(6,11,24,0.7);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:10px;text-align:center;}
+.stat small{display:block;font-size:10px;color:#94a3b8;margin-bottom:3px;}
+.stat b{font-size:16px;color:#f8fafc;}
+.sub{font-size:12px;color:#94a3b8;text-align:center;margin-top:8px;}
+
+
+    .bar{height:12px;border-radius:99px;margin-top:12px;position:relative;background:linear-gradient(90deg,#38bdf8 0%,#10b981 38%,#f59e0b 70%,#ef4444 100%);}
+    .pin{width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid #060b18;position:absolute;top:-2px;transform:translateX(-50%);transition:left .25s;}
+    </style></head><body><div class="card"><div class="hdr"><div class="title">⚖️ BMI & Healthy Calculator</div><div class="brand">ABDUL MD</div></div>
+    <div class="grid2">
+      <div><label>Weight (kg)</label><input id="w" type="number" value="70" oninput="calc()"></div>
+      <div><label>Height (cm)</label><input id="h" type="number" value="175" oninput="calc()"></div>
+    </div>
+    <div class="res">
+      <small>Aap ka BMI Score</small>
+      <b id="bmi">22.9</b>
+      <div id="st" style="margin-top:6px;font-weight:700;font-size:14px;color:#34d399;">Bilkul Fit (Normal) ✅</div>
+    </div>
+    <div class="bar"><div id="pin" class="pin"></div></div>
+    <div class="grid2">
+      <div class="stat"><small>Ideal Weight</small><b id="ideal">—</b></div>
+      <div class="stat"><small>Rozana Pani</small><b id="water">—</b></div>
+    </div>
+    </div><script>
+    function calc(){
+      const w=parseFloat(document.getElementById('w').value), h=parseFloat(document.getElementById('h').value);
+      if(!w||!h||w<=0||h<=0) return;
+      const hm=h/100, b=w/(hm*hm);
+      document.getElementById('bmi').textContent=b.toFixed(1);
+      let s='Bilkul Fit (Normal) ✅', col='#34d399';
+      if(b<18.5){s='Kam Wazan (Underweight)';col='#38bdf8';}
+      else if(b>=25&&b<30){s='Zyada Wazan (Overweight)';col='#fbbf24';}
+      else if(b>=30){s='Motapa (Obese) ⚠️';col='#f87171';}
+      const st=document.getElementById('st'); st.textContent=s; st.style.color=col;
+      const pct=Math.max(4,Math.min(96,((b-14)/24)*100));
+      document.getElementById('pin').style.left=pct+'%';
+      document.getElementById('ideal').textContent=(18.5*hm*hm).toFixed(0)+' - '+(24.9*hm*hm).toFixed(0)+' kg';
+      document.getElementById('water').textContent=(w*0.033).toFixed(1)+' Liter';
+    }
+    calc();
+    </script></body></html>

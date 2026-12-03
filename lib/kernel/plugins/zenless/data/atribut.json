@@ -1,0 +1,32 @@
+[
+  {
+    "nama": "Physical",
+    "anomali": "Assault",
+    "info": "Atribut attack fisik seedha."
+  },
+  {
+    "nama": "Fire",
+    "anomali": "Burn",
+    "info": "De raha hai damage berkelanjutan (Grilled)."
+  },
+  {
+    "nama": "Ice",
+    "anomali": "Shatter",
+    "info": "Memperlambat Enemy aur sakta hai menghancurkan ke zariye Explosion es."
+  },
+  {
+    "nama": "Electric",
+    "anomali": "Shock",
+    "info": "Menyebabkan sengatan jo add kar raha damage tim."
+  },
+  {
+    "nama": "Ether",
+    "anomali": "Corruption",
+    "info": "Melemahkan Enemy aur de raha hai damage berkelanjutan."
+  },
+  {
+    "nama": "Frost",
+    "anomali": "Frostbite",
+    "info": "Atribut es sirf jo menumpuk Effect Frostbite."
+  }
+]

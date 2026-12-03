@@ -1,0 +1,182 @@
+[
+  {
+    "nama": "Crafting Table",
+    "bahan": "4 Board Wood (planks)",
+    "cara": "Susun 2x2 Board Wood."
+  },
+  {
+    "nama": "Furnace",
+    "bahan": "8 cobblestone",
+    "cara": "Susun 8 cobblestone mengelilingi Box middle empty mein grid 3x3."
+  },
+  {
+    "nama": "Chest",
+    "bahan": "8 Board Wood",
+    "cara": "Susun 8 Board mengelilingi Box middle empty mein grid 3x3."
+  },
+  {
+    "nama": "Stick",
+    "bahan": "2 Board Wood",
+    "cara": "Susun 2 Board taur par vertikal. Menghasilkan 4 stick."
+  },
+  {
+    "nama": "Torch",
+    "bahan": "1 stick + 1 coal/charcoal",
+    "cara": "Letakkan coal upar stick. Menghasilkan 4 torch."
+  },
+  {
+    "nama": "Wooden Pickaxe",
+    "bahan": "3 Board Wood + 2 stick",
+    "cara": "Board 3 mein Row upar, stick 2 vertikal beech mein-neeche."
+  },
+  {
+    "nama": "Stone Pickaxe",
+    "bahan": "3 cobblestone + 2 stick",
+    "cara": "Sama jaise wooden pickaxe ke sath cobblestone mein Row upar."
+  },
+  {
+    "nama": "Iron Pickaxe",
+    "bahan": "3 iron ingot + 2 stick",
+    "cara": "Sama jaise wooden pickaxe ke sath iron ingot mein Row upar."
+  },
+  {
+    "nama": "Diamond Pickaxe",
+    "bahan": "3 diamond + 2 stick",
+    "cara": "Sama jaise wooden pickaxe ke sath diamond mein Row upar."
+  },
+  {
+    "nama": "Diamond Sword",
+    "bahan": "2 diamond + 1 stick",
+    "cara": "Diamond 2 vertikal upar stick."
+  },
+  {
+    "nama": "Bow",
+    "bahan": "3 stick + 3 string",
+    "cara": "Stick mein left, string mein right, Column middle se upar neeche membentuk busur."
+  },
+  {
+    "nama": "Arrow",
+    "bahan": "1 flint + 1 stick + 1 feather",
+    "cara": "Flint upar, stick beech mein, feather neeche. Menghasilkan 4 arrow."
+  },
+  {
+    "nama": "Shield",
+    "bahan": "6 Board Wood + 1 iron ingot",
+    "cara": "Board membentuk Letter Y aur iron ingot beech mein upar."
+  },
+  {
+    "nama": "Bed",
+    "bahan": "3 wol (sejenis) + 3 Board Wood",
+    "cara": "Wol 3 mein Row middle, Board 3 mein Row neeche."
+  },
+  {
+    "nama": "Bucket",
+    "bahan": "3 iron ingot",
+    "cara": "Susun membentuk V di grid 3x3."
+  },
+  {
+    "nama": "Compass",
+    "bahan": "4 iron ingot + 1 redstone",
+    "cara": "Iron ingot upar, neeche, left, right aur redstone beech mein."
+  },
+  {
+    "nama": "Clock",
+    "bahan": "4 gold ingot + 1 redstone",
+    "cara": "Gold ingot upar, neeche, left, right aur redstone beech mein."
+  },
+  {
+    "nama": "Anvil",
+    "bahan": "3 iron block + 4 iron ingot",
+    "cara": "Iron block 3 mein Row upar, iron ingot beech mein-neeche aur Row neeche."
+  },
+  {
+    "nama": "Enchanting Table",
+    "bahan": "1 Book + 2 diamond + 4 obsidian",
+    "cara": "Book beech mein upar, diamond mein left-right middle, obsidian neeche."
+  },
+  {
+    "nama": "Brewing Stand",
+    "bahan": "1 blaze rod + 3 cobblestone",
+    "cara": "Blaze rod beech mein, cobblestone 3 mein Row neeche."
+  },
+  {
+    "nama": "Beacon",
+    "bahan": "3 obsidian + 5 glass + 1 nether star",
+    "cara": "Nether star beech mein, glass mengelilingi upar, obsidian neeche."
+  },
+  {
+    "nama": "Piston",
+    "bahan": "3 Board + 4 cobblestone + 1 iron + 1 redstone",
+    "cara": "Board 3 upar, cobblestone mein left-right, iron beech mein, redstone neeche."
+  },
+  {
+    "nama": "Hopper",
+    "bahan": "5 iron ingot + 1 chest",
+    "cara": "Iron ingot membentuk V ke sath chest beech mein."
+  },
+  {
+    "nama": "TNT",
+    "bahan": "5 gunpowder + 4 sand",
+    "cara": "Gunpowder aur sand disusun selang-seling mein grid 3x3."
+  },
+  {
+    "nama": "Bookshelf",
+    "bahan": "6 Board Wood + 3 Book",
+    "cara": "Board mein Row upar aur neeche, Book mein Row middle."
+  },
+  {
+    "nama": "Ender Chest",
+    "bahan": "8 obsidian + 1 eye of ender",
+    "cara": "Obsidian mengelilingi eye of ender beech mein."
+  },
+  {
+    "nama": "Golden Apple",
+    "bahan": "8 gold ingot + 1 Apple",
+    "cara": "Gold ingot mengelilingi Apple beech mein."
+  },
+  {
+    "nama": "Cake",
+    "bahan": "3 Milk + 2 Sugar + 1 Egg + 3 gandum",
+    "cara": "Milk mein Row upar, Sugar-Egg-Sugar beech mein, gandum neeche."
+  },
+  {
+    "nama": "Bread",
+    "bahan": "3 gandum",
+    "cara": "Susun 3 gandum mein ek Row."
+  },
+  {
+    "nama": "Flint and Steel",
+    "bahan": "1 iron ingot + 1 flint",
+    "cara": "Iron ingot aur flint disusun diagonal."
+  },
+  {
+    "nama": "Fishing Rod",
+    "bahan": "3 stick + 2 string",
+    "cara": "Stick diagonal se left neeche right upar, string mein right."
+  },
+  {
+    "nama": "Shears",
+    "bahan": "2 iron ingot",
+    "cara": "Susun diagonal."
+  },
+  {
+    "nama": "Ladder",
+    "bahan": "7 stick",
+    "cara": "Stick membentuk Letter H mein grid 3x3. Menghasilkan 3 ladder."
+  },
+  {
+    "nama": "Rail",
+    "bahan": "6 iron ingot + 1 stick",
+    "cara": "Iron ingot mein left-right, stick beech mein. Menghasilkan 16 rail."
+  },
+  {
+    "nama": "Minecart",
+    "bahan": "5 iron ingot",
+    "cara": "Iron ingot membentuk Letter U mein grid 3x3."
+  },
+  {
+    "nama": "Jukebox",
+    "bahan": "8 Board Wood + 1 diamond",
+    "cara": "Board mengelilingi diamond beech mein."
+  }
+]

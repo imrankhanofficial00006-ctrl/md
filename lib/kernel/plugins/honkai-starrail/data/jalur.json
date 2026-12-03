@@ -1,0 +1,34 @@
+[
+  {
+    "nama": "Destruction",
+    "info": "Fokus received aur menghasilkan damage bada, aksar mengorbankan HP."
+  },
+  {
+    "nama": "Hunt",
+    "info": "Memburu ek target ke sath damage tunggal ooncha aur attack tez."
+  },
+  {
+    "nama": "Erudition",
+    "info": "Attacking bohot Enemy sekaligus ke sath damage area."
+  },
+  {
+    "nama": "Harmony",
+    "info": "De raha hai buff ke tim, mempercepat Turn, aur add kar raha damage Ally."
+  },
+  {
+    "nama": "Nihility",
+    "info": "De raha hai debuff aur damage berkelanjutan (DoT) ke Enemy."
+  },
+  {
+    "nama": "Preservation",
+    "info": "Protecting tim ke sath shield aur menahan attack."
+  },
+  {
+    "nama": "Abundance",
+    "info": "Healing tim aur delete kar raha Effect bura."
+  },
+  {
+    "nama": "Remembrance",
+    "info": "Memanggil memosprite ke liye helping bertarung aur de raha hai Support."
+  }
+]

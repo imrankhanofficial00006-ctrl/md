@@ -1,0 +1,176 @@
+[
+  {
+    "nama": "Alok",
+    "jenis": "Active",
+    "skill": "Drop the Beat",
+    "info": "Bana raha aura jo add kar raha Speed gerak aur memulihkan HP mein sekitarnya."
+  },
+  {
+    "nama": "Chrono",
+    "jenis": "Active",
+    "skill": "Time Turner",
+    "info": "Bana raha medan pelindung jo menahan damage Enemy aur add kar raha Speed gerak."
+  },
+  {
+    "nama": "K",
+    "jenis": "Active",
+    "skill": "Master of All",
+    "info": "Mode Jiu-Jitsu change EP toh HP, mode Psychology memulihkan EP khud-ba-khud."
+  },
+  {
+    "nama": "Moco",
+    "jenis": "Pasif",
+    "skill": "Hacker's Eye",
+    "info": "Menandai Enemy jo aap shoot is liye posisinya nazar aa raha hai ki taraf se tim."
+  },
+  {
+    "nama": "Jota",
+    "jenis": "Pasif",
+    "skill": "Sustained Raids",
+    "info": "Memulihkan HP baad menjatuhkan Enemy use karta hai SMG ya shotgun."
+  },
+  {
+    "nama": "Hayato",
+    "jenis": "Pasif",
+    "skill": "Bushido",
+    "info": "Makin neecha HP Max, makin bada penetrasi armor Enemy."
+  },
+  {
+    "nama": "Wukong",
+    "jenis": "Active",
+    "skill": "Camouflage",
+    "info": "Menyamar ban gaya semak is liye mushkil nazar aa raha hai Enemy."
+  },
+  {
+    "nama": "Skyler",
+    "jenis": "Active",
+    "skill": "Riptide Rhythm",
+    "info": "Wave awaz menghancurkan Gloo Wall Enemy aur de raha hai Gloo Wall naya."
+  },
+  {
+    "nama": "Laura",
+    "jenis": "Pasif",
+    "skill": "Sharp Shooter",
+    "info": "Akurasi zyada accha waqt membidik ke sath scope."
+  },
+  {
+    "nama": "Miguel",
+    "jenis": "Pasif",
+    "skill": "Crazy Slayer",
+    "info": "Mila EP har menjatuhkan Enemy."
+  },
+  {
+    "nama": "Dimitri",
+    "jenis": "Active",
+    "skill": "Healing Heartbeat",
+    "info": "Zona penyembuh HP jo bhi sakta hai membangkitkan diri khud waqt knock."
+  },
+  {
+    "nama": "Maxim",
+    "jenis": "Pasif",
+    "skill": "Gluttony",
+    "info": "Use karta hai item penyembuh zyada tez."
+  },
+  {
+    "nama": "Steffie",
+    "jenis": "Active",
+    "skill": "Painted Refuge",
+    "info": "Graffiti jo kam kar raha hai damage Explosion aur memulihkan HP."
+  },
+  {
+    "nama": "Luqueta",
+    "jenis": "Pasif",
+    "skill": "Hat Trick",
+    "info": "Add kar raha HP Max har menjatuhkan Enemy."
+  },
+  {
+    "nama": "Andrew",
+    "jenis": "Pasif",
+    "skill": "Armor Specialist",
+    "info": "Rompi aur Helmet zyada awet."
+  },
+  {
+    "nama": "Olivia",
+    "jenis": "Pasif",
+    "skill": "Healing Touch",
+    "info": "Penyembuhan ke liye rekan setim zyada bada."
+  },
+  {
+    "nama": "Rafael",
+    "jenis": "Pasif",
+    "skill": "Dead Silent",
+    "info": "Tembakan sniper aur marksman senyap aur baghair trail peluru."
+  },
+  {
+    "nama": "Shirou",
+    "jenis": "Pasif",
+    "skill": "Damage Delivered",
+    "info": "Menandai Enemy jo menembakmu."
+  },
+  {
+    "nama": "Paloma",
+    "jenis": "Pasif",
+    "skill": "Arms Dealer",
+    "info": "Sakta hai le kar ja raha hai amunisi AR zyada bohot."
+  },
+  {
+    "nama": "Kla",
+    "jenis": "Pasif",
+    "skill": "Muay Thai",
+    "info": "Damage tinju zyada bada."
+  },
+  {
+    "nama": "Nikita",
+    "jenis": "Pasif",
+    "skill": "Firearm Expert",
+    "info": "Reload SMG zyada tez."
+  },
+  {
+    "nama": "Misha",
+    "jenis": "Pasif",
+    "skill": "Afterburner",
+    "info": "Vehicle melaju zyada tez."
+  },
+  {
+    "nama": "Caroline",
+    "jenis": "Pasif",
+    "skill": "Agility",
+    "info": "Moving zyada tez waqt holding shotgun."
+  },
+  {
+    "nama": "A124",
+    "jenis": "Active",
+    "skill": "Thrill of Battle",
+    "info": "Change EP ban gaya HP."
+  },
+  {
+    "nama": "Kenta",
+    "jenis": "Active",
+    "skill": "Swordsman's Soul",
+    "info": "Menahan attack jo aaya se samne."
+  },
+  {
+    "nama": "Clu",
+    "jenis": "Active",
+    "skill": "Tracking Trail",
+    "info": "Memperlihatkan trail Enemy mein taqreeban."
+  },
+  {
+    "nama": "Kapella",
+    "jenis": "Pasif",
+    "skill": "Healing Song",
+    "info": "Upgrading Effect penyembuhan tim aur kam kar raha hai damage waqt rekan knock."
+  },
+  {
+    "nama": "Xayne",
+    "jenis": "Active",
+    "skill": "Xtreme Encounter",
+    "info": "Raising damage aur Speed temporary, bhi zyada tez merusak Gloo Wall."
+  },
+  {
+    "nama": "Kelly",
+    "jenis": "Pasif",
+    "skill": "Dash",
+    "info": "Speed sprint zyada ooncha."
+  }
+]

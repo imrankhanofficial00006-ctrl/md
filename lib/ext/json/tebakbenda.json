@@ -1,0 +1,649 @@
+[
+  {
+    "question": "Mere paas hai char Foot lekin nahi kar sakte walking. Kya main?",
+    "answer": [
+      "Table"
+    ]
+  },
+  {
+    "question": "Main used ke liye sit.",
+    "answer": [
+      "Chair"
+    ]
+  },
+  {
+    "question": "Main used ke liye sleep har night.",
+    "answer": [
+      "Mattress",
+      "Bed"
+    ]
+  },
+  {
+    "question": "Main used ke liye likh raha hai aur hoga habis agar used lagatar.",
+    "answer": [
+      "Pencil"
+    ]
+  },
+  {
+    "question": "Main used delete karne ke liye Text Pencil.",
+    "answer": [
+      "Eraser"
+    ]
+  },
+  {
+    "question": "Mere paas hai Screen aur sakta used menelepon.",
+    "answer": [
+      "Mobile Phone",
+      "hp",
+      "Mobile Phone"
+    ]
+  },
+  {
+    "question": "Mere paas hai keyboard aur monitor.",
+    "answer": [
+      "Computer",
+      "pc"
+    ]
+  },
+  {
+    "question": "Main used ke liye menggerakkan kursor.",
+    "answer": [
+      "mouse"
+    ]
+  },
+  {
+    "question": "Mere paas hai bohot Button Letter.",
+    "answer": [
+      "keyboard"
+    ]
+  },
+  {
+    "question": "Main used ke liye mencetak Document.",
+    "answer": [
+      "printer"
+    ]
+  },
+  {
+    "question": "Main used save karne ke liye Drinking Water.",
+    "answer": [
+      "Bottle"
+    ]
+  },
+  {
+    "question": "Main used waqt Rain agar nahi kehujanan.",
+    "answer": [
+      "Umbrella"
+    ]
+  },
+  {
+    "question": "Main used dekhne ke liye Shadow diri.",
+    "answer": [
+      "Mirror"
+    ]
+  },
+  {
+    "question": "Main used ke liye menerangi Room.",
+    "answer": [
+      "Lamp"
+    ]
+  },
+  {
+    "question": "Main used ke liye open kar raha hai Door jo Locked.",
+    "answer": [
+      "key"
+    ]
+  },
+  {
+    "question": "Main used le kar ja raha hai Book school.",
+    "answer": [
+      "Bag"
+    ]
+  },
+  {
+    "question": "Mere paas hai dua Wheel aur dikayuh.",
+    "answer": [
+      "Bicycle"
+    ]
+  },
+  {
+    "question": "Main used protecting Head waqt up Motorcycle.",
+    "answer": [
+      "Helmet"
+    ]
+  },
+  {
+    "question": "Main used menyapu Floor.",
+    "answer": [
+      "Broom"
+    ]
+  },
+  {
+    "question": "Main used mengepel Floor.",
+    "answer": [
+      "pel",
+      "Tool pel"
+    ]
+  },
+  {
+    "question": "Main used eat Rice.",
+    "answer": [
+      "Spoon"
+    ]
+  },
+  {
+    "question": "Main used menusuk Food.",
+    "answer": [
+      "Fork"
+    ]
+  },
+  {
+    "question": "Main used cutting Food.",
+    "answer": [
+      "Knife"
+    ]
+  },
+  {
+    "question": "Main used open kar raha hai close karein Bottle.",
+    "answer": [
+      "pembuka Bottle"
+    ]
+  },
+  {
+    "question": "Main used save kar raha hai Clothes.",
+    "answer": [
+      "Cabinet"
+    ]
+  },
+  {
+    "question": "Main used save karne ke liye Food agar Fixed thanda.",
+    "answer": [
+      "Fridge",
+      "Cabinet es"
+    ]
+  },
+  {
+    "question": "Main used ke liye cooking Rice.",
+    "answer": [
+      "rice cooker",
+      "magic com",
+      "magicom"
+    ]
+  },
+  {
+    "question": "Main used ke liye menggoreng Food.",
+    "answer": [
+      "Pan"
+    ]
+  },
+  {
+    "question": "Main used ke liye merebus air.",
+    "answer": [
+      "Pot"
+    ]
+  },
+  {
+    "question": "Main used ke liye drink.",
+    "answer": [
+      "Glass"
+    ]
+  },
+  {
+    "question": "Main used ke liye eat.",
+    "answer": [
+      "Plate"
+    ]
+  },
+  {
+    "question": "Main used save karne ke liye Money.",
+    "answer": [
+      "Wallet"
+    ]
+  },
+  {
+    "question": "Main used mein Foot waqt walking.",
+    "answer": [
+      "Shoes"
+    ]
+  },
+  {
+    "question": "Main used agar Foot Fixed nyaman ghar mein.",
+    "answer": [
+      "Sandal"
+    ]
+  },
+  {
+    "question": "Main used ke liye jaanta hai Time.",
+    "answer": [
+      "jam",
+      "Watch"
+    ]
+  },
+  {
+    "question": "Main used ke liye mendengarkan Music.",
+    "answer": [
+      "headset",
+      "earphone",
+      "headphone"
+    ]
+  },
+  {
+    "question": "Main used ke liye memotret.",
+    "answer": [
+      "Camera"
+    ]
+  },
+  {
+    "question": "Mere paas hai bohot channel aur aam taur par maujood hai mein Living Room.",
+    "answer": [
+      "TV",
+      "tv"
+    ]
+  },
+  {
+    "question": "Main used ke liye filling Power Mobile Phone.",
+    "answer": [
+      "charger"
+    ]
+  },
+  {
+    "question": "Main used save karne ke liye Electricity Reserve ke liye HP.",
+    "answer": [
+      "powerbank",
+      "power bank"
+    ]
+  },
+  {
+    "question": "Main used save karne ke liye file mein Computer.",
+    "answer": [
+      "flashdisk",
+      "flash drive"
+    ]
+  },
+  {
+    "question": "Mere paas hai bohot Page aur sakta read kiya gaya.",
+    "answer": [
+      "Book"
+    ]
+  },
+  {
+    "question": "Main used ke liye mencatat lesson.",
+    "answer": [
+      "Notebook"
+    ]
+  },
+  {
+    "question": "Main used ke liye drawing.",
+    "answer": [
+      "krayon",
+      "crayon"
+    ]
+  },
+  {
+    "question": "Main used ke liye mewarnai Image.",
+    "answer": [
+      "Color Pencil"
+    ]
+  },
+  {
+    "question": "Main used ke liye mengukur lamba.",
+    "answer": [
+      "Ruler"
+    ]
+  },
+  {
+    "question": "Main used ke liye menjepit Paper.",
+    "answer": [
+      "stapler",
+      "hekter"
+    ]
+  },
+  {
+    "question": "Main used ke liye melubangi Paper.",
+    "answer": [
+      "pelubang Paper"
+    ]
+  },
+  {
+    "question": "Main used ke liye le kar ja raha hai Item waqt belanja.",
+    "answer": [
+      "kantong",
+      "Plastic"
+    ]
+  },
+  {
+    "question": "Main used ke liye meniup Air agar Room thanda.",
+    "answer": [
+      "Fan Wind"
+    ]
+  },
+  {
+    "question": "Main used ke liye mengeringkan Hair ke baad bath.",
+    "answer": [
+      "hair dryer",
+      "hairdryer",
+      "pengering Hair"
+    ]
+  },
+  {
+    "question": "Main used ke liye menyetrika Clothes agar neat.",
+    "answer": [
+      "setrika"
+    ]
+  },
+  {
+    "question": "Main used ke liye washing Clothes automatically.",
+    "answer": [
+      "Engine wash"
+    ]
+  },
+  {
+    "question": "Main used ke liye menjahit Clothes.",
+    "answer": [
+      "Engine jahit"
+    ]
+  },
+  {
+    "question": "Main used ke liye mengukur Temperature Body.",
+    "answer": [
+      "termometer"
+    ]
+  },
+  {
+    "question": "Main used Doctor ke liye mendengarkan detak Heart.",
+    "answer": [
+      "stetoskop"
+    ]
+  },
+  {
+    "question": "Main used dekhne ke liye Object jo door agar tampak paas.",
+    "answer": [
+      "teropong",
+      "binokular",
+      "binocular"
+    ]
+  },
+  {
+    "question": "Main used lene ke liye Photo se Air.",
+    "answer": [
+      "drone"
+    ]
+  },
+  {
+    "question": "Main used ke liye cleaning Dust ke sath Power Electricity.",
+    "answer": [
+      "vacuum cleaner",
+      "penyedot Dust"
+    ]
+  },
+  {
+    "question": "Main used ke liye menghaluskan bumbu Kitchen.",
+    "answer": [
+      "blender"
+    ]
+  },
+  {
+    "question": "Main used ke liye memanggang Bread.",
+    "answer": [
+      "toaster",
+      "pemanggang Bread"
+    ]
+  },
+  {
+    "question": "Main used ke liye memanaskan Food ke sath fast use kar raha hai Wave mikro.",
+    "answer": [
+      "microwave"
+    ]
+  },
+  {
+    "question": "Main used ke liye merekam video.",
+    "answer": [
+      "Camera video",
+      "camcorder"
+    ]
+  },
+  {
+    "question": "Main used ke liye menghubungkan Device ke internet taur par nirkabel.",
+    "answer": [
+      "router",
+      "wifi router"
+    ]
+  },
+  {
+    "question": "Main used ke liye memperkuat Signal internet ghar mein.",
+    "answer": [
+      "modem"
+    ]
+  },
+  {
+    "question": "Main used ke liye playing video game mein TV.",
+    "answer": [
+      "konsol",
+      "game console",
+      "playstation",
+      "ps"
+    ]
+  },
+  {
+    "question": "Main used ke liye mengendalikan Game par konsol.",
+    "answer": [
+      "stick",
+      "controller",
+      "joystick"
+    ]
+  },
+  {
+    "question": "Mere paas hai chay senar aur aksar played musisi.",
+    "answer": [
+      "gitar"
+    ]
+  },
+  {
+    "question": "Main played ke sath tuts colored Black aur White.",
+    "answer": [
+      "piano"
+    ]
+  },
+  {
+    "question": "Main hit use kar raha hai stik ke liye menghasilkan Rhythm.",
+    "answer": [
+      "drum"
+    ]
+  },
+  {
+    "question": "Main ditiup aur aam taur par bana hua se bambu.",
+    "answer": [
+      "seruling"
+    ]
+  },
+  {
+    "question": "Main used ke liye playing Football.",
+    "answer": [
+      "Ball"
+    ]
+  },
+  {
+    "question": "Main used ke liye hitting Ball mein Game Badminton.",
+    "answer": [
+      "Racket",
+      "Racket badminton"
+    ]
+  },
+  {
+    "question": "Main used Player baseball ke liye hitting Ball.",
+    "answer": [
+      "tongkat baseball",
+      "bat baseball",
+      "bat"
+    ]
+  },
+  {
+    "question": "Main used perenang agar sakta dekh raha hai clear andar air.",
+    "answer": [
+      "Glasses renang",
+      "goggle",
+      "goggles"
+    ]
+  },
+  {
+    "question": "Main used ke liye protecting Eye se Ray Sun.",
+    "answer": [
+      "Glasses Black",
+      "sunglasses"
+    ]
+  },
+  {
+    "question": "Main used dekhne ke liye zyada clear ke liye log jo rabun.",
+    "answer": [
+      "Glasses"
+    ]
+  },
+  {
+    "question": "Main used ke liye le kar ja raha hai Drinking Water waqt berolahraga.",
+    "answer": [
+      "tumbler"
+    ]
+  },
+  {
+    "question": "Main used ke liye menimbang bhaari Body.",
+    "answer": [
+      "timbangan"
+    ]
+  },
+  {
+    "question": "Main used ke liye mengukur Pressure HP.",
+    "answer": [
+      "tensimeter"
+    ]
+  },
+  {
+    "question": "Main used save karne ke liye Medicine-obatan ghar mein.",
+    "answer": [
+      "Box Medicine",
+      "Box p3k",
+      "p3k"
+    ]
+  },
+  {
+    "question": "Main used delete karne ke liye Whiteboard.",
+    "answer": [
+      "Eraser Board",
+      "delete karein Board"
+    ]
+  },
+  {
+    "question": "Main used Teacher ke liye likh raha hai mein Whiteboard White.",
+    "answer": [
+      "spidol"
+    ]
+  },
+  {
+    "question": "Main used ke liye likh raha hai mein Whiteboard Black.",
+    "answer": [
+      "kapur"
+    ]
+  },
+  {
+    "question": "Main used ke liye mengikat Hair.",
+    "answer": [
+      "ikat Hair",
+      "Rubber Hair"
+    ]
+  },
+  {
+    "question": "Main used ke liye menyisir Hair.",
+    "answer": [
+      "Comb"
+    ]
+  },
+  {
+    "question": "Main used ke liye cleaning Tooth.",
+    "answer": [
+      "Toothbrush"
+    ]
+  },
+  {
+    "question": "Main used saath Toothbrush.",
+    "answer": [
+      "Toothpaste",
+      "odol"
+    ]
+  },
+  {
+    "question": "Main used ke liye bath agar Body saaf.",
+    "answer": [
+      "Soap"
+    ]
+  },
+  {
+    "question": "Main used ke liye keramas.",
+    "answer": [
+      "Shampoo",
+      "shampoo"
+    ]
+  },
+  {
+    "question": "Main used ke liye mengeringkan Body ke baad bath.",
+    "answer": [
+      "Towel"
+    ]
+  },
+  {
+    "question": "Main used save karne ke liye Trash.",
+    "answer": [
+      "jagah Trash",
+      "tong Trash"
+    ]
+  },
+  {
+    "question": "Main used ke liye cleaning Floor se Dust smooth.",
+    "answer": [
+      "vacuum",
+      "vacuum cleaner",
+      "penyedot Dust"
+    ]
+  },
+  {
+    "question": "Main used ke liye open kar raha hai baut.",
+    "answer": [
+      "Screwdriver"
+    ]
+  },
+  {
+    "question": "Main used ke liye hitting Nail.",
+    "answer": [
+      "Hammer"
+    ]
+  },
+  {
+    "question": "Main used ke liye mencabut Nail.",
+    "answer": [
+      "catut",
+      "tang"
+    ]
+  },
+  {
+    "question": "Main used ke liye cutting Cable.",
+    "answer": [
+      "tang cut"
+    ]
+  },
+  {
+    "question": "Main used ke liye mengukur lamba Object.",
+    "answer": [
+      "meteran"
+    ]
+  },
+  {
+    "question": "Mere paas hai char Wheel aur used ke taur par Vehicle Private.",
+    "answer": [
+      "Car"
+    ]
+  },
+  {
+    "question": "Mere paas hai dua Wheel aur use kar raha hai Petrol.",
+    "answer": [
+      "Motorcycle",
+      "Motorcycle"
+    ]
+  }
+]

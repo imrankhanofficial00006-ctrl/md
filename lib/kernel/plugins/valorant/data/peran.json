@@ -1,0 +1,22 @@
+[
+  {
+    "nama": "Duelist",
+    "info": "Pembuka attack jo talash kar raha kill aur open kar raha hai Road ke liye tim.",
+    "agent": "Jett, Phoenix, Reyna, Raze, Yoru, Neon, Iso, Waylay"
+  },
+  {
+    "nama": "Initiator",
+    "info": "Open kar raha hai Battle ke sath info, flash, aur crowd control ke liye dakhil hon ke bomb site.",
+    "agent": "Sova, Breach, Skye, KAY/O, Fade, Gekko, Tejo"
+  },
+  {
+    "nama": "Controller",
+    "info": "Setting pandangan ke sath smoke aur kontrol area ke liye tim.",
+    "agent": "Brimstone, Viper, Omen, Astra, Harbor, Clove"
+  },
+  {
+    "nama": "Sentinel",
+    "info": "Menjaga area aur flank ke sath perangkap aur Defense.",
+    "agent": "Sage, Cypher, Killjoy, Chamber, Deadlock, Vyse, Veto"
+  }
+]

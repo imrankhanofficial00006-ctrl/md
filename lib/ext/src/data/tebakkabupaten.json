@@ -1,0 +1,2572 @@
+[
+  {
+    "index": 1,
+    "title": "District Aceh West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/1/200"
+  },
+  {
+    "index": 2,
+    "title": "District Aceh West Power",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/2/200"
+  },
+  {
+    "index": 3,
+    "title": "District Aceh Bada",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/3/200"
+  },
+  {
+    "index": 4,
+    "title": "District Aceh Jaya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/4/200"
+  },
+  {
+    "index": 5,
+    "title": "District Aceh South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/5/200"
+  },
+  {
+    "index": 6,
+    "title": "District Aceh Singkil",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/6/200"
+  },
+  {
+    "index": 7,
+    "title": "District Aceh Tamiang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/7/200"
+  },
+  {
+    "index": 8,
+    "title": "District Aceh Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/8/200"
+  },
+  {
+    "index": 9,
+    "title": "District Aceh Tenggara",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/9/200"
+  },
+  {
+    "index": 10,
+    "title": "District Aceh East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/10/200"
+  },
+  {
+    "index": 11,
+    "title": "District Aceh North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/11/200"
+  },
+  {
+    "index": 12,
+    "title": "District Sahi Meriah",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/12/200"
+  },
+  {
+    "index": 13,
+    "title": "District Bireuen",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/13/200"
+  },
+  {
+    "index": 14,
+    "title": "District Gayo Lues",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/14/200"
+  },
+  {
+    "index": 15,
+    "title": "District Nagan Raya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/15/200"
+  },
+  {
+    "index": 16,
+    "title": "District Pidie",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/16/200"
+  },
+  {
+    "index": 17,
+    "title": "District Pidie Jaya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/17/200"
+  },
+  {
+    "index": 18,
+    "title": "District Simeulue",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/18/200"
+  },
+  {
+    "index": 19,
+    "title": "City Banda Aceh",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/19/200"
+  },
+  {
+    "index": 20,
+    "title": "City Langsa",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/20/200"
+  },
+  {
+    "index": 21,
+    "title": "City Lhokseumawe",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/21/200"
+  },
+  {
+    "index": 22,
+    "title": "City Sabang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/22/200"
+  },
+  {
+    "index": 23,
+    "title": "City Subulussalam",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/23/200"
+  },
+  {
+    "index": 24,
+    "title": "District Asahan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/24/200"
+  },
+  {
+    "index": 25,
+    "title": "District Coal",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/25/200"
+  },
+  {
+    "index": 26,
+    "title": "District Dairi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/26/200"
+  },
+  {
+    "index": 27,
+    "title": "District Deli Serdang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/27/200"
+  },
+  {
+    "index": 28,
+    "title": "District Karo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/28/200"
+  },
+  {
+    "index": 29,
+    "title": "District Humbang Hasundutan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/29/200"
+  },
+  {
+    "index": 30,
+    "title": "District Labuhanbatu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/30/200"
+  },
+  {
+    "index": 31,
+    "title": "District Labuhanbatu South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/31/200"
+  },
+  {
+    "index": 32,
+    "title": "District Labuhanbatu North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/32/200"
+  },
+  {
+    "index": 33,
+    "title": "District Langkat",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/33/200"
+  },
+  {
+    "index": 34,
+    "title": "District Mandailing Natal",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/34/200"
+  },
+  {
+    "index": 35,
+    "title": "District Nias",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/35/200"
+  },
+  {
+    "index": 36,
+    "title": "District Nias West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/36/200"
+  },
+  {
+    "index": 37,
+    "title": "District Nias South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/37/200"
+  },
+  {
+    "index": 38,
+    "title": "District Nias North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/38/200"
+  },
+  {
+    "index": 39,
+    "title": "District Field Lawas",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/39/200"
+  },
+  {
+    "index": 40,
+    "title": "District Field Lawas North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/40/200"
+  },
+  {
+    "index": 41,
+    "title": "District Pakpak Bharat",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/41/200"
+  },
+  {
+    "index": 42,
+    "title": "District Samosir",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/42/200"
+  },
+  {
+    "index": 43,
+    "title": "District Serdang Bedagai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/43/200"
+  },
+  {
+    "index": 44,
+    "title": "District Simalungun",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/44/200"
+  },
+  {
+    "index": 45,
+    "title": "District Tapanuli South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/45/200"
+  },
+  {
+    "index": 46,
+    "title": "District Tapanuli Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/46/200"
+  },
+  {
+    "index": 47,
+    "title": "District Tapanuli North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/47/200"
+  },
+  {
+    "index": 48,
+    "title": "District Toba Samosir",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/48/200"
+  },
+  {
+    "index": 49,
+    "title": "City Binjai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/49/200"
+  },
+  {
+    "index": 50,
+    "title": "City Gunungsitoli",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/50/200"
+  },
+  {
+    "index": 51,
+    "title": "City Medan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/51/200"
+  },
+  {
+    "index": 52,
+    "title": "City Field Sidempuan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/52/200"
+  },
+  {
+    "index": 53,
+    "title": "City Pematangsiantar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/53/200"
+  },
+  {
+    "index": 54,
+    "title": "City Sibolga",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/54/200"
+  },
+  {
+    "index": 55,
+    "title": "City Tanjungbalai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/55/200"
+  },
+  {
+    "index": 56,
+    "title": "City Cliff Ooncha",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/56/200"
+  },
+  {
+    "index": 57,
+    "title": "District Agam",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/57/200"
+  },
+  {
+    "index": 58,
+    "title": "District Dharmasraya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/58/200"
+  },
+  {
+    "index": 59,
+    "title": "District Kepulauan Mentawai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/59/200"
+  },
+  {
+    "index": 60,
+    "title": "District Panch Tens City",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/60/200"
+  },
+  {
+    "index": 61,
+    "title": "District Field Pariaman",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/61/200"
+  },
+  {
+    "index": 62,
+    "title": "District Pasaman",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/62/200"
+  },
+  {
+    "index": 63,
+    "title": "District Pasaman West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/63/200"
+  },
+  {
+    "index": 64,
+    "title": "District Pesisir South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/64/200"
+  },
+  {
+    "index": 65,
+    "title": "District Sijunjung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/65/200"
+  },
+  {
+    "index": 66,
+    "title": "District Solok",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/66/200"
+  },
+  {
+    "index": 67,
+    "title": "District Solok South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/67/200"
+  },
+  {
+    "index": 68,
+    "title": "District Soil Flat",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/68/200"
+  },
+  {
+    "index": 69,
+    "title": "City Bukittinggi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/69/200"
+  },
+  {
+    "index": 70,
+    "title": "City Field",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/70/200"
+  },
+  {
+    "index": 71,
+    "title": "City Padangpanjang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/71/200"
+  },
+  {
+    "index": 72,
+    "title": "City Pariaman",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/72/200"
+  },
+  {
+    "index": 73,
+    "title": "City Payakumbuh",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/73/200"
+  },
+  {
+    "index": 74,
+    "title": "City Sawahlunto",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/74/200"
+  },
+  {
+    "index": 75,
+    "title": "City Solok",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/75/200"
+  },
+  {
+    "index": 76,
+    "title": "District Bengkalis",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/76/200"
+  },
+  {
+    "index": 77,
+    "title": "District Indragiri Downstream",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/77/200"
+  },
+  {
+    "index": 78,
+    "title": "District Indragiri Upstream",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/78/200"
+  },
+  {
+    "index": 79,
+    "title": "District Kampar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/79/200"
+  },
+  {
+    "index": 80,
+    "title": "District Kepulauan Meranti",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/80/200"
+  },
+  {
+    "index": 81,
+    "title": "District Kuantan Singingi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/81/200"
+  },
+  {
+    "index": 82,
+    "title": "District Pelalawan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/82/200"
+  },
+  {
+    "index": 83,
+    "title": "District Rokan Downstream",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/83/200"
+  },
+  {
+    "index": 84,
+    "title": "District Rokan Upstream",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/84/200"
+  },
+  {
+    "index": 85,
+    "title": "District Siak",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/85/200"
+  },
+  {
+    "index": 86,
+    "title": "City Dumai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/86/200"
+  },
+  {
+    "index": 87,
+    "title": "City Pekanbaru",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/87/200"
+  },
+  {
+    "index": 88,
+    "title": "District Bintan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/88/200"
+  },
+  {
+    "index": 89,
+    "title": "District Karimun",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/89/200"
+  },
+  {
+    "index": 90,
+    "title": "District Kepulauan Anambas",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/90/200"
+  },
+  {
+    "index": 91,
+    "title": "District Lingga",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/91/200"
+  },
+  {
+    "index": 92,
+    "title": "District Natuna",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/92/200"
+  },
+  {
+    "index": 93,
+    "title": "City Batam",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/93/200"
+  },
+  {
+    "index": 94,
+    "title": "City Tanjungpinang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/94/200"
+  },
+  {
+    "index": 95,
+    "title": "District Batanghari",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/95/200"
+  },
+  {
+    "index": 96,
+    "title": "District Bungo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/96/200"
+  },
+  {
+    "index": 97,
+    "title": "District Kerinci",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/97/200"
+  },
+  {
+    "index": 98,
+    "title": "District Merangin",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/98/200"
+  },
+  {
+    "index": 99,
+    "title": "District Muaro Jambi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/99/200"
+  },
+  {
+    "index": 100,
+    "title": "District Sarolangun",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/100/200"
+  },
+  {
+    "index": 101,
+    "title": "District Tanjung Jabung West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/101/200"
+  },
+  {
+    "index": 102,
+    "title": "District Tanjung Jabung East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/102/200"
+  },
+  {
+    "index": 103,
+    "title": "District Tebo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/103/200"
+  },
+  {
+    "index": 104,
+    "title": "City Jambi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/104/200"
+  },
+  {
+    "index": 105,
+    "title": "City River Bhara hua",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/105/200"
+  },
+  {
+    "index": 106,
+    "title": "District Banyuasin",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/106/200"
+  },
+  {
+    "index": 107,
+    "title": "District Char Lawang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/107/200"
+  },
+  {
+    "index": 108,
+    "title": "District Lahat",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/108/200"
+  },
+  {
+    "index": 109,
+    "title": "District Estuary Enim",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/109/200"
+  },
+  {
+    "index": 110,
+    "title": "District Musi Banyuasin",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/110/200"
+  },
+  {
+    "index": 111,
+    "title": "District Musi Rawas",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/111/200"
+  },
+  {
+    "index": 112,
+    "title": "District Musi Rawas North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/112/200"
+  },
+  {
+    "index": 113,
+    "title": "District Ogan Ilir",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/113/200"
+  },
+  {
+    "index": 114,
+    "title": "District Ogan Komering Ilir",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/114/200"
+  },
+  {
+    "index": 115,
+    "title": "District Ogan Komering Ulu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/115/200"
+  },
+  {
+    "index": 116,
+    "title": "District Ogan Komering Ulu South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/116/200"
+  },
+  {
+    "index": 117,
+    "title": "District Ogan Komering Ulu East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/117/200"
+  },
+  {
+    "index": 118,
+    "title": "District Penukal Abab Lematang Ilir",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/118/200"
+  },
+  {
+    "index": 119,
+    "title": "City Lubuklinggau",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/119/200"
+  },
+  {
+    "index": 120,
+    "title": "City Fence Nature",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/120/200"
+  },
+  {
+    "index": 121,
+    "title": "City Palembang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/121/200"
+  },
+  {
+    "index": 122,
+    "title": "City Prabumulih",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/122/200"
+  },
+  {
+    "index": 123,
+    "title": "District Bengkulu South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/123/200"
+  },
+  {
+    "index": 124,
+    "title": "District Bengkulu Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/124/200"
+  },
+  {
+    "index": 125,
+    "title": "District Bengkulu North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/125/200"
+  },
+  {
+    "index": 126,
+    "title": "District Kaur",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/126/200"
+  },
+  {
+    "index": 127,
+    "title": "District Kepahiang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/127/200"
+  },
+  {
+    "index": 128,
+    "title": "District Lebong",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/128/200"
+  },
+  {
+    "index": 129,
+    "title": "District Mukomuko",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/129/200"
+  },
+  {
+    "index": 130,
+    "title": "District Rejang Lebong",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/130/200"
+  },
+  {
+    "index": 131,
+    "title": "District Seluma",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/131/200"
+  },
+  {
+    "index": 132,
+    "title": "City Bengkulu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/132/200"
+  },
+  {
+    "index": 133,
+    "title": "District Bangka",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/133/200"
+  },
+  {
+    "index": 134,
+    "title": "District Bangka West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/134/200"
+  },
+  {
+    "index": 135,
+    "title": "District Bangka South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/135/200"
+  },
+  {
+    "index": 136,
+    "title": "District Bangka Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/136/200"
+  },
+  {
+    "index": 137,
+    "title": "District Belitung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/137/200"
+  },
+  {
+    "index": 138,
+    "title": "District Belitung East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/138/200"
+  },
+  {
+    "index": 139,
+    "title": "City Pangkal Pinang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/139/200"
+  },
+  {
+    "index": 140,
+    "title": "District Lampung West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/140/200"
+  },
+  {
+    "index": 141,
+    "title": "District Lampung South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/141/200"
+  },
+  {
+    "index": 142,
+    "title": "District Lampung Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/142/200"
+  },
+  {
+    "index": 143,
+    "title": "District Lampung East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/143/200"
+  },
+  {
+    "index": 144,
+    "title": "District Lampung North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/144/200"
+  },
+  {
+    "index": 145,
+    "title": "District Mesuji",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/145/200"
+  },
+  {
+    "index": 146,
+    "title": "District Pesawaran",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/146/200"
+  },
+  {
+    "index": 147,
+    "title": "District Pesisir West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/147/200"
+  },
+  {
+    "index": 148,
+    "title": "District Pringsewu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/148/200"
+  },
+  {
+    "index": 149,
+    "title": "District Tanggamus",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/149/200"
+  },
+  {
+    "index": 150,
+    "title": "District Bone Onion",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/150/200"
+  },
+  {
+    "index": 151,
+    "title": "District Bone Onion West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/151/200"
+  },
+  {
+    "index": 152,
+    "title": "District Way Right",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/152/200"
+  },
+  {
+    "index": 153,
+    "title": "City Bandar Lampung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/153/200"
+  },
+  {
+    "index": 154,
+    "title": "City Metro",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/154/200"
+  },
+  {
+    "index": 155,
+    "title": "District Lebak",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/155/200"
+  },
+  {
+    "index": 156,
+    "title": "District Pandeglang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/156/200"
+  },
+  {
+    "index": 157,
+    "title": "District Attack",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/157/200"
+  },
+  {
+    "index": 158,
+    "title": "District Tangerang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/158/200"
+  },
+  {
+    "index": 159,
+    "title": "City Cilegon",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/159/200"
+  },
+  {
+    "index": 160,
+    "title": "City Attack",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/160/200"
+  },
+  {
+    "index": 161,
+    "title": "City Tangerang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/161/200"
+  },
+  {
+    "index": 162,
+    "title": "City Tangerang South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/162/200"
+  },
+  {
+    "index": 163,
+    "title": "District Administrasi Kepulauan Hazar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/163/200"
+  },
+  {
+    "index": 164,
+    "title": "City Administrasi Jakarta West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/164/200"
+  },
+  {
+    "index": 165,
+    "title": "City Administrasi Jakarta Pusat",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/165/200"
+  },
+  {
+    "index": 166,
+    "title": "City Administrasi Jakarta South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/166/200"
+  },
+  {
+    "index": 167,
+    "title": "City Administrasi Jakarta East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/167/200"
+  },
+  {
+    "index": 168,
+    "title": "City Administrasi Jakarta North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/168/200"
+  },
+  {
+    "index": 169,
+    "title": "District Bandung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/169/200"
+  },
+  {
+    "index": 170,
+    "title": "District Bandung West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/170/200"
+  },
+  {
+    "index": 171,
+    "title": "District Bekasi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/171/200"
+  },
+  {
+    "index": 172,
+    "title": "District Bogor",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/172/200"
+  },
+  {
+    "index": 173,
+    "title": "District Ciamis",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/173/200"
+  },
+  {
+    "index": 174,
+    "title": "District Cianjur",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/174/200"
+  },
+  {
+    "index": 175,
+    "title": "District Cirebon",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/175/200"
+  },
+  {
+    "index": 176,
+    "title": "District Garut",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/176/200"
+  },
+  {
+    "index": 177,
+    "title": "District Indramayu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/177/200"
+  },
+  {
+    "index": 178,
+    "title": "District Karawang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/178/200"
+  },
+  {
+    "index": 179,
+    "title": "District Kuningan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/179/200"
+  },
+  {
+    "index": 180,
+    "title": "District Majalengka",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/180/200"
+  },
+  {
+    "index": 181,
+    "title": "District Pangandaran",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/181/200"
+  },
+  {
+    "index": 182,
+    "title": "District Purwakarta",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/182/200"
+  },
+  {
+    "index": 183,
+    "title": "District Subang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/183/200"
+  },
+  {
+    "index": 184,
+    "title": "District Sukabumi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/184/200"
+  },
+  {
+    "index": 185,
+    "title": "District Sumedang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/185/200"
+  },
+  {
+    "index": 186,
+    "title": "District Tasikmalaya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/186/200"
+  },
+  {
+    "index": 187,
+    "title": "City Bandung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/187/200"
+  },
+  {
+    "index": 188,
+    "title": "City Banjar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/188/200"
+  },
+  {
+    "index": 189,
+    "title": "City Bekasi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/189/200"
+  },
+  {
+    "index": 190,
+    "title": "City Bogor",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/190/200"
+  },
+  {
+    "index": 191,
+    "title": "City Cimahi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/191/200"
+  },
+  {
+    "index": 192,
+    "title": "City Cirebon",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/192/200"
+  },
+  {
+    "index": 193,
+    "title": "City Depok",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/193/200"
+  },
+  {
+    "index": 194,
+    "title": "City Sukabumi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/194/200"
+  },
+  {
+    "index": 195,
+    "title": "City Tasikmalaya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/195/200"
+  },
+  {
+    "index": 196,
+    "title": "District Banjarnegara",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/196/200"
+  },
+  {
+    "index": 197,
+    "title": "District Banyumas",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/197/200"
+  },
+  {
+    "index": 198,
+    "title": "District Batang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/198/200"
+  },
+  {
+    "index": 199,
+    "title": "District Blora",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/199/200"
+  },
+  {
+    "index": 200,
+    "title": "District Boyolali",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/200/200"
+  },
+  {
+    "index": 201,
+    "title": "District Brebes",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/201/200"
+  },
+  {
+    "index": 202,
+    "title": "District Cilacap",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/202/200"
+  },
+  {
+    "index": 203,
+    "title": "District Demak",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/203/200"
+  },
+  {
+    "index": 204,
+    "title": "District Grobogan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/204/200"
+  },
+  {
+    "index": 205,
+    "title": "District Jepara",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/205/200"
+  },
+  {
+    "index": 206,
+    "title": "District Karanganyar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/206/200"
+  },
+  {
+    "index": 207,
+    "title": "District Kebumen",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/207/200"
+  },
+  {
+    "index": 208,
+    "title": "District Kendal",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/208/200"
+  },
+  {
+    "index": 209,
+    "title": "District Klaten",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/209/200"
+  },
+  {
+    "index": 210,
+    "title": "District Kudus",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/210/200"
+  },
+  {
+    "index": 211,
+    "title": "District Magelang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/211/200"
+  },
+  {
+    "index": 212,
+    "title": "District Pati",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/212/200"
+  },
+  {
+    "index": 213,
+    "title": "District Pekalongan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/213/200"
+  },
+  {
+    "index": 214,
+    "title": "District Pemalang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/214/200"
+  },
+  {
+    "index": 215,
+    "title": "District Purbalingga",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/215/200"
+  },
+  {
+    "index": 216,
+    "title": "District Purworejo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/216/200"
+  },
+  {
+    "index": 217,
+    "title": "District Rembang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/217/200"
+  },
+  {
+    "index": 218,
+    "title": "District Semarang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/218/200"
+  },
+  {
+    "index": 219,
+    "title": "District Sragen",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/219/200"
+  },
+  {
+    "index": 220,
+    "title": "District Sukoharjo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/220/200"
+  },
+  {
+    "index": 221,
+    "title": "District Tegal",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/221/200"
+  },
+  {
+    "index": 222,
+    "title": "District Temanggung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/222/200"
+  },
+  {
+    "index": 223,
+    "title": "District Wonogiri",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/223/200"
+  },
+  {
+    "index": 224,
+    "title": "District Wonosobo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/224/200"
+  },
+  {
+    "index": 225,
+    "title": "City Magelang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/225/200"
+  },
+  {
+    "index": 226,
+    "title": "City Pekalongan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/226/200"
+  },
+  {
+    "index": 227,
+    "title": "City Salatiga",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/227/200"
+  },
+  {
+    "index": 228,
+    "title": "City Semarang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/228/200"
+  },
+  {
+    "index": 229,
+    "title": "City Surakarta",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/229/200"
+  },
+  {
+    "index": 230,
+    "title": "City Tegal",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/230/200"
+  },
+  {
+    "index": 231,
+    "title": "District Bantul",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/231/200"
+  },
+  {
+    "index": 232,
+    "title": "District Mountain Kidul",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/232/200"
+  },
+  {
+    "index": 233,
+    "title": "District Kulon Progo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/233/200"
+  },
+  {
+    "index": 234,
+    "title": "District Sleman",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/234/200"
+  },
+  {
+    "index": 235,
+    "title": "City Yogyakarta",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/235/200"
+  },
+  {
+    "index": 236,
+    "title": "District Bangkalan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/236/200"
+  },
+  {
+    "index": 237,
+    "title": "District Banyuwangi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/237/200"
+  },
+  {
+    "index": 238,
+    "title": "District Blitar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/238/200"
+  },
+  {
+    "index": 239,
+    "title": "District Bojonegoro",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/239/200"
+  },
+  {
+    "index": 240,
+    "title": "District Bondowoso",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/240/200"
+  },
+  {
+    "index": 241,
+    "title": "District Gresik",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/241/200"
+  },
+  {
+    "index": 242,
+    "title": "District Jember",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/242/200"
+  },
+  {
+    "index": 243,
+    "title": "District Jombang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/243/200"
+  },
+  {
+    "index": 244,
+    "title": "District Kediri",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/244/200"
+  },
+  {
+    "index": 245,
+    "title": "District Lamongan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/245/200"
+  },
+  {
+    "index": 246,
+    "title": "District Lumajang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/246/200"
+  },
+  {
+    "index": 247,
+    "title": "District Madiun",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/247/200"
+  },
+  {
+    "index": 248,
+    "title": "District Magetan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/248/200"
+  },
+  {
+    "index": 249,
+    "title": "District Malang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/249/200"
+  },
+  {
+    "index": 250,
+    "title": "District Mojokerto",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/250/200"
+  },
+  {
+    "index": 251,
+    "title": "District Nganjuk",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/251/200"
+  },
+  {
+    "index": 252,
+    "title": "District Ngawi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/252/200"
+  },
+  {
+    "index": 253,
+    "title": "District Pacitan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/253/200"
+  },
+  {
+    "index": 254,
+    "title": "District Pamekasan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/254/200"
+  },
+  {
+    "index": 255,
+    "title": "District Pasuruan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/255/200"
+  },
+  {
+    "index": 256,
+    "title": "District Ponorogo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/256/200"
+  },
+  {
+    "index": 257,
+    "title": "District Probolinggo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/257/200"
+  },
+  {
+    "index": 258,
+    "title": "District Sampang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/258/200"
+  },
+  {
+    "index": 259,
+    "title": "District Sidoarjo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/259/200"
+  },
+  {
+    "index": 260,
+    "title": "District Situbondo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/260/200"
+  },
+  {
+    "index": 261,
+    "title": "District Sumenep",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/261/200"
+  },
+  {
+    "index": 262,
+    "title": "District Trenggalek",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/262/200"
+  },
+  {
+    "index": 263,
+    "title": "District Tuban",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/263/200"
+  },
+  {
+    "index": 264,
+    "title": "District Tulungagung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/264/200"
+  },
+  {
+    "index": 265,
+    "title": "City Stone",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/265/200"
+  },
+  {
+    "index": 266,
+    "title": "City Blitar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/266/200"
+  },
+  {
+    "index": 267,
+    "title": "City Kediri",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/267/200"
+  },
+  {
+    "index": 268,
+    "title": "City Madiun",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/268/200"
+  },
+  {
+    "index": 269,
+    "title": "City Malang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/269/200"
+  },
+  {
+    "index": 270,
+    "title": "City Mojokerto",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/270/200"
+  },
+  {
+    "index": 271,
+    "title": "City Pasuruan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/271/200"
+  },
+  {
+    "index": 272,
+    "title": "City Probolinggo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/272/200"
+  },
+  {
+    "index": 273,
+    "title": "City Surabaya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/273/200"
+  },
+  {
+    "index": 274,
+    "title": "District Badung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/274/200"
+  },
+  {
+    "index": 275,
+    "title": "District Bangli",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/275/200"
+  },
+  {
+    "index": 276,
+    "title": "District Buleleng",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/276/200"
+  },
+  {
+    "index": 277,
+    "title": "District Gianyar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/277/200"
+  },
+  {
+    "index": 278,
+    "title": "District Jembrana",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/278/200"
+  },
+  {
+    "index": 279,
+    "title": "District Karangasem",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/279/200"
+  },
+  {
+    "index": 280,
+    "title": "District Klungkung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/280/200"
+  },
+  {
+    "index": 281,
+    "title": "District Tabanan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/281/200"
+  },
+  {
+    "index": 282,
+    "title": "City Denpasar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/282/200"
+  },
+  {
+    "index": 283,
+    "title": "District Bima",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/283/200"
+  },
+  {
+    "index": 284,
+    "title": "District Dompu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/284/200"
+  },
+  {
+    "index": 285,
+    "title": "District Lombok West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/285/200"
+  },
+  {
+    "index": 286,
+    "title": "District Lombok Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/286/200"
+  },
+  {
+    "index": 287,
+    "title": "District Lombok East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/287/200"
+  },
+  {
+    "index": 288,
+    "title": "District Lombok North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/288/200"
+  },
+  {
+    "index": 289,
+    "title": "District Sumbawa",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/289/200"
+  },
+  {
+    "index": 290,
+    "title": "District Sumbawa West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/290/200"
+  },
+  {
+    "index": 291,
+    "title": "City Bima",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/291/200"
+  },
+  {
+    "index": 292,
+    "title": "City Mataram",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/292/200"
+  },
+  {
+    "index": 293,
+    "title": "District Alor",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/293/200"
+  },
+  {
+    "index": 294,
+    "title": "District Belu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/294/200"
+  },
+  {
+    "index": 295,
+    "title": "District Ende",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/295/200"
+  },
+  {
+    "index": 296,
+    "title": "District Flores East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/296/200"
+  },
+  {
+    "index": 297,
+    "title": "District Kupang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/297/200"
+  },
+  {
+    "index": 298,
+    "title": "District Lembata",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/298/200"
+  },
+  {
+    "index": 299,
+    "title": "District Malaka",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/299/200"
+  },
+  {
+    "index": 300,
+    "title": "District Manggarai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/300/200"
+  },
+  {
+    "index": 301,
+    "title": "District Manggarai West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/301/200"
+  },
+  {
+    "index": 302,
+    "title": "District Manggarai East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/302/200"
+  },
+  {
+    "index": 303,
+    "title": "District Ngada",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/303/200"
+  },
+  {
+    "index": 304,
+    "title": "District Nagekeo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/304/200"
+  },
+  {
+    "index": 305,
+    "title": "District Rote Ndao",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/305/200"
+  },
+  {
+    "index": 306,
+    "title": "District Sabu Raijua",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/306/200"
+  },
+  {
+    "index": 307,
+    "title": "District Sikka",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/307/200"
+  },
+  {
+    "index": 308,
+    "title": "District Sumba West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/308/200"
+  },
+  {
+    "index": 309,
+    "title": "District Sumba West Power",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/309/200"
+  },
+  {
+    "index": 310,
+    "title": "District Sumba Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/310/200"
+  },
+  {
+    "index": 311,
+    "title": "District Sumba East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/311/200"
+  },
+  {
+    "index": 312,
+    "title": "District Timor Middle South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/312/200"
+  },
+  {
+    "index": 313,
+    "title": "District Timor Middle North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/313/200"
+  },
+  {
+    "index": 314,
+    "title": "City Kupang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/314/200"
+  },
+  {
+    "index": 315,
+    "title": "District Bengkayang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/315/200"
+  },
+  {
+    "index": 316,
+    "title": "District Kapuas Upstream",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/316/200"
+  },
+  {
+    "index": 317,
+    "title": "District Kayong North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/317/200"
+  },
+  {
+    "index": 318,
+    "title": "District Ketapang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/318/200"
+  },
+  {
+    "index": 319,
+    "title": "District Kubu Raya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/319/200"
+  },
+  {
+    "index": 320,
+    "title": "District Landak",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/320/200"
+  },
+  {
+    "index": 321,
+    "title": "District Melawi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/321/200"
+  },
+  {
+    "index": 322,
+    "title": "District Mempawah",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/322/200"
+  },
+  {
+    "index": 323,
+    "title": "District Sambas",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/323/200"
+  },
+  {
+    "index": 324,
+    "title": "District Sanggau",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/324/200"
+  },
+  {
+    "index": 325,
+    "title": "District Sekadau",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/325/200"
+  },
+  {
+    "index": 326,
+    "title": "District Sintang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/326/200"
+  },
+  {
+    "index": 327,
+    "title": "City Pontianak",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/327/200"
+  },
+  {
+    "index": 328,
+    "title": "City Singkawang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/328/200"
+  },
+  {
+    "index": 329,
+    "title": "District Barito South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/329/200"
+  },
+  {
+    "index": 330,
+    "title": "District Barito East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/330/200"
+  },
+  {
+    "index": 331,
+    "title": "District Barito North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/331/200"
+  },
+  {
+    "index": 332,
+    "title": "District Mountain Mas",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/332/200"
+  },
+  {
+    "index": 333,
+    "title": "District Kapuas",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/333/200"
+  },
+  {
+    "index": 334,
+    "title": "District Katingan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/334/200"
+  },
+  {
+    "index": 335,
+    "title": "District Kotawaringin West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/335/200"
+  },
+  {
+    "index": 336,
+    "title": "District Kotawaringin East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/336/200"
+  },
+  {
+    "index": 337,
+    "title": "District Lamandau",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/337/200"
+  },
+  {
+    "index": 338,
+    "title": "District Murung Raya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/338/200"
+  },
+  {
+    "index": 339,
+    "title": "District Ghar wapas Knife",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/339/200"
+  },
+  {
+    "index": 340,
+    "title": "District Sukamara",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/340/200"
+  },
+  {
+    "index": 341,
+    "title": "District Seruyan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/341/200"
+  },
+  {
+    "index": 342,
+    "title": "City Palangka Raya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/342/200"
+  },
+  {
+    "index": 343,
+    "title": "District Balangan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/343/200"
+  },
+  {
+    "index": 344,
+    "title": "District Banjar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/344/200"
+  },
+  {
+    "index": 345,
+    "title": "District Barito Kuala",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/345/200"
+  },
+  {
+    "index": 346,
+    "title": "District Upstream River South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/346/200"
+  },
+  {
+    "index": 347,
+    "title": "District Upstream River Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/347/200"
+  },
+  {
+    "index": 348,
+    "title": "District Upstream River North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/348/200"
+  },
+  {
+    "index": 349,
+    "title": "District Kotabaru",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/349/200"
+  },
+  {
+    "index": 350,
+    "title": "District Tabalong",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/350/200"
+  },
+  {
+    "index": 351,
+    "title": "District Soil Bumbu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/351/200"
+  },
+  {
+    "index": 352,
+    "title": "District Soil Sea",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/352/200"
+  },
+  {
+    "index": 353,
+    "title": "District Tapin",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/353/200"
+  },
+  {
+    "index": 354,
+    "title": "City Banjarbaru",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/354/200"
+  },
+  {
+    "index": 355,
+    "title": "City Banjarmasin",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/355/200"
+  },
+  {
+    "index": 356,
+    "title": "District Berau",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/356/200"
+  },
+  {
+    "index": 357,
+    "title": "District Kutai West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/357/200"
+  },
+  {
+    "index": 358,
+    "title": "District Kutai Kartanegara",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/358/200"
+  },
+  {
+    "index": 359,
+    "title": "District Kutai East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/359/200"
+  },
+  {
+    "index": 360,
+    "title": "District Mahakam Ulu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/360/200"
+  },
+  {
+    "index": 361,
+    "title": "District Paser",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/361/200"
+  },
+  {
+    "index": 362,
+    "title": "District Penajam Paser North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/362/200"
+  },
+  {
+    "index": 363,
+    "title": "City Balikpapan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/363/200"
+  },
+  {
+    "index": 364,
+    "title": "City Bontang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/364/200"
+  },
+  {
+    "index": 365,
+    "title": "City Samarinda",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/365/200"
+  },
+  {
+    "index": 366,
+    "title": "District Bulungan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/366/200"
+  },
+  {
+    "index": 367,
+    "title": "District Malinau",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/367/200"
+  },
+  {
+    "index": 368,
+    "title": "District Nunukan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/368/200"
+  },
+  {
+    "index": 369,
+    "title": "District Tana Tidung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/369/200"
+  },
+  {
+    "index": 370,
+    "title": "City Tarakan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/370/200"
+  },
+  {
+    "index": 371,
+    "title": "District Majene",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/371/200"
+  },
+  {
+    "index": 372,
+    "title": "District Mamasa",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/372/200"
+  },
+  {
+    "index": 373,
+    "title": "District Mamuju",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/373/200"
+  },
+  {
+    "index": 374,
+    "title": "District Mamuju Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/374/200"
+  },
+  {
+    "index": 375,
+    "title": "District Pasangkayu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/375/200"
+  },
+  {
+    "index": 376,
+    "title": "District Polewali Mandar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/376/200"
+  },
+  {
+    "index": 377,
+    "title": "District Bantaeng",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/377/200"
+  },
+  {
+    "index": 378,
+    "title": "District Barru",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/378/200"
+  },
+  {
+    "index": 379,
+    "title": "District Bone",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/379/200"
+  },
+  {
+    "index": 380,
+    "title": "District Bulukumba",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/380/200"
+  },
+  {
+    "index": 381,
+    "title": "District Enrekang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/381/200"
+  },
+  {
+    "index": 382,
+    "title": "District Gowa",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/382/200"
+  },
+  {
+    "index": 383,
+    "title": "District Jeneponto",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/383/200"
+  },
+  {
+    "index": 384,
+    "title": "District Kepulauan Selayar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/384/200"
+  },
+  {
+    "index": 385,
+    "title": "District Luwu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/385/200"
+  },
+  {
+    "index": 386,
+    "title": "District Luwu East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/386/200"
+  },
+  {
+    "index": 387,
+    "title": "District Luwu North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/387/200"
+  },
+  {
+    "index": 388,
+    "title": "District Maros",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/388/200"
+  },
+  {
+    "index": 389,
+    "title": "District Pangkajene aur Kepulauan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/389/200"
+  },
+  {
+    "index": 390,
+    "title": "District Pinrang",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/390/200"
+  },
+  {
+    "index": 391,
+    "title": "District Sidenreng Rappang (Sidrap)",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/391/200"
+  },
+  {
+    "index": 392,
+    "title": "District Sinjai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/392/200"
+  },
+  {
+    "index": 393,
+    "title": "District Soppeng",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/393/200"
+  },
+  {
+    "index": 394,
+    "title": "District Takalar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/394/200"
+  },
+  {
+    "index": 395,
+    "title": "District Tana Toraja",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/395/200"
+  },
+  {
+    "index": 396,
+    "title": "District Toraja North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/396/200"
+  },
+  {
+    "index": 397,
+    "title": "District Wajo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/397/200"
+  },
+  {
+    "index": 398,
+    "title": "City Makassar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/398/200"
+  },
+  {
+    "index": 399,
+    "title": "City Palopo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/399/200"
+  },
+  {
+    "index": 400,
+    "title": "City Parepare",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/400/200"
+  },
+  {
+    "index": 401,
+    "title": "District Bombana",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/401/200"
+  },
+  {
+    "index": 402,
+    "title": "District Buton",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/402/200"
+  },
+  {
+    "index": 403,
+    "title": "District Buton South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/403/200"
+  },
+  {
+    "index": 404,
+    "title": "District Buton Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/404/200"
+  },
+  {
+    "index": 405,
+    "title": "District Buton North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/405/200"
+  },
+  {
+    "index": 406,
+    "title": "District Kolaka",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/406/200"
+  },
+  {
+    "index": 407,
+    "title": "District Kolaka East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/407/200"
+  },
+  {
+    "index": 408,
+    "title": "District Kolaka North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/408/200"
+  },
+  {
+    "index": 409,
+    "title": "District Konawe",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/409/200"
+  },
+  {
+    "index": 410,
+    "title": "District Konawe Kepulauan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/410/200"
+  },
+  {
+    "index": 411,
+    "title": "District Konawe South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/411/200"
+  },
+  {
+    "index": 412,
+    "title": "District Konawe North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/412/200"
+  },
+  {
+    "index": 413,
+    "title": "District Muna",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/413/200"
+  },
+  {
+    "index": 414,
+    "title": "District Muna West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/414/200"
+  },
+  {
+    "index": 415,
+    "title": "District Wakatobi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/415/200"
+  },
+  {
+    "index": 416,
+    "title": "City Baubau",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/416/200"
+  },
+  {
+    "index": 417,
+    "title": "City Kendari",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/417/200"
+  },
+  {
+    "index": 418,
+    "title": "District Banggai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/418/200"
+  },
+  {
+    "index": 419,
+    "title": "District Banggai Kepulauan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/419/200"
+  },
+  {
+    "index": 420,
+    "title": "District Banggai Sea",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/420/200"
+  },
+  {
+    "index": 421,
+    "title": "District Buol",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/421/200"
+  },
+  {
+    "index": 422,
+    "title": "District Donggala",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/422/200"
+  },
+  {
+    "index": 423,
+    "title": "District Morowali",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/423/200"
+  },
+  {
+    "index": 424,
+    "title": "District Morowali North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/424/200"
+  },
+  {
+    "index": 425,
+    "title": "District Parigi Moutong",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/425/200"
+  },
+  {
+    "index": 426,
+    "title": "District Poso",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/426/200"
+  },
+  {
+    "index": 427,
+    "title": "District Sigi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/427/200"
+  },
+  {
+    "index": 428,
+    "title": "District Tojo Una-Una",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/428/200"
+  },
+  {
+    "index": 429,
+    "title": "District Tolitoli",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/429/200"
+  },
+  {
+    "index": 430,
+    "title": "City Hammer",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/430/200"
+  },
+  {
+    "index": 431,
+    "title": "District Boalemo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/431/200"
+  },
+  {
+    "index": 432,
+    "title": "District Bone Bolango",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/432/200"
+  },
+  {
+    "index": 433,
+    "title": "District Gorontalo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/433/200"
+  },
+  {
+    "index": 434,
+    "title": "District Gorontalo North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/434/200"
+  },
+  {
+    "index": 435,
+    "title": "District Pohuwato",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/435/200"
+  },
+  {
+    "index": 436,
+    "title": "City Gorontalo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/436/200"
+  },
+  {
+    "index": 437,
+    "title": "District Bolaang Mongondow",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/437/200"
+  },
+  {
+    "index": 438,
+    "title": "District Bolaang Mongondow South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/438/200"
+  },
+  {
+    "index": 439,
+    "title": "District Bolaang Mongondow East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/439/200"
+  },
+  {
+    "index": 440,
+    "title": "District Bolaang Mongondow North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/440/200"
+  },
+  {
+    "index": 441,
+    "title": "District Kepulauan Sangihe",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/441/200"
+  },
+  {
+    "index": 442,
+    "title": "District Kepulauan Siau Tagulandang Biaro (Sitaro)",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/442/200"
+  },
+  {
+    "index": 443,
+    "title": "District Kepulauan Talaud",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/443/200"
+  },
+  {
+    "index": 444,
+    "title": "District Minahasa",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/444/200"
+  },
+  {
+    "index": 445,
+    "title": "District Minahasa South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/445/200"
+  },
+  {
+    "index": 446,
+    "title": "District Minahasa Tenggara",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/446/200"
+  },
+  {
+    "index": 447,
+    "title": "District Minahasa North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/447/200"
+  },
+  {
+    "index": 448,
+    "title": "City Bitung",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/448/200"
+  },
+  {
+    "index": 449,
+    "title": "City Kotamobagu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/449/200"
+  },
+  {
+    "index": 450,
+    "title": "City Manado",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/450/200"
+  },
+  {
+    "index": 451,
+    "title": "City Tomohon",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/451/200"
+  },
+  {
+    "index": 452,
+    "title": "District Buru",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/452/200"
+  },
+  {
+    "index": 453,
+    "title": "District Buru South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/453/200"
+  },
+  {
+    "index": 454,
+    "title": "District Kepulauan Aru",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/454/200"
+  },
+  {
+    "index": 455,
+    "title": "District Maluku West Power",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/455/200"
+  },
+  {
+    "index": 456,
+    "title": "District Maluku Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/456/200"
+  },
+  {
+    "index": 457,
+    "title": "District Maluku Tenggara",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/457/200"
+  },
+  {
+    "index": 458,
+    "title": "District Kepulauan Tanimbar",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/458/200"
+  },
+  {
+    "index": 459,
+    "title": "District Seram Part West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/459/200"
+  },
+  {
+    "index": 460,
+    "title": "District Seram Part East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/460/200"
+  },
+  {
+    "index": 461,
+    "title": "City Ambon",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/461/200"
+  },
+  {
+    "index": 462,
+    "title": "City Tual",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/462/200"
+  },
+  {
+    "index": 463,
+    "title": "District Halmahera West",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/463/200"
+  },
+  {
+    "index": 464,
+    "title": "District Halmahera Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/464/200"
+  },
+  {
+    "index": 465,
+    "title": "District Halmahera East",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/465/200"
+  },
+  {
+    "index": 466,
+    "title": "District Halmahera South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/466/200"
+  },
+  {
+    "index": 467,
+    "title": "District Halmahera North",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/467/200"
+  },
+  {
+    "index": 468,
+    "title": "District Kepulauan Sula",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/468/200"
+  },
+  {
+    "index": 469,
+    "title": "District Island Morotai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/469/200"
+  },
+  {
+    "index": 470,
+    "title": "District Island Taliabu",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/470/200"
+  },
+  {
+    "index": 471,
+    "title": "City Ternate",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/471/200"
+  },
+  {
+    "index": 472,
+    "title": "City Tidore Kepulauan",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/472/200"
+  },
+  {
+    "index": 473,
+    "title": "District Fakfak",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/473/200"
+  },
+  {
+    "index": 474,
+    "title": "District Kaimana",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/474/200"
+  },
+  {
+    "index": 475,
+    "title": "District Manokwari",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/475/200"
+  },
+  {
+    "index": 476,
+    "title": "District Manokwari South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/476/200"
+  },
+  {
+    "index": 477,
+    "title": "District Maybrat",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/477/200"
+  },
+  {
+    "index": 478,
+    "title": "District Pegunungan Arfak",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/478/200"
+  },
+  {
+    "index": 479,
+    "title": "District King Ampat",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/479/200"
+  },
+  {
+    "index": 480,
+    "title": "District Sorong",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/480/200"
+  },
+  {
+    "index": 481,
+    "title": "District Sorong South",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/481/200"
+  },
+  {
+    "index": 482,
+    "title": "District Tambrauw",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/482/200"
+  },
+  {
+    "index": 483,
+    "title": "District Teluk Bintuni",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/483/200"
+  },
+  {
+    "index": 484,
+    "title": "District Teluk Wondama",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/484/200"
+  },
+  {
+    "index": 485,
+    "title": "City Sorong",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/485/200"
+  },
+  {
+    "index": 486,
+    "title": "District Asmat",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/486/200"
+  },
+  {
+    "index": 487,
+    "title": "District Biak Numfor",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/487/200"
+  },
+  {
+    "index": 488,
+    "title": "District Boven Digoel",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/488/200"
+  },
+  {
+    "index": 489,
+    "title": "District Deiyai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/489/200"
+  },
+  {
+    "index": 490,
+    "title": "District Dogiyai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/490/200"
+  },
+  {
+    "index": 491,
+    "title": "District Intan Jaya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/491/200"
+  },
+  {
+    "index": 492,
+    "title": "District Jayapura",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/492/200"
+  },
+  {
+    "index": 493,
+    "title": "District Jayawijaya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/493/200"
+  },
+  {
+    "index": 494,
+    "title": "District Keerom",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/494/200"
+  },
+  {
+    "index": 495,
+    "title": "District Kepulauan Yapen",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/495/200"
+  },
+  {
+    "index": 496,
+    "title": "District Lanny Jaya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/496/200"
+  },
+  {
+    "index": 497,
+    "title": "District Mamberamo Raya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/497/200"
+  },
+  {
+    "index": 498,
+    "title": "District Mamberamo Middle",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/498/200"
+  },
+  {
+    "index": 499,
+    "title": "District Mappi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/499/200"
+  },
+  {
+    "index": 500,
+    "title": "District Merauke",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/500/200"
+  },
+  {
+    "index": 501,
+    "title": "District Mimika",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/501/200"
+  },
+  {
+    "index": 502,
+    "title": "District Nabire",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/502/200"
+  },
+  {
+    "index": 503,
+    "title": "District Nduga",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/503/200"
+  },
+  {
+    "index": 504,
+    "title": "District Paniai",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/504/200"
+  },
+  {
+    "index": 505,
+    "title": "District Pegunungan Star",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/505/200"
+  },
+  {
+    "index": 506,
+    "title": "District Peak",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/506/200"
+  },
+  {
+    "index": 507,
+    "title": "District Peak Jaya",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/507/200"
+  },
+  {
+    "index": 508,
+    "title": "District Sarmi",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/508/200"
+  },
+  {
+    "index": 509,
+    "title": "District Supiori",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/509/200"
+  },
+  {
+    "index": 510,
+    "title": "District Tolikara",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/510/200"
+  },
+  {
+    "index": 511,
+    "title": "District Waropen",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/511/200"
+  },
+  {
+    "index": 512,
+    "title": "District Yahukimo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/512/200"
+  },
+  {
+    "index": 513,
+    "title": "District Yalimo",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/513/200"
+  },
+  {
+    "index": 514,
+    "title": "City Jayapura",
+    "url": "https://feriirawan-api.herokuapp.com/list/symbols/regency/514/200"
+  }
+]

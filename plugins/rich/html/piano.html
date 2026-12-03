@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>🎹 Mini Neon Piano — Abdul MD</title><style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{margin:0;padding:12px;min-height:100vh;background:radial-gradient(circle at top,#0f1b3d 0%,#060b18 100%);color:#e6f1ff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;justify-content:center;align-items:flex-start;}
+.card{width:100%;max-width:410px;background:rgba(15,25,55,0.88);border:1px solid rgba(56,189,248,0.34);border-radius:18px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,0.6);}
+.hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
+.title{font-size:16px;font-weight:800;color:#38bdf8;}
+.brand{font-size:10px;padding:3px 9px;border-radius:99px;background:rgba(56,189,248,0.16);color:#7dd3fc;border:1px solid rgba(56,189,248,0.38);font-weight:700;}
+.btn{background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:none;border-radius:10px;padding:10px 14px;font-weight:700;font-size:13px;cursor:pointer;}
+.btn-alt{background:rgba(15,23,42,0.92);border:1px solid rgba(56,189,248,0.32);color:#7dd3fc;}
+.row{display:flex;gap:8px;margin-top:10px;}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;}
+.stat{background:rgba(6,11,24,0.72);border:1px solid rgba(56,189,248,0.2);border-radius:12px;padding:9px;text-align:center;}
+.stat small{display:block;font-size:10px;color:#94a3b8;} .stat b{font-size:16px;color:#38bdf8;}
+input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(56,189,248,0.28);background:#070d20;color:#f8fafc;font-size:14px;outline:none;}
+.sub{font-size:12px;color:#94a3b8;text-align:center;margin-top:8px;}
+
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;}.key{height:84px;border-radius:12px;border:1px solid #38bdf8;background:linear-gradient(180deg,#0f294d,#071329);color:#f8fafc;font-size:18px;font-weight:900;cursor:pointer;box-shadow:0 4px 12px rgba(56,189,248,0.2);}.key:active{background:#38bdf8;color:#060b18;transform:scale(0.95);}</style></head><body><div class="card"><div class="hdr"><div class="title">🎹 Mini Neon Piano</div><div class="brand">ABDUL MD</div></div>
+    <div class="keys">
+      <button class="key" onclick="play(261.63,'C4')">C</button>
+      <button class="key" onclick="play(293.66,'D4')">D</button>
+      <button class="key" onclick="play(329.63,'E4')">E</button>
+      <button class="key" onclick="play(349.23,'F4')">F</button>
+      <button class="key" onclick="play(392.00,'G4')">G</button>
+      <button class="key" onclick="play(440.00,'A4')">A</button>
+      <button class="key" onclick="play(493.88,'B4')">B</button>
+      <button class="key" onclick="play(523.25,'C5')">C5</button>
+    </div>
+    <div class="stat" style="margin-top:12px;"><small>Active Note</small><b id="nt">Tap any Key 🎵</b></div>
+    </div><script>
+    let ac=null;
+    function play(freq,name){
+      try{
+        ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+        const o=ac.createOscillator(), g=ac.createGain();
+        o.type='triangle'; o.frequency.value=freq;
+        g.gain.setValueAtTime(0.3,ac.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001,ac.currentTime+0.45);
+        o.connect(g); g.connect(ac.destination); o.start(); o.stop(ac.currentTime+0.46);
+      }catch{}
+      document.getElementById('nt').textContent='🎵 '+name+' ('+Math.round(freq)+' Hz)';
+    }
+    </script></body></html>

@@ -1,0 +1,303 @@
+[
+  {
+    "nama": "Rover (Spectro)",
+    "bintang": 5,
+    "atribut": "Spectro",
+    "senjata": "Sword",
+    "info": "Resonator elemen Spectro ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Rover (Havoc)",
+    "bintang": 5,
+    "atribut": "Havoc",
+    "senjata": "Sword",
+    "info": "Resonator elemen Havoc ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Rover (Aero)",
+    "bintang": 5,
+    "atribut": "Aero",
+    "senjata": "Sword",
+    "info": "Resonator elemen Aero ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Yangyang",
+    "bintang": 4,
+    "atribut": "Aero",
+    "senjata": "Sword",
+    "info": "Resonator elemen Aero ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Chixia",
+    "bintang": 4,
+    "atribut": "Fusion",
+    "senjata": "Pistols",
+    "info": "Resonator elemen Fusion ke sath Weapon Pistols. Dua pistol ke liye attack Distance door jo tez."
+  },
+  {
+    "nama": "Baizhi",
+    "bintang": 4,
+    "atribut": "Glacio",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Glacio ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Sanhua",
+    "bintang": 4,
+    "atribut": "Glacio",
+    "senjata": "Sword",
+    "info": "Resonator elemen Glacio ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Danjin",
+    "bintang": 4,
+    "atribut": "Havoc",
+    "senjata": "Sword",
+    "info": "Resonator elemen Havoc ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Mortefi",
+    "bintang": 4,
+    "atribut": "Fusion",
+    "senjata": "Pistols",
+    "info": "Resonator elemen Fusion ke sath Weapon Pistols. Dua pistol ke liye attack Distance door jo tez."
+  },
+  {
+    "nama": "Taoqi",
+    "bintang": 4,
+    "atribut": "Havoc",
+    "senjata": "Broadblade",
+    "info": "Resonator elemen Havoc ke sath Weapon Broadblade. Sword chauda jo bhaari, attack strong aur jangkauan Area."
+  },
+  {
+    "nama": "Aalto",
+    "bintang": 4,
+    "atribut": "Aero",
+    "senjata": "Pistols",
+    "info": "Resonator elemen Aero ke sath Weapon Pistols. Dua pistol ke liye attack Distance door jo tez."
+  },
+  {
+    "nama": "Yuanwu",
+    "bintang": 4,
+    "atribut": "Electro",
+    "senjata": "Gauntlets",
+    "info": "Resonator elemen Electro ke sath Weapon Gauntlets. Glove Hand ke liye Battle Distance paas jo agresif."
+  },
+  {
+    "nama": "Youhu",
+    "bintang": 4,
+    "atribut": "Glacio",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Glacio ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Lumi",
+    "bintang": 4,
+    "atribut": "Electro",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Electro ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Buling",
+    "bintang": 4,
+    "atribut": "Electro",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Electro ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Verina",
+    "bintang": 5,
+    "atribut": "Spectro",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Spectro ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Calcharo",
+    "bintang": 5,
+    "atribut": "Electro",
+    "senjata": "Broadblade",
+    "info": "Resonator elemen Electro ke sath Weapon Broadblade. Sword chauda jo bhaari, attack strong aur jangkauan Area."
+  },
+  {
+    "nama": "Encore",
+    "bintang": 5,
+    "atribut": "Fusion",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Fusion ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Jianxin",
+    "bintang": 5,
+    "atribut": "Aero",
+    "senjata": "Gauntlets",
+    "info": "Resonator elemen Aero ke sath Weapon Gauntlets. Glove Hand ke liye Battle Distance paas jo agresif."
+  },
+  {
+    "nama": "Lingyang",
+    "bintang": 5,
+    "atribut": "Glacio",
+    "senjata": "Gauntlets",
+    "info": "Resonator elemen Glacio ke sath Weapon Gauntlets. Glove Hand ke liye Battle Distance paas jo agresif."
+  },
+  {
+    "nama": "Jiyan",
+    "bintang": 5,
+    "atribut": "Aero",
+    "senjata": "Broadblade",
+    "info": "Resonator elemen Aero ke sath Weapon Broadblade. Sword chauda jo bhaari, attack strong aur jangkauan Area."
+  },
+  {
+    "nama": "Yinlin",
+    "bintang": 5,
+    "atribut": "Electro",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Electro ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Jinhsi",
+    "bintang": 5,
+    "atribut": "Spectro",
+    "senjata": "Broadblade",
+    "info": "Resonator elemen Spectro ke sath Weapon Broadblade. Sword chauda jo bhaari, attack strong aur jangkauan Area."
+  },
+  {
+    "nama": "Changli",
+    "bintang": 5,
+    "atribut": "Fusion",
+    "senjata": "Sword",
+    "info": "Resonator elemen Fusion ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Xiangli Yao",
+    "bintang": 5,
+    "atribut": "Electro",
+    "senjata": "Gauntlets",
+    "info": "Resonator elemen Electro ke sath Weapon Gauntlets. Glove Hand ke liye Battle Distance paas jo agresif."
+  },
+  {
+    "nama": "Zhezhi",
+    "bintang": 5,
+    "atribut": "Glacio",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Glacio ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Shorekeeper",
+    "bintang": 5,
+    "atribut": "Spectro",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Spectro ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Camellya",
+    "bintang": 5,
+    "atribut": "Havoc",
+    "senjata": "Sword",
+    "info": "Resonator elemen Havoc ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Carlotta",
+    "bintang": 5,
+    "atribut": "Glacio",
+    "senjata": "Pistols",
+    "info": "Resonator elemen Glacio ke sath Weapon Pistols. Dua pistol ke liye attack Distance door jo tez."
+  },
+  {
+    "nama": "Roccia",
+    "bintang": 5,
+    "atribut": "Havoc",
+    "senjata": "Gauntlets",
+    "info": "Resonator elemen Havoc ke sath Weapon Gauntlets. Glove Hand ke liye Battle Distance paas jo agresif."
+  },
+  {
+    "nama": "Phoebe",
+    "bintang": 5,
+    "atribut": "Spectro",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Spectro ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Brant",
+    "bintang": 5,
+    "atribut": "Fusion",
+    "senjata": "Sword",
+    "info": "Resonator elemen Fusion ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Cantarella",
+    "bintang": 5,
+    "atribut": "Havoc",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Havoc ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Zani",
+    "bintang": 5,
+    "atribut": "Spectro",
+    "senjata": "Gauntlets",
+    "info": "Resonator elemen Spectro ke sath Weapon Gauntlets. Glove Hand ke liye Battle Distance paas jo agresif."
+  },
+  {
+    "nama": "Ciaccona",
+    "bintang": 5,
+    "atribut": "Aero",
+    "senjata": "Pistols",
+    "info": "Resonator elemen Aero ke sath Weapon Pistols. Dua pistol ke liye attack Distance door jo tez."
+  },
+  {
+    "nama": "Cartethyia",
+    "bintang": 5,
+    "atribut": "Aero",
+    "senjata": "Sword",
+    "info": "Resonator elemen Aero ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Bhool gaya",
+    "bintang": 5,
+    "atribut": "Fusion",
+    "senjata": "Broadblade",
+    "info": "Resonator elemen Fusion ke sath Weapon Broadblade. Sword chauda jo bhaari, attack strong aur jangkauan Area."
+  },
+  {
+    "nama": "Phrolova",
+    "bintang": 5,
+    "atribut": "Havoc",
+    "senjata": "Rectifier",
+    "info": "Resonator elemen Havoc ke sath Weapon Rectifier. Tool penyalur taqat ke liye attack Distance door aur Support."
+  },
+  {
+    "nama": "Augusta",
+    "bintang": 5,
+    "atribut": "Electro",
+    "senjata": "Broadblade",
+    "info": "Resonator elemen Electro ke sath Weapon Broadblade. Sword chauda jo bhaari, attack strong aur jangkauan Area."
+  },
+  {
+    "nama": "Iuno",
+    "bintang": 5,
+    "atribut": "Aero",
+    "senjata": "Gauntlets",
+    "info": "Resonator elemen Aero ke sath Weapon Gauntlets. Glove Hand ke liye Battle Distance paas jo agresif."
+  },
+  {
+    "nama": "Galbrena",
+    "bintang": 5,
+    "atribut": "Fusion",
+    "senjata": "Pistols",
+    "info": "Resonator elemen Fusion ke sath Weapon Pistols. Dua pistol ke liye attack Distance door jo tez."
+  },
+  {
+    "nama": "Qiuyuan",
+    "bintang": 5,
+    "atribut": "Aero",
+    "senjata": "Sword",
+    "info": "Resonator elemen Aero ke sath Weapon Sword. Sword tez ke sath kombo attack lincah."
+  },
+  {
+    "nama": "Chisa",
+    "bintang": 5,
+    "atribut": "Havoc",
+    "senjata": "Broadblade",
+    "info": "Resonator elemen Havoc ke sath Weapon Broadblade. Sword chauda jo bhaari, attack strong aur jangkauan Area."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "nama": "Freezing Frost",
+    "bonus2": "Glacio DMG +10%",
+    "bonus5": "Glacio DMG up waqt use karta hai Basic aur Heavy Attack."
+  },
+  {
+    "nama": "Molten Rift",
+    "bonus2": "Fusion DMG +10%",
+    "bonus5": "Fusion DMG up bada ke baad Resonance Skill."
+  },
+  {
+    "nama": "Void Thunder",
+    "bonus2": "Electro DMG +10%",
+    "bonus5": "Electro DMG menumpuk ke baad Heavy Attack ya Resonance Skill."
+  },
+  {
+    "nama": "Sierra Gale",
+    "bonus2": "Aero DMG +10%",
+    "bonus5": "Aero DMG up bada ke baad Intro Skill."
+  },
+  {
+    "nama": "Celestial Light",
+    "bonus2": "Spectro DMG +10%",
+    "bonus5": "Spectro DMG up bada ke baad Intro Skill."
+  },
+  {
+    "nama": "Sun-sinking Eclipse",
+    "bonus2": "Havoc DMG +10%",
+    "bonus5": "Havoc DMG up bada ke baad Intro Skill."
+  },
+  {
+    "nama": "Rejuvenating Glow",
+    "bonus2": "Healing Bonus +10%",
+    "bonus5": "ATK poora tim up ke baad healing."
+  },
+  {
+    "nama": "Moonlit Clouds",
+    "bonus2": "Energy Regen +10%",
+    "bonus5": "ATK resonator agla / Next up ke baad Outro Skill."
+  },
+  {
+    "nama": "Lingering Tunes",
+    "bonus2": "ATK +10%",
+    "bonus5": "Outro Skill DMG up bada."
+  },
+  {
+    "nama": "Frosty Resolve",
+    "bonus2": "Resonance Skill DMG +12%",
+    "bonus5": "Glacio DMG aur Resonance Skill DMG up ke baad Skill."
+  },
+  {
+    "nama": "Eternal Radiance",
+    "bonus2": "Spectro DMG +10%",
+    "bonus5": "CRIT Rate up waqt Enemy ke paas hai Spectro Frazzle."
+  },
+  {
+    "nama": "Midnight Veil",
+    "bonus2": "Havoc DMG +10%",
+    "bonus5": "Havoc DMG up bada ke baad Outro Skill."
+  },
+  {
+    "nama": "Empyrean Anthem",
+    "bonus2": "Energy Regen +10%",
+    "bonus5": "Coordinated Attack DMG up ke liye tim."
+  },
+  {
+    "nama": "Tidebreaking Courage",
+    "bonus2": "Energy Regen +10%",
+    "bonus5": "ATK up, aur Electro DMG up agar Energy Regen sirf ooncha."
+  },
+  {
+    "nama": "Gusts of Welkin",
+    "bonus2": "Aero DMG +10%",
+    "bonus5": "Aero Erosion Enemy add kar raha hai damage tim."
+  },
+  {
+    "nama": "Windward Pilgrimage",
+    "bonus2": "Aero DMG +10%",
+    "bonus5": "CRIT Rate up Towards Enemy jo terkena Aero Erosion."
+  }
+]

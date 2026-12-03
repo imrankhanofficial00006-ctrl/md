@@ -1,0 +1,32 @@
+[
+  {
+    "nama": "Glacio",
+    "status": "Glacio Chafe",
+    "info": "Elemen es jo melambatkan aur menumpuk Effect frozen."
+  },
+  {
+    "nama": "Fusion",
+    "status": "Fusion Burst",
+    "info": "Elemen api jo de raha hai damage garam aur meledak."
+  },
+  {
+    "nama": "Electro",
+    "status": "Electro Flare",
+    "info": "Elemen Electricity jo menumpuk sengatan."
+  },
+  {
+    "nama": "Aero",
+    "status": "Aero Erosion",
+    "info": "Elemen Wind jo menumpuk erosi."
+  },
+  {
+    "nama": "Spectro",
+    "status": "Spectro Frazzle",
+    "info": "Elemen Light jo menumpuk Frazzle."
+  },
+  {
+    "nama": "Havoc",
+    "status": "Havoc Bane",
+    "info": "Elemen kegelapan jo menumpuk Havoc Bane."
+  }
+]

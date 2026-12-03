@@ -1,0 +1,86 @@
+/* © Kureza MD — Haimiya MD V1
+ * Tema KUREZA NEON GLASS untuk kartu rich (menu + kartu lain).
+ * Ciri: latar midnight, kaca buram (glassmorphism), gradien neon pink-ungu-cyan, sudut membulat, cahaya lembut.
+ * Dipakai lewat lib/rich/theme.cjs (tema "kureza"). Ganti lewat chat: .tema kureza / .tema brutal
+ */
+:root{--ink:#f5f3ff;--muted:#a9b4d6;--deep:#050914;--a:#3b6cf6;--b:#9ec5ff;--k1:#5b8cff;--k2:#3b6cf6;--k3:#9ec5ff}
+
+/* ── cangkang kartu ── */
+.card{background:radial-gradient(120% 60% at 0% 0%,rgba(59,108,246,.22),transparent 60%),radial-gradient(100% 50% at 100% 100%,rgba(158,197,255,.16),transparent 60%),#050914;border:1px solid rgba(255,255,255,.12);border-radius:30px;box-shadow:0 0 0 1px rgba(59,108,246,.25),0 0 42px rgba(59,108,246,.22),0 28px 60px rgba(0,0,0,.7)}
+.card::after{box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -50px 70px rgba(59,108,246,.07)}
+.topline{height:4px;background:linear-gradient(90deg,#5b8cff,#3b6cf6,#9ec5ff,#3b6cf6,#5b8cff);background-size:300% 100%;animation:slide 5s linear infinite;box-shadow:0 0 18px rgba(91,140,255,.6)}
+.o1{background:#5b8cff;opacity:.28}.o2{background:#3b6cf6;opacity:.34}.o3{background:#9ec5ff;opacity:.24}
+.grid{opacity:.55;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.2px);background-size:18px 18px}
+
+/* ── banner ── */
+.banner{border-radius:22px;border:1px solid rgba(255,255,255,.18);box-shadow:0 10px 30px rgba(59,108,246,.35),0 0 0 1px rgba(91,140,255,.25)}
+.banner::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(7,6,15,.92) 100%);pointer-events:none;border-radius:inherit}
+.banner .bncap{z-index:2;background:none}
+.banner .bncap b{background:linear-gradient(90deg,#fff,#dbe7ff 60%,#ffffff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-weight:900;letter-spacing:.02em;text-shadow:none;filter:drop-shadow(0 2px 8px rgba(0,0,0,.8))}
+.banner .bncap span{color:#c9d6ff;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:11px;text-shadow:0 2px 8px rgba(0,0,0,.9)}
+
+/* ── pencarian ── */
+.sr{height:42px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#f5f3ff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.sr:focus{border-color:#3b6cf6;box-shadow:0 0 0 3px rgba(59,108,246,.3),0 0 22px rgba(59,108,246,.35)}
+.sr::placeholder{color:#8c97bd}
+.bk{border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff}
+
+/* ── profil ── */
+.hb{background:linear-gradient(135deg,rgba(91,140,255,.2),rgba(59,108,246,.24) 55%,rgba(158,197,255,.16)),rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.18);border-radius:24px;box-shadow:0 12px 34px rgba(59,108,246,.28),inset 0 1px 0 rgba(255,255,255,.2)}
+.avr{background:conic-gradient(from 210deg,#5b8cff,#3b6cf6,#9ec5ff,#5b8cff);box-shadow:0 0 26px rgba(91,140,255,.45)}
+.pf .nm{background:linear-gradient(90deg,#fff,#e3ecff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-weight:900}
+.lvp{background:linear-gradient(90deg,#5b8cff,#3b6cf6);color:#fff;border-radius:999px;box-shadow:0 0 14px rgba(91,140,255,.5)}
+.gr,.pf .sb{color:#cdd7f5}
+.tr{background:rgba(255,255,255,.1);border-radius:999px}
+.fl{background:linear-gradient(90deg,#5b8cff,#3b6cf6,#9ec5ff);border-radius:999px;box-shadow:0 0 14px rgba(59,108,246,.7)}
+
+/* ── chip info ── */
+.chip{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:999px;color:#efeaff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+
+/* ── tile kategori ── */
+.tile.k3{background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);border-radius:22px;box-shadow:0 8px 22px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.16);overflow:hidden}
+.tile.k3::before{height:3px;background:linear-gradient(90deg,transparent,var(--h,#3b6cf6),transparent);opacity:.95}
+.tile.k3:active{transform:scale(.96);box-shadow:0 0 22px rgba(59,108,246,.5)}
+.k3 .ce{border-radius:18px;box-shadow:0 8px 20px rgba(0,0,0,.45),0 0 22px rgba(59,108,246,.32),inset 0 1px 0 rgba(255,255,255,.35)}
+.k3 .tt{color:#fff;font-weight:800;letter-spacing:.03em}
+.k3 .tc{color:#a9b4d6;font-weight:600}
+.hot .fi{color:#ffb347;filter:drop-shadow(0 0 6px rgba(255,150,40,.9))}
+
+/* ── baris kategori & isi kategori ── */
+.catrow,.sec,.rnd,.legal{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.13);border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.12);color:#f5f3ff}
+.catrow .ce,.sech .e{border-radius:15px;box-shadow:0 0 18px rgba(59,108,246,.3)}
+.catrow .n,.sech .n{color:#fff;font-weight:800}
+.catrow .d{color:#a9b4d6}
+.catrow .bar{background:rgba(255,255,255,.1);border-radius:999px}
+.catrow .bar i{background:linear-gradient(90deg,#5b8cff,#3b6cf6,#9ec5ff);border-radius:999px}
+.catrow .cnt,.sech .c{background:rgba(59,108,246,.3);color:#e3ecff;border-radius:999px}
+.cathead{background:linear-gradient(135deg,rgba(91,140,255,.22),rgba(59,108,246,.26),rgba(158,197,255,.16));border:1px solid rgba(255,255,255,.18);border-radius:22px;box-shadow:0 10px 28px rgba(59,108,246,.3),inset 0 1px 0 rgba(255,255,255,.2)}
+.ci{border-bottom:1px solid rgba(255,255,255,.08)}
+.ci .e{border-radius:11px}
+.ci .c{color:#fff;font-weight:700}
+.ci .d{color:#a9b4d6}
+.hl{background:rgba(91,140,255,.35);color:#fff;border-radius:6px}
+
+/* ── tombol besar ── */
+.bigbtn{background:linear-gradient(90deg,#5b8cff,#3b6cf6 55%,#9ec5ff);color:#fff;border-radius:18px;font-weight:900;letter-spacing:.04em;text-shadow:0 1px 6px rgba(0,0,0,.35);box-shadow:0 10px 28px rgba(59,108,246,.5),0 0 26px rgba(91,140,255,.3),inset 0 1px 0 rgba(255,255,255,.35)}
+.bigbtn .fi{color:#fff}
+.dice{background:linear-gradient(135deg,#3b6cf6,#5b8cff);border-radius:14px;color:#fff;box-shadow:0 6px 16px rgba(59,108,246,.5)}
+.pgb{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;color:#fff}
+.pgi{color:#cdd7f5}
+
+/* ── tab bawah ── */
+.tabs{background:rgba(15,12,30,.72);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:5px;box-shadow:0 10px 28px rgba(0,0,0,.55),0 0 24px rgba(59,108,246,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.tab{border-radius:17px;color:#a9b4d6;font-weight:700}
+.tab.on{background:linear-gradient(135deg,#5b8cff,#3b6cf6 60%,#9ec5ff);color:#fff;box-shadow:0 6px 18px rgba(59,108,246,.55)}
+.tab.on .fi{color:#fff}
+
+/* ── footer & toast ── */
+.foot{color:#8c97bd;letter-spacing:.14em;text-transform:uppercase;font-size:11px;font-weight:700}
+.foot::before{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.28),transparent)}
+.toast{background:rgba(20,16,40,.92);color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.bgmwrap{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:16px}
+.srw .fi{color:#b7c4ee;top:13px}
+.lvp{-webkit-text-fill-color:#fff;background-clip:padding-box;font-weight:800}
+.pf .nm .lvp{-webkit-text-fill-color:#fff}
+.live{background:#9ec5ff;box-shadow:0 0 10px rgba(158,197,255,.9)}
+.srw .fi{z-index:3}

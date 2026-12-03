@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>🎲 Multi-Dice & Sikka Roller — Abdul MD</title><style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{margin:0;padding:12px;min-height:100vh;background:radial-gradient(circle at top,#0f1b3d 0%,#060b18 100%);color:#e6f1ff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;justify-content:center;align-items:flex-start;}
+.card{width:100%;max-width:400px;background:rgba(15,25,55,0.86);border:1px solid rgba(56,189,248,0.32);border-radius:18px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,0.58),inset 0 0 20px rgba(56,189,248,0.05);backdrop-filter:blur(10px);}
+.hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
+.title{font-size:16px;font-weight:800;color:#38bdf8;letter-spacing:.3px;}
+.brand{font-size:10px;padding:3px 9px;border-radius:99px;background:rgba(56,189,248,0.16);color:#7dd3fc;border:1px solid rgba(56,189,248,0.38);font-weight:700;}
+label{display:block;font-size:11px;color:#94a3b8;margin:8px 0 4px;font-weight:600;}
+input,select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(56,189,248,0.28);background:#070d20;color:#f8fafc;font-size:14px;outline:none;}
+input:focus,select:focus{border-color:#38bdf8;box-shadow:0 0 0 2px rgba(56,189,248,0.18);}
+.row{display:flex;gap:8px;margin-top:10px;}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;}
+.btn{background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:none;border-radius:10px;padding:10px 14px;font-weight:700;font-size:13px;cursor:pointer;box-shadow:0 4px 12px rgba(37,99,235,0.3);}
+.btn:active{transform:scale(0.96);}
+.btn-alt{background:rgba(15,23,42,0.92);border:1px solid rgba(56,189,248,0.32);color:#7dd3fc;box-shadow:none;}
+.res{margin-top:12px;background:rgba(6,11,24,0.78);border:1px solid rgba(56,189,248,0.28);border-radius:14px;padding:12px;text-align:center;}
+.res small{display:block;font-size:11px;color:#94a3b8;}
+.res b{font-size:22px;color:#38bdf8;}
+.stat{background:rgba(6,11,24,0.7);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:10px;text-align:center;}
+.stat small{display:block;font-size:10px;color:#94a3b8;margin-bottom:3px;}
+.stat b{font-size:16px;color:#f8fafc;}
+.sub{font-size:12px;color:#94a3b8;text-align:center;margin-top:8px;}
+
+</style></head><body><div class="card"><div class="hdr"><div class="title">🎲 Multi-Dice & Sikka Roller</div><div class="brand">ABDUL MD</div></div>
+    <div class="res"><small id="dlbl">Dice ya Sikka Chunein</small><b id="dout" style="font-size:44px;">🎲</b></div>
+    <div class="row">
+      <button class="btn" style="flex:1" onclick="rl(6)">D6</button>
+      <button class="btn" style="flex:1" onclick="rl(10)">D10</button>
+      <button class="btn" style="flex:1" onclick="rl(20)">D20</button>
+      <button class="btn" style="flex:1" onclick="rl(100)">D100</button>
+    </div>
+    <div class="row">
+      <button class="btn btn-alt" style="flex:1" onclick="coin()">🪙 Sikka Uchhalein</button>
+      <button class="btn btn-alt" onclick="document.getElementById('hist').innerHTML=''">🧹 Saaf</button>
+    </div>
+    <div id="hist" class="sub" style="margin-top:10px;line-height:1.6;"></div>
+    </div><script>
+    function log(t){ const h=document.getElementById('hist'); h.innerHTML=t+'<br>'+h.innerHTML.split('<br>').slice(0,5).join('<br>'); }
+    function rl(s){ const v=Math.floor(Math.random()*s)+1; document.getElementById('dlbl').textContent='D'+s+' Dice Roll'; document.getElementById('dout').textContent=v; log('🎲 D'+s+' → '+v); }
+    function coin(){ const v=Math.random()<0.5?'Heads 🌙':'Tails ⭐'; document.getElementById('dlbl').textContent='Sikka Nateeja'; document.getElementById('dout').textContent=v; log('🪙 Sikka → '+v); }
+    </script></body></html>

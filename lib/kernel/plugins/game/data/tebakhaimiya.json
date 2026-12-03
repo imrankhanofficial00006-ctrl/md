@@ -1,0 +1,353 @@
+[
+  {
+    "kategori": "Song",
+    "soal": "Main jo weak tanpamu...",
+    "jawaban": "pyaar ye membunuhku",
+    "petunjuk": "Title Song se Group D'Masiv"
+  },
+  {
+    "kategori": "Song",
+    "soal": "Kau waise sempurna, mein mataku kau waise khoobsurat...",
+    "jawaban": "pahunch gaya end Time",
+    "petunjuk": "Title Song se Group NOAH"
+  },
+  {
+    "kategori": "Song",
+    "soal": "Main bidadari Jannat jo fall ke World",
+    "jawaban": "bidadari Jannat",
+    "petunjuk": "Song pop Indonesia"
+  },
+  {
+    "kategori": "Song",
+    "soal": "Ku chahte hain kau pata hai",
+    "jawaban": "ingatlah main hamesha",
+    "petunjuk": "Song se Singer pop Indonesia"
+  },
+  {
+    "kategori": "Song",
+    "soal": "Mat rona",
+    "jawaban": "mat rona",
+    "petunjuk": "Song jo menguatkan Heart"
+  },
+  {
+    "kategori": "Country",
+    "soal": "🇧🇷 + 🇮🇩",
+    "jawaban": [
+      "brasil",
+      "indonesia"
+    ],
+    "petunjuk": "Dua Country, ek mein America South, ek mein Asia Tenggara"
+  },
+  {
+    "kategori": "Country",
+    "soal": "🇯🇵",
+    "jawaban": "Japan",
+    "petunjuk": "Country Sunrise"
+  },
+  {
+    "kategori": "Country",
+    "soal": "🇫🇷",
+    "jawaban": "prancis",
+    "petunjuk": "Country Tower Eiffel"
+  },
+  {
+    "kategori": "Country",
+    "soal": "🇮🇳",
+    "jawaban": "india",
+    "petunjuk": "Country Biggest doosra ki bunyad par populasi"
+  },
+  {
+    "kategori": "Country",
+    "soal": "🇦🇺",
+    "jawaban": "australia",
+    "petunjuk": "Country benua"
+  },
+  {
+    "kategori": "Food",
+    "soal": "Gurih, digoreng, tempe dibalut adonan",
+    "jawaban": "mendoan",
+    "petunjuk": "Food khas Jawa Middle"
+  },
+  {
+    "kategori": "Food",
+    "soal": "Sweet, thanda, use karein Milk kental Sweet",
+    "jawaban": "es campur",
+    "petunjuk": "Drink fresh khas Indonesia"
+  },
+  {
+    "kategori": "Food",
+    "soal": "Shaped round, aksar eaten ke sath sambal",
+    "jawaban": "Meatball",
+    "petunjuk": "Food berkuah Meat"
+  },
+  {
+    "kategori": "Food",
+    "soal": "Lontong ke sath bumbu Nut",
+    "jawaban": "gado-gado",
+    "petunjuk": "Salad Vegetable Indonesia"
+  },
+  {
+    "kategori": "Food",
+    "soal": "Cake tradisional fill karein Coconut aur Sugar Red",
+    "jawaban": "klepon",
+    "petunjuk": "Cake geela khas Jawa"
+  },
+  {
+    "kategori": "film",
+    "soal": "I'm the king of the world!",
+    "jawaban": "titanic",
+    "petunjuk": "Film romantis jo berlatar Ship bada"
+  },
+  {
+    "kategori": "film",
+    "soal": "Dinosaurus Alive wapas mein Island",
+    "jawaban": "jurassic park",
+    "petunjuk": "Film ke bare mein Park dinosaurus"
+  },
+  {
+    "kategori": "film",
+    "soal": "Forest full makhluk ajeeb, Avatar",
+    "jawaban": "avatar",
+    "petunjuk": "Film sci-fi James Cameron"
+  },
+  {
+    "kategori": "film",
+    "soal": "Hero berwajah Iron aur Shield",
+    "jawaban": "iron man",
+    "petunjuk": "Film Marvel"
+  },
+  {
+    "kategori": "film",
+    "soal": "Film Animation ke bare mein mainan Alive",
+    "jawaban": "toy story",
+    "petunjuk": "Film Pixar"
+  },
+  {
+    "kategori": "Animal",
+    "soal": "🐅 aur 🐘",
+    "jawaban": [
+      "Tiger",
+      "Elephant"
+    ],
+    "petunjuk": "Dua Animal bada jo aksar appeared forest mein tropis"
+  },
+  {
+    "kategori": "Animal",
+    "soal": "Bertanduk, pasand jump-jump",
+    "jawaban": "Goat",
+    "petunjuk": "Animal Livestock berkaki char"
+  },
+  {
+    "kategori": "Animal",
+    "soal": "Animal jo sakta fly aur gaa raha hai",
+    "jawaban": "Bird",
+    "petunjuk": "Animal bersayap"
+  },
+  {
+    "kategori": "Animal",
+    "soal": "Animal Sea ke sath cangkang sakht",
+    "jawaban": "Crab",
+    "petunjuk": "Serangga Sea"
+  },
+  {
+    "kategori": "Animal",
+    "soal": "Animal slow ke sath cangkang",
+    "jawaban": "Turtle",
+    "petunjuk": "Animal bertubuh sakht"
+  },
+  {
+    "kategori": "City",
+    "soal": "Ibukota Indonesia aur Ibukota Thailand",
+    "jawaban": [
+      "jakarta",
+      "bangkok"
+    ],
+    "petunjuk": "Doosra City ye ibukota Country wo log"
+  },
+  {
+    "kategori": "City",
+    "soal": "City Gudeg",
+    "jawaban": "yogyakarta",
+    "petunjuk": "City pelajar mein Jawa Middle"
+  },
+  {
+    "kategori": "City",
+    "soal": "City mode mein France",
+    "jawaban": "paris",
+    "petunjuk": "Ibukota fashion World"
+  },
+  {
+    "kategori": "City",
+    "soal": "City mein America Serikat jo famous ke sath patung Liberty",
+    "jawaban": "new york",
+    "petunjuk": "City bada mein AS"
+  },
+  {
+    "kategori": "City",
+    "soal": "City metropolitan mein Japan",
+    "jawaban": "tokyo",
+    "petunjuk": "Ibukota Japan"
+  },
+  {
+    "kategori": "Profession",
+    "soal": "Healing Patient",
+    "jawaban": "Doctor",
+    "petunjuk": "Profession mein Plane Health"
+  },
+  {
+    "kategori": "Profession",
+    "soal": "Drawing Building",
+    "jawaban": "arsitek",
+    "petunjuk": "Profession jo merancang Building"
+  },
+  {
+    "kategori": "Profession",
+    "soal": "Teaching school mein",
+    "jawaban": "Teacher",
+    "petunjuk": "Profession pendidik"
+  },
+  {
+    "kategori": "Profession",
+    "soal": "Mengemudikan Vehicle General",
+    "jawaban": "Driver",
+    "petunjuk": "Profession mengendarai Car ya bus"
+  },
+  {
+    "kategori": "Profession",
+    "soal": "Create kar raha hai Dish",
+    "jawaban": "kyun",
+    "petunjuk": "Profession mein Kitchen"
+  },
+  {
+    "kategori": "anime",
+    "soal": "Ninja ke sath jurus Shadow",
+    "jawaban": "naruto",
+    "petunjuk": "Character anime populer berambut Yellow"
+  },
+  {
+    "kategori": "anime",
+    "soal": "Pirate Hat jerami",
+    "jawaban": "one piece",
+    "petunjuk": "Anime Adventure Pirate"
+  },
+  {
+    "kategori": "anime",
+    "soal": "Robot raksasa melawan alien",
+    "jawaban": "gundam",
+    "petunjuk": "Anime mecha famous"
+  },
+  {
+    "kategori": "anime",
+    "soal": "School ke liye Magic aur penyihir jawan",
+    "jawaban": "little witch academia",
+    "petunjuk": "Anime fantasy School Magic"
+  },
+  {
+    "kategori": "anime",
+    "soal": "Story insaan setengah Fish",
+    "jawaban": "mermaid melody",
+    "petunjuk": "Anime ke bare mein Princess duyung"
+  },
+  {
+    "kategori": "Image",
+    "soal": "Guess Image ye!",
+    "jawaban": "CHALLENGE MAZEDAR",
+    "petunjuk": "Tang (G crossed out) + Hand + Sign mazedar",
+    "gambar": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-1-nomor-1.jpg"
+  },
+  {
+    "kategori": "Image",
+    "soal": "Guess Image ye!",
+    "jawaban": "POWER ELECTRICITY",
+    "petunjuk": "TE + Dragon + Lightning",
+    "gambar": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-1-nomor-2.jpg"
+  },
+  {
+    "kategori": "Image",
+    "soal": "Guess Image ye!",
+    "jawaban": "GLOVE PILLOW",
+    "petunjuk": "Glove + Pillow",
+    "gambar": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-1-nomor-3.jpg"
+  },
+  {
+    "kategori": "Image",
+    "soal": "Guess Image ye!",
+    "jawaban": "ALAS FOOT",
+    "petunjuk": "A + las + Foot",
+    "gambar": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-1-nomor-4.jpg"
+  },
+  {
+    "kategori": "Image",
+    "soal": "Guess Image ye!",
+    "jawaban": "PIECE PRICE",
+    "petunjuk": "Pot + tong + AN + Price Discount",
+    "gambar": "https://www.cademedia.com/wp-content/uploads/2020/12/tebak-gambar-level-1-nomor-5.jpg"
+  },
+  {
+    "kategori": "game",
+    "soal": "Game MOBA 5v5 sab se populer Indonesia mein.",
+    "jawaban": [
+      "mobile legends",
+      "ml",
+      "mlbb"
+    ],
+    "petunjuk": "Bang-Bang!"
+  },
+  {
+    "kategori": "game",
+    "soal": "Game battle royale ke sath map Erangel.",
+    "jawaban": [
+      "pubg",
+      "pubg mobile"
+    ],
+    "petunjuk": "Chicken Dinner!"
+  },
+  {
+    "kategori": "game",
+    "soal": "Game FPS se Riot Games.",
+    "jawaban": "valorant",
+    "petunjuk": "Maujood hai agent Jett."
+  },
+  {
+    "kategori": "game",
+    "soal": "Game survival World Box-Box.",
+    "jawaban": "minecraft",
+    "petunjuk": "World blocky."
+  },
+  {
+    "kategori": "game",
+    "soal": "Game Racing Car se EA.",
+    "jawaban": "need for speed",
+    "petunjuk": "NFS."
+  },
+  {
+    "kategori": "game",
+    "soal": "Game survival kru vs impostor.",
+    "jawaban": "among us",
+    "petunjuk": "Sus!"
+  },
+  {
+    "kategori": "game",
+    "soal": "Game rhythm click karein circle.",
+    "jawaban": "osu",
+    "petunjuk": "Beatmap."
+  },
+  {
+    "kategori": "game",
+    "soal": "Game battle royale khas Color Cartoon.",
+    "jawaban": "fall guys",
+    "petunjuk": "Character jaise jelly bean."
+  },
+  {
+    "kategori": "game",
+    "soal": "Game open-world ke sath elemen pyro, hydro, cryo.",
+    "jawaban": "genshin impact",
+    "petunjuk": "Traveler."
+  },
+  {
+    "kategori": "game",
+    "soal": "Game zombie pehla-person populer.",
+    "jawaban": "left 4 dead",
+    "petunjuk": "L4D."
+  }
+]

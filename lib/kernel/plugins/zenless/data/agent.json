@@ -1,0 +1,247 @@
+[
+  {
+    "nama": "Anby Demara",
+    "atribut": "Electric",
+    "peran": "Stun",
+    "rank": "A",
+    "info": "Collecting gauge stun Enemy agar tim sakta hai attacking ke sath damage zyada bada."
+  },
+  {
+    "nama": "Nicole Demara",
+    "atribut": "Ether",
+    "peran": "Support",
+    "rank": "A",
+    "info": "De raha hai buff aur helping tim bertahan ya attacking zyada strong."
+  },
+  {
+    "nama": "Billy Kid",
+    "atribut": "Physical",
+    "peran": "Attack",
+    "rank": "A",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Nekomata",
+    "atribut": "Physical",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Soldier 11",
+    "atribut": "Fire",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Corin Wickes",
+    "atribut": "Physical",
+    "peran": "Attack",
+    "rank": "A",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Ellen Joe",
+    "atribut": "Ice",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Lycaon",
+    "atribut": "Ice",
+    "peran": "Stun",
+    "rank": "S",
+    "info": "Collecting gauge stun Enemy agar tim sakta hai attacking ke sath damage zyada bada."
+  },
+  {
+    "nama": "Grace Howard",
+    "atribut": "Electric",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk Effect anomali elemen par Enemy."
+  },
+  {
+    "nama": "Koleda Belobog",
+    "atribut": "Fire",
+    "peran": "Stun",
+    "rank": "A",
+    "info": "Collecting gauge stun Enemy agar tim sakta hai attacking ke sath damage zyada bada."
+  },
+  {
+    "nama": "Ben Bigger",
+    "atribut": "Fire",
+    "peran": "Defense",
+    "rank": "A",
+    "info": "Menjaga tim aur menahan attack, bhi sakta hai menyerap damage."
+  },
+  {
+    "nama": "Anton Ivanov",
+    "atribut": "Electric",
+    "peran": "Attack",
+    "rank": "A",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Soukaku",
+    "atribut": "Ice",
+    "peran": "Support",
+    "rank": "S",
+    "info": "De raha hai buff aur helping tim bertahan ya attacking zyada strong."
+  },
+  {
+    "nama": "Lucy",
+    "atribut": "Fire",
+    "peran": "Support",
+    "rank": "A",
+    "info": "De raha hai buff aur helping tim bertahan ya attacking zyada strong."
+  },
+  {
+    "nama": "Piper Wheel",
+    "atribut": "Physical",
+    "peran": "Anomaly",
+    "rank": "A",
+    "info": "Memicu aur menumpuk Effect anomali elemen par Enemy."
+  },
+  {
+    "nama": "Zhu Yuan",
+    "atribut": "Ether",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Qingyi",
+    "atribut": "Electric",
+    "peran": "Stun",
+    "rank": "S",
+    "info": "Collecting gauge stun Enemy agar tim sakta hai attacking ke sath damage zyada bada."
+  },
+  {
+    "nama": "Jane Doe",
+    "atribut": "Physical",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk Effect anomali elemen par Enemy."
+  },
+  {
+    "nama": "Seth Lowell",
+    "atribut": "Electric",
+    "peran": "Defense",
+    "rank": "A",
+    "info": "Menjaga tim aur menahan attack, bhi sakta hai menyerap damage."
+  },
+  {
+    "nama": "Burnice White",
+    "atribut": "Fire",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk Effect anomali elemen par Enemy."
+  },
+  {
+    "nama": "Caesar King",
+    "atribut": "Physical",
+    "peran": "Defense",
+    "rank": "S",
+    "info": "Menjaga tim aur menahan attack, bhi sakta hai menyerap damage."
+  },
+  {
+    "nama": "Lighter",
+    "atribut": "Fire",
+    "peran": "Stun",
+    "rank": "S",
+    "info": "Collecting gauge stun Enemy agar tim sakta hai attacking ke sath damage zyada bada."
+  },
+  {
+    "nama": "Miyabi",
+    "atribut": "Frost",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk Effect anomali elemen par Enemy."
+  },
+  {
+    "nama": "Harumasa",
+    "atribut": "Electric",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Astra Yao",
+    "atribut": "Ether",
+    "peran": "Support",
+    "rank": "S",
+    "info": "De raha hai buff aur helping tim bertahan ya attacking zyada strong."
+  },
+  {
+    "nama": "Evelyn Chevalier",
+    "atribut": "Fire",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Vivian Banshee",
+    "atribut": "Ether",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk Effect anomali elemen par Enemy."
+  },
+  {
+    "nama": "Hugo Vlad",
+    "atribut": "Ice",
+    "peran": "Attack",
+    "rank": "S",
+    "info": "Penghasil damage bunyadi di tim."
+  },
+  {
+    "nama": "Yixuan",
+    "atribut": "Auric Ink",
+    "peran": "Rupture",
+    "rank": "S",
+    "info": "Fokus par damage bada ki bunyad par HP, nahi hai attack Basic."
+  },
+  {
+    "nama": "Trigger",
+    "atribut": "Electric",
+    "peran": "Stun",
+    "rank": "S",
+    "info": "Collecting gauge stun Enemy agar tim sakta hai attacking ke sath damage zyada bada."
+  },
+  {
+    "nama": "Pulchra Fellini",
+    "atribut": "Physical",
+    "peran": "Stun",
+    "rank": "A",
+    "info": "Collecting gauge stun Enemy agar tim sakta hai attacking ke sath damage zyada bada."
+  },
+  {
+    "nama": "Pan Yinhu",
+    "atribut": "Physical",
+    "peran": "Defense",
+    "rank": "A",
+    "info": "Menjaga tim aur menahan attack, bhi sakta hai menyerap damage."
+  },
+  {
+    "nama": "Ju Fufu",
+    "atribut": "Fire",
+    "peran": "Stun",
+    "rank": "S",
+    "info": "Collecting gauge stun Enemy agar tim sakta hai attacking ke sath damage zyada bada."
+  },
+  {
+    "nama": "Yanagi",
+    "atribut": "Electric",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk Effect anomali elemen par Enemy."
+  },
+  {
+    "nama": "Alice Thymefield",
+    "atribut": "Physical",
+    "peran": "Anomaly",
+    "rank": "S",
+    "info": "Memicu aur menumpuk Effect anomali elemen par Enemy."
+  }
+]

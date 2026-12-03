@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>🖌️ Neon Drawing Pad — Abdul MD</title><style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{margin:0;padding:12px;min-height:100vh;background:radial-gradient(circle at top,#0f1b3d 0%,#060b18 100%);color:#e6f1ff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;display:flex;justify-content:center;align-items:flex-start;}
+.card{width:100%;max-width:410px;background:rgba(15,25,55,0.88);border:1px solid rgba(56,189,248,0.34);border-radius:18px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,0.6);}
+.hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
+.title{font-size:16px;font-weight:800;color:#38bdf8;}
+.brand{font-size:10px;padding:3px 9px;border-radius:99px;background:rgba(56,189,248,0.16);color:#7dd3fc;border:1px solid rgba(56,189,248,0.38);font-weight:700;}
+.btn{background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:none;border-radius:10px;padding:10px 14px;font-weight:700;font-size:13px;cursor:pointer;}
+.btn-alt{background:rgba(15,23,42,0.92);border:1px solid rgba(56,189,248,0.32);color:#7dd3fc;}
+.row{display:flex;gap:8px;margin-top:10px;}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;}
+.stat{background:rgba(6,11,24,0.72);border:1px solid rgba(56,189,248,0.2);border-radius:12px;padding:9px;text-align:center;}
+.stat small{display:block;font-size:10px;color:#94a3b8;} .stat b{font-size:16px;color:#38bdf8;}
+input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(56,189,248,0.28);background:#070d20;color:#f8fafc;font-size:14px;outline:none;}
+.sub{font-size:12px;color:#94a3b8;text-align:center;margin-top:8px;}
+
+canvas{width:100%;height:300px;background:#050814;border:1px solid rgba(56,189,248,0.35);border-radius:14px;touch-action:none;display:block;}.cbtn{width:28px;height:28px;border-radius:50%;border:2px solid #fff;cursor:pointer;}</style></head><body><div class="card"><div class="hdr"><div class="title">🖌️ Neon Drawing Pad</div><div class="brand">ABDUL MD</div></div>
+    <canvas id="cv" width="370" height="300"></canvas>
+    <div class="row">
+      <button class="cbtn" style="background:#38bdf8" onclick="col='#38bdf8'"></button>
+      <button class="cbtn" style="background:#34d399" onclick="col='#34d399'"></button>
+      <button class="cbtn" style="background:#f472b6" onclick="col='#f472b6'"></button>
+      <button class="cbtn" style="background:#facc15" onclick="col='#facc15'"></button>
+      <button class="cbtn" style="background:#ffffff" onclick="col='#ffffff'"></button>
+      <button class="btn btn-alt" style="margin-left:auto;padding:6px 12px" onclick="clr()">🧹 Clear</button>
+    </div>
+    <div class="sub">Screen par ungli ya mouse se draw karein ✨</div>
+    </div><script>
+    const cv=document.getElementById('cv'), ctx=cv.getContext('2d');
+    let draw=false, col='#38bdf8';
+    function pos(e){ const r=cv.getBoundingClientRect(), t=e.touches?e.touches[0]:e; return {x:(t.clientX-r.left)*(cv.width/r.width), y:(t.clientY-r.top)*(cv.height/r.height)}; }
+    function start(e){ e.preventDefault(); draw=true; const p=pos(e); ctx.beginPath(); ctx.moveTo(p.x,p.y); }
+    function move(e){ if(!draw)return; e.preventDefault(); const p=pos(e); ctx.strokeStyle=col; ctx.lineWidth=4; ctx.lineCap='round'; ctx.shadowColor=col; ctx.shadowBlur=8; ctx.lineTo(p.x,p.y); ctx.stroke(); }
+    function stop(){ draw=false; }
+    function clr(){ ctx.clearRect(0,0,cv.width,cv.height); }
+    cv.addEventListener('mousedown',start); cv.addEventListener('mousemove',move); window.addEventListener('mouseup',stop);
+    cv.addEventListener('touchstart',start,{passive:false}); cv.addEventListener('touchmove',move,{passive:false}); cv.addEventListener('touchend',stop);
+    </script></body></html>

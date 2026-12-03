@@ -1,0 +1,82 @@
+[
+  {
+    "nama": "Plains",
+    "info": "Dataran Area, jagah Village aksar appeared. Cocok ke liye pertanian aur pemula."
+  },
+  {
+    "nama": "Forest",
+    "info": "Bohot Tree ek aur birch, Wolf kabhi kabhi appeared."
+  },
+  {
+    "nama": "Desert",
+    "info": "Desert berpasir ke sath kaktus, desert temple, aur Village."
+  },
+  {
+    "nama": "Jungle",
+    "info": "Tree bohat ooncha, jungle temple, aur ocelot ya panda."
+  },
+  {
+    "nama": "Savanna",
+    "info": "Dataran khushk ke sath Tree acacia aur Horse."
+  },
+  {
+    "nama": "Taiga",
+    "info": "Forest cemara ke sath Wolf aur Fox. Maujood hai Version bersalju."
+  },
+  {
+    "nama": "Snowy Plains",
+    "info": "Dataran bersalju, maujood hai igloo aur Rabbit White."
+  },
+  {
+    "nama": "Swamp",
+    "info": "Swamp ke sath lily pad, witch hut, aur slime par night din."
+  },
+  {
+    "nama": "Mushroom Fields",
+    "info": "Island jamur langka baghair mob hostile. Jagah mooshroom."
+  },
+  {
+    "nama": "Ocean",
+    "info": "Sea mein aur dangkal, maujood hai Ocean Monument, shipwreck, aur reruntuhan."
+  },
+  {
+    "nama": "Badlands",
+    "info": "Dataran Soil dekhein colored ke sath bohot Gold aur mineshaft."
+  },
+  {
+    "nama": "Dark Forest",
+    "info": "Forest lebat ke sath Woodland Mansion aur jamur raksasa."
+  },
+  {
+    "nama": "Cherry Grove",
+    "info": "Biome Mountain ke sath Tree sakura Red jawan."
+  },
+  {
+    "nama": "Deep Dark",
+    "info": "Biome Cave mein ke sath Ancient City aur Warden."
+  },
+  {
+    "nama": "Nether Wastes",
+    "info": "Biome Nether klasik contains lautan lava aur netherrack."
+  },
+  {
+    "nama": "Crimson Forest",
+    "info": "Forest Nether Red ke sath hoglin aur piglin."
+  },
+  {
+    "nama": "Warped Forest",
+    "info": "Forest Nether Blue ke sath enderman aur warped fungus."
+  },
+  {
+    "nama": "Soul Sand Valley",
+    "info": "Valley soul sand ke sath skeleton aur ghast."
+  },
+  {
+    "nama": "Basalt Deltas",
+    "info": "Dataran basalt aur magma cube di Nether."
+  },
+  {
+    "nama": "The End",
+    "info": "Dimensi jagah Ender Dragon, End City, aur End Ship."
+  }
+]
